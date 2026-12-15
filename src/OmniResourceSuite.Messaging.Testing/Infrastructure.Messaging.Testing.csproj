@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Testing</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Testing</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.Testing</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>Deterministic transport and adapter conformance fixtures for OmniResourceSuite messaging.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Transport.Abstractions/Infrastructure.Messaging.Transport.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

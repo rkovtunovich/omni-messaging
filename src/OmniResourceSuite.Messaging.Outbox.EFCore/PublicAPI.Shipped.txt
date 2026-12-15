@@ -1,0 +1,155 @@
+#nullable enable
+Infrastructure.Messaging.Outbox.DefaultOutboxPublishFailureClassifier
+Infrastructure.Messaging.Outbox.DefaultOutboxPublishFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Outbox.OutboxPublishFailure
+Infrastructure.Messaging.Outbox.DefaultOutboxPublishFailureClassifier.DefaultOutboxPublishFailureClassifier() -> void
+Infrastructure.Messaging.Outbox.EfCoreEventOutbox<TDbContext>
+Infrastructure.Messaging.Outbox.EfCoreEventOutbox<TDbContext>.EfCoreEventOutbox(TDbContext! dbContext, Core.Abstraction.Services.IGuidGenerator! guidGenerator, Infrastructure.Messaging.Abstraction.IEventMessageFactory! messageFactory, Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog! consumerPolicyCatalog, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Outbox.EfCoreEventOutbox<TDbContext!>!>! logger) -> void
+Infrastructure.Messaging.Outbox.EfCoreEventOutbox<TDbContext>.EnqueueAsync<TEvent>(TEvent event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.EfCoreOutboxBindingRetirementGate<TDbContext>
+Infrastructure.Messaging.Outbox.EfCoreOutboxBindingRetirementGate<TDbContext>.EfCoreOutboxBindingRetirementGate(TDbContext! dbContext, Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog! bindingCatalog, Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry! adapterRegistry, Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator! capabilityValidator) -> void
+Infrastructure.Messaging.Outbox.EfCoreOutboxBindingRetirementGate<TDbContext>.EnsureCanRetireAsync(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! binding, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.EfCoreOutboxBindingRetirementGate<TDbContext>.GetPendingReferencesAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Outbox.OutboxBindingReference!>!>!
+Infrastructure.Messaging.Outbox.EfCoreOutboxBindingRetirementGate<TDbContext>.ValidatePendingBindingsAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.IOutboxBindingRetirementGate
+Infrastructure.Messaging.Outbox.IOutboxBindingRetirementGate.EnsureCanRetireAsync(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! binding, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.IOutboxBindingRetirementGate.GetPendingReferencesAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Outbox.OutboxBindingReference!>!>!
+Infrastructure.Messaging.Outbox.IOutboxBindingRetirementGate.ValidatePendingBindingsAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.IOutboxDbContext
+Infrastructure.Messaging.Outbox.IOutboxDbContext.OutboxMessages.get -> Microsoft.EntityFrameworkCore.DbSet<Infrastructure.Messaging.Outbox.OutboxMessage!>!
+Infrastructure.Messaging.Outbox.IOutboxDbContext.SaveChangesAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Infrastructure.Messaging.Outbox.IOutboxMessageStateHandler<TDbContext>
+Infrastructure.Messaging.Outbox.IOutboxMessageStateHandler<TDbContext>.HandleStateChangedAsync(TDbContext! dbContext, Infrastructure.Messaging.Outbox.OutboxMessage! message, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.IOutboxPublishFailureClassifier
+Infrastructure.Messaging.Outbox.IOutboxPublishFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Outbox.OutboxPublishFailure
+Infrastructure.Messaging.Outbox.NullEventOutbox
+Infrastructure.Messaging.Outbox.NullEventOutbox.EnqueueAsync<TEvent>(TEvent event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.NullEventOutbox.NullEventOutbox() -> void
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityException
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityException.Diagnostics.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityException.OutboxBindingAvailabilityException(System.Collections.Generic.IReadOnlyCollection<string!>! diagnostics) -> void
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityValidationHostedService<TDbContext>
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityValidationHostedService<TDbContext>.OutboxBindingAvailabilityValidationHostedService(Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection!>! publishingSelections, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Outbox.OutboxOptions!>! options) -> void
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityValidationHostedService<TDbContext>.StartAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.OutboxBindingAvailabilityValidationHostedService<TDbContext>.StopAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Outbox.OutboxBindingReference
+Infrastructure.Messaging.Outbox.OutboxBindingReference.<Clone>$() -> Infrastructure.Messaging.Outbox.OutboxBindingReference!
+Infrastructure.Messaging.Outbox.OutboxBindingReference.Binding.get -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot!
+Infrastructure.Messaging.Outbox.OutboxBindingReference.Binding.init -> void
+Infrastructure.Messaging.Outbox.OutboxBindingReference.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! Binding, out long ReferencingMessageCount) -> void
+Infrastructure.Messaging.Outbox.OutboxBindingReference.Equals(Infrastructure.Messaging.Outbox.OutboxBindingReference? other) -> bool
+Infrastructure.Messaging.Outbox.OutboxBindingReference.OutboxBindingReference(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! Binding, long ReferencingMessageCount) -> void
+Infrastructure.Messaging.Outbox.OutboxBindingReference.ReferencingMessageCount.get -> long
+Infrastructure.Messaging.Outbox.OutboxBindingReference.ReferencingMessageCount.init -> void
+Infrastructure.Messaging.Outbox.OutboxDispatcher<TDbContext>
+Infrastructure.Messaging.Outbox.OutboxDispatcher<TDbContext>.OutboxDispatcher(Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog! bindingCatalog, Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry! adapterRegistry, Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator! capabilityValidator, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Outbox.OutboxOptions!>! options, Infrastructure.Messaging.Outbox.IOutboxPublishFailureClassifier! failureClassifier, Core.Abstraction.Services.IGuidGenerator! guidGenerator, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Outbox.OutboxDispatcher<TDbContext!>!>! logger) -> void
+Infrastructure.Messaging.Outbox.OutboxMessage
+Infrastructure.Messaging.Outbox.OutboxMessage.Attempts.get -> int
+Infrastructure.Messaging.Outbox.OutboxMessage.Attempts.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.BindingVersion.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.BindingVersion.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.ContentType.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.ContentType.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.ContractId.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.ContractId.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.ContractVersion.get -> int
+Infrastructure.Messaging.Outbox.OutboxMessage.ContractVersion.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.Destination.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.Destination.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.EnqueueSequence.get -> long
+Infrastructure.Messaging.Outbox.OutboxMessage.EnqueueSequence.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.EventId.get -> System.Guid
+Infrastructure.Messaging.Outbox.OutboxMessage.EventId.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.Headers.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.Headers.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.LastError.get -> string?
+Infrastructure.Messaging.Outbox.OutboxMessage.LastError.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.LeaseId.get -> System.Guid?
+Infrastructure.Messaging.Outbox.OutboxMessage.LeaseId.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.LogicalRoute.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.LogicalRoute.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.MarkDispatched() -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.MarkFailed(System.Exception! exception) -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.MarkFailed(System.Exception! exception, int? maxAttempts) -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.MarkRetryableFailure(System.Exception! exception, System.DateTimeOffset nextAttemptAtUtc) -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.NextAttemptAtUtc.get -> System.DateTimeOffset?
+Infrastructure.Messaging.Outbox.OutboxMessage.NextAttemptAtUtc.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.OccurredAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Outbox.OutboxMessage.OccurredAtUtc.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.OrderingKey.get -> string?
+Infrastructure.Messaging.Outbox.OutboxMessage.OrderingKey.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.OutboxId.get -> System.Guid
+Infrastructure.Messaging.Outbox.OutboxMessage.OutboxId.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.OutboxMessage() -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.Payload.get -> byte[]!
+Infrastructure.Messaging.Outbox.OutboxMessage.Payload.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.ReleaseLease(System.DateTimeOffset releasedAtUtc) -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.State.get -> Infrastructure.Messaging.Outbox.OutboxMessageState
+Infrastructure.Messaging.Outbox.OutboxMessage.State.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.StateUpdatedAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Outbox.OutboxMessage.StateUpdatedAtUtc.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessage.ToTransportMessage(System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Outbox.OutboxMessage.TransportName.get -> string!
+Infrastructure.Messaging.Outbox.OutboxMessage.TransportName.set -> void
+Infrastructure.Messaging.Outbox.OutboxMessageState
+Infrastructure.Messaging.Outbox.OutboxMessageState.Dispatched = 1 -> Infrastructure.Messaging.Outbox.OutboxMessageState
+Infrastructure.Messaging.Outbox.OutboxMessageState.Failed = 2 -> Infrastructure.Messaging.Outbox.OutboxMessageState
+Infrastructure.Messaging.Outbox.OutboxMessageState.InProgress = 3 -> Infrastructure.Messaging.Outbox.OutboxMessageState
+Infrastructure.Messaging.Outbox.OutboxMessageState.Pending = 0 -> Infrastructure.Messaging.Outbox.OutboxMessageState
+Infrastructure.Messaging.Outbox.OutboxModelBuilderExtensions
+Infrastructure.Messaging.Outbox.OutboxOptions
+Infrastructure.Messaging.Outbox.OutboxOptions.<Clone>$() -> Infrastructure.Messaging.Outbox.OutboxOptions!
+Infrastructure.Messaging.Outbox.OutboxOptions.BatchSize.get -> int
+Infrastructure.Messaging.Outbox.OutboxOptions.BatchSize.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.DispatchEnabled.get -> bool
+Infrastructure.Messaging.Outbox.OutboxOptions.DispatchEnabled.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.Enabled.get -> bool
+Infrastructure.Messaging.Outbox.OutboxOptions.Enabled.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.Equals(Infrastructure.Messaging.Outbox.OutboxOptions? other) -> bool
+Infrastructure.Messaging.Outbox.OutboxOptions.InProgressResetAfter.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.InProgressResetAfter.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.InitialRetryDelay.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.InitialRetryDelay.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.MaxAttempts.get -> int?
+Infrastructure.Messaging.Outbox.OutboxOptions.MaxAttempts.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.MaxRetryDelay.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.MaxRetryDelay.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.MaxTransientAttempts.get -> int?
+Infrastructure.Messaging.Outbox.OutboxOptions.MaxTransientAttempts.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.OutboxOptions() -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.PollInterval.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.PollInterval.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.RetryBackoffMultiplier.get -> double
+Infrastructure.Messaging.Outbox.OutboxOptions.RetryBackoffMultiplier.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.RetryJitter.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.RetryJitter.init -> void
+Infrastructure.Messaging.Outbox.OutboxPublishFailure
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.Category.get -> string!
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.Category.init -> void
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.Deconstruct(out bool IsTransient, out string! Category) -> void
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.Equals(Infrastructure.Messaging.Outbox.OutboxPublishFailure other) -> bool
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.IsTransient.get -> bool
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.IsTransient.init -> void
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.OutboxPublishFailure() -> void
+Infrastructure.Messaging.Outbox.OutboxPublishFailure.OutboxPublishFailure(bool IsTransient, string! Category) -> void
+Infrastructure.Messaging.Outbox.OutboxServiceCollectionExtensions
+override Infrastructure.Messaging.Outbox.OutboxBindingReference.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Outbox.OutboxBindingReference.GetHashCode() -> int
+override Infrastructure.Messaging.Outbox.OutboxBindingReference.ToString() -> string!
+override Infrastructure.Messaging.Outbox.OutboxOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Outbox.OutboxOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Outbox.OutboxOptions.ToString() -> string!
+override Infrastructure.Messaging.Outbox.OutboxPublishFailure.GetHashCode() -> int
+static Infrastructure.Messaging.Outbox.OutboxBindingReference.operator !=(Infrastructure.Messaging.Outbox.OutboxBindingReference? left, Infrastructure.Messaging.Outbox.OutboxBindingReference? right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxBindingReference.operator ==(Infrastructure.Messaging.Outbox.OutboxBindingReference? left, Infrastructure.Messaging.Outbox.OutboxBindingReference? right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxMessage.FromTransportMessage(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outbound, Core.Abstraction.Services.IGuidGenerator! guidGenerator, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames! headerNames) -> Infrastructure.Messaging.Outbox.OutboxMessage!
+static Infrastructure.Messaging.Outbox.OutboxModelBuilderExtensions.ConfigureOutbox(this Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder<Infrastructure.Messaging.Outbox.OutboxMessage!>! builder) -> void
+static Infrastructure.Messaging.Outbox.OutboxModelBuilderExtensions.ConfigureOutbox(this Microsoft.EntityFrameworkCore.ModelBuilder! modelBuilder) -> void
+static Infrastructure.Messaging.Outbox.OutboxOptions.operator !=(Infrastructure.Messaging.Outbox.OutboxOptions? left, Infrastructure.Messaging.Outbox.OutboxOptions? right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxOptions.operator ==(Infrastructure.Messaging.Outbox.OutboxOptions? left, Infrastructure.Messaging.Outbox.OutboxOptions? right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxPublishFailure.Permanent(string! category) -> Infrastructure.Messaging.Outbox.OutboxPublishFailure
+static Infrastructure.Messaging.Outbox.OutboxPublishFailure.Transient(string! category) -> Infrastructure.Messaging.Outbox.OutboxPublishFailure
+static Infrastructure.Messaging.Outbox.OutboxPublishFailure.operator !=(Infrastructure.Messaging.Outbox.OutboxPublishFailure left, Infrastructure.Messaging.Outbox.OutboxPublishFailure right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxPublishFailure.operator ==(Infrastructure.Messaging.Outbox.OutboxPublishFailure left, Infrastructure.Messaging.Outbox.OutboxPublishFailure right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxServiceCollectionExtensions.AddOutbox<TDbContext>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+~override Infrastructure.Messaging.Outbox.OutboxPublishFailure.Equals(object obj) -> bool
+~override Infrastructure.Messaging.Outbox.OutboxPublishFailure.ToString() -> string

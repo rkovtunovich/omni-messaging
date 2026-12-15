@@ -1,0 +1,904 @@
+#nullable enable
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.AsyncApiChannel(string! Name, string! TopicName, string? Context, System.Collections.Generic.IReadOnlyCollection<string!>! MessageReferences, int? Partitions, short? Replicas, OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? TopicConfiguration, bool IsSensitive, bool IsRecoveryValidationRoute, OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement ConsumerIdempotency, string? IdempotencyKey, OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy! PartitionKeyPolicy) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.ConsumerIdempotency.get -> OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.ConsumerIdempotency.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Context.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Context.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Deconstruct(out string! Name, out string! TopicName, out string? Context, out System.Collections.Generic.IReadOnlyCollection<string!>! MessageReferences, out int? Partitions, out short? Replicas, out OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? TopicConfiguration, out bool IsSensitive, out bool IsRecoveryValidationRoute, out OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement ConsumerIdempotency, out string? IdempotencyKey, out OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy! PartitionKeyPolicy) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Equals(OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.IdempotencyKey.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.IdempotencyKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.IsRecoveryValidationRoute.get -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.IsRecoveryValidationRoute.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.IsSensitive.get -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.IsSensitive.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.MessageReferences.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.MessageReferences.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Name.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Name.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.PartitionKeyPolicy.get -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.PartitionKeyPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Partitions.get -> int?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Partitions.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Replicas.get -> short?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Replicas.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.TopicConfiguration.get -> OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.TopicConfiguration.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.TopicName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.TopicName.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.AsyncApiDocumentModel(string? DefaultContentType, OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames! HeaderNames, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel!>! Channels, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage!>! Messages, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema!>! Schemas, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!>! TopicMappings, OmniResourceSuite.Messaging.CodeGen.RecoveryContract! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Channels.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Channels.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Deconstruct(out string? DefaultContentType, out OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames! HeaderNames, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel!>! Channels, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage!>! Messages, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema!>! Schemas, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!>! TopicMappings, out OmniResourceSuite.Messaging.CodeGen.RecoveryContract! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.DefaultContentType.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Equals(OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.HeaderNames.get -> OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.HeaderNames.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Messages.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Messages.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Recovery.get -> OmniResourceSuite.Messaging.CodeGen.RecoveryContract!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Recovery.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Schemas.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Schemas.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.TopicMappings.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.TopicMappings.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.AsyncApiMessage(string! Name, string? SchemaId, string? PayloadSchemaReference, string? PayloadSchemaName, string? ContentType, System.Collections.Generic.IReadOnlyCollection<string!>! SupportedContentTypes, int? SchemaVersion) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.ContentType.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.ContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.Deconstruct(out string! Name, out string? SchemaId, out string? PayloadSchemaReference, out string? PayloadSchemaName, out string? ContentType, out System.Collections.Generic.IReadOnlyCollection<string!>! SupportedContentTypes, out int? SchemaVersion) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.Equals(OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.Name.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.Name.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.PayloadSchemaName.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.PayloadSchemaName.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.PayloadSchemaReference.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.PayloadSchemaReference.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.SchemaId.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.SchemaId.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.SchemaVersion.get -> int?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.SchemaVersion.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.SupportedContentTypes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.SupportedContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.AsyncApiSchema(string! Name, System.Text.Json.Nodes.JsonObject! Schema, string? BoundedContext, System.Collections.Generic.IReadOnlyDictionary<string!, int>! FieldIds, OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? ProtobufMetadata = null) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.BoundedContext.get -> string?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.BoundedContext.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Deconstruct(out string! Name, out System.Text.Json.Nodes.JsonObject! Schema, out string? BoundedContext, out System.Collections.Generic.IReadOnlyDictionary<string!, int>! FieldIds, out OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? ProtobufMetadata) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Equals(OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.FieldIds.get -> System.Collections.Generic.IReadOnlyDictionary<string!, int>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.FieldIds.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Name.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Name.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.ProtobufMetadata.get -> OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata?
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.ProtobufMetadata.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Schema.get -> System.Text.Json.Nodes.JsonObject!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Schema.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.AsyncApiTopicMapping(string! ChannelName, string! TopicName, string! PayloadSchemaName, string! DiscriminatorProperty, System.Collections.Generic.Dictionary<string!, string!>! SchemaMappings) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.ChannelName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.ChannelName.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.Deconstruct(out string! ChannelName, out string! TopicName, out string! PayloadSchemaName, out string! DiscriminatorProperty, out System.Collections.Generic.Dictionary<string!, string!>! SchemaMappings) -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.DiscriminatorProperty.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.DiscriminatorProperty.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.Equals(OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.PayloadSchemaName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.PayloadSchemaName.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.SchemaMappings.get -> System.Collections.Generic.Dictionary<string!, string!>!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.SchemaMappings.init -> void
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.TopicName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.TopicName.init -> void
+OmniResourceSuite.Messaging.CodeGen.CSharpEmitter
+OmniResourceSuite.Messaging.CodeGen.CSharpEmitter.CSharpEmitter(bool emitValidators = false) -> void
+OmniResourceSuite.Messaging.CodeGen.CSharpEmitter.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan!
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.AllowedContentTypes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.AllowedContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.ChannelContentTypePlan(string! DefaultContentType, System.Collections.Generic.IReadOnlyCollection<string!>! AllowedContentTypes) -> void
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.Deconstruct(out string! DefaultContentType, out System.Collections.Generic.IReadOnlyCollection<string!>! AllowedContentTypes) -> void
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.DefaultContentType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.Equals(OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.CodeGenerationRunner
+OmniResourceSuite.Messaging.CodeGen.CodeGenerationRunner.CodeGenerationRunner(System.Collections.Generic.IEnumerable<OmniResourceSuite.Messaging.CodeGen.ICodeGenerationProfile!>? additionalProfiles = null) -> void
+OmniResourceSuite.Messaging.CodeGen.CodeGenerationRunner.RunAsync(OmniResourceSuite.Messaging.CodeGen.GeneratorOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement
+OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement.None = 0 -> OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement
+OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement.Optional = 1 -> OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement
+OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement.Required = 2 -> OmniResourceSuite.Messaging.CodeGen.ConsumerIdempotencyRequirement
+OmniResourceSuite.Messaging.CodeGen.ContextPlan
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ContextPlan!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.ChannelContentTypes.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.ChannelContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.ContextName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.ContextName.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.ContextPlan(string! ContextName, string! Namespace, System.Collections.Generic.IReadOnlyCollection<string!>! Topics, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.TopicPlan!>! TopicPlans, System.Collections.Generic.IReadOnlyCollection<string!>! MessageNames, System.Collections.Generic.IReadOnlyDictionary<string!, System.Collections.Generic.IReadOnlyCollection<string!>!>! TopicMessages, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!>! TopicMappings, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan!>! ChannelContentTypes, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.MessagePlan!>! Messages, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.SchemaPlan!>! Schemas) -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Deconstruct(out string! ContextName, out string! Namespace, out System.Collections.Generic.IReadOnlyCollection<string!>! Topics, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.TopicPlan!>! TopicPlans, out System.Collections.Generic.IReadOnlyCollection<string!>! MessageNames, out System.Collections.Generic.IReadOnlyDictionary<string!, System.Collections.Generic.IReadOnlyCollection<string!>!>! TopicMessages, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!>! TopicMappings, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan!>! ChannelContentTypes, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.MessagePlan!>! Messages, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.SchemaPlan!>! Schemas) -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Equals(OmniResourceSuite.Messaging.CodeGen.ContextPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.MessageNames.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.MessageNames.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Messages.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.MessagePlan!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Messages.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Namespace.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Namespace.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Schemas.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.SchemaPlan!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Schemas.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.TopicMappings.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.TopicMappings.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.TopicMessages.get -> System.Collections.Generic.IReadOnlyDictionary<string!, System.Collections.Generic.IReadOnlyCollection<string!>!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.TopicMessages.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.TopicPlans.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.TopicPlan!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.TopicPlans.init -> void
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Topics.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.ContextPlan.Topics.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventContractCatalogModuleGenerator
+OmniResourceSuite.Messaging.CodeGen.EventContractCatalogModuleGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.EventContractCatalogModuleGenerator.EventContractCatalogModuleGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.EventRoutePlan!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.AllowedContentTypes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.AllowedContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Deconstruct(out string! Route, out string! Destination, out string! DefaultContentType, out System.Collections.Generic.IReadOnlyCollection<string!>! AllowedContentTypes, out bool IsSensitive, out bool RequiresConsumerIdempotency, out string? IdempotencyKey, out OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy! PartitionKeyPolicy, out System.Collections.Generic.IReadOnlyCollection<string!>! SchemaIds) -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.DefaultContentType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Destination.get -> string!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Destination.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Equals(OmniResourceSuite.Messaging.CodeGen.EventRoutePlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.EventRoutePlan(string! Route, string! Destination, string! DefaultContentType, System.Collections.Generic.IReadOnlyCollection<string!>! AllowedContentTypes, bool IsSensitive, bool RequiresConsumerIdempotency, string? IdempotencyKey, OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy! PartitionKeyPolicy, System.Collections.Generic.IReadOnlyCollection<string!>! SchemaIds) -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.IdempotencyKey.get -> string?
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.IdempotencyKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.IsSensitive.get -> bool
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.IsSensitive.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.PartitionKeyPolicy.get -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.PartitionKeyPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.RequiresConsumerIdempotency.get -> bool
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.RequiresConsumerIdempotency.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Route.get -> string!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Route.init -> void
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.SchemaIds.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.SchemaIds.init -> void
+OmniResourceSuite.Messaging.CodeGen.FieldIdManifest
+OmniResourceSuite.Messaging.CodeGen.FieldIdManifest.IsDirty.get -> bool
+OmniResourceSuite.Messaging.CodeGen.FieldIdManifest.PersistAsync(string! path, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.FieldIdManifest.Resolve(string! schemaName, System.Text.Json.Nodes.JsonObject! schema, System.Collections.Generic.IReadOnlyDictionary<string!, System.Text.Json.Nodes.JsonObject!>? schemaCatalog = null) -> System.Collections.Generic.IReadOnlyDictionary<string!, int>!
+OmniResourceSuite.Messaging.CodeGen.FieldIdManifest.ResolveProtobufSubtypeFieldNumber(string! baseSchemaName, string! derivedSchemaName) -> int
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.GenerationPlan!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.CatalogModuleName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.CatalogModuleName.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.CatalogRegistrationMethodName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.CatalogRegistrationMethodName.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Contexts.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ContextPlan!>!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Contexts.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Deconstruct(out string! RootNamespace, out string! PackageName, out string! CatalogModuleName, out string! CatalogRegistrationMethodName, out string? DefaultContentType, out OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames! HeaderNames, out System.Collections.Generic.IReadOnlyDictionary<string!, string!>! SchemaToTopicMap, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.EventRoutePlan!>! EventRoutes, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ContextPlan!>! Contexts, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan!>! ProtobufContracts, out OmniResourceSuite.Messaging.CodeGen.RecoveryContract! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.DefaultContentType.get -> string?
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Equals(OmniResourceSuite.Messaging.CodeGen.GenerationPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.EventRoutes.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.EventRoutePlan!>!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.EventRoutes.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.GenerationPlan(string! RootNamespace, string! PackageName, string! CatalogModuleName, string! CatalogRegistrationMethodName, string? DefaultContentType, OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames! HeaderNames, System.Collections.Generic.IReadOnlyDictionary<string!, string!>! SchemaToTopicMap, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.EventRoutePlan!>! EventRoutes, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ContextPlan!>! Contexts, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan!>! ProtobufContracts, OmniResourceSuite.Messaging.CodeGen.RecoveryContract! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.HeaderNames.get -> OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.HeaderNames.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.PackageName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.PackageName.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.ProtobufContracts.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan!>!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.ProtobufContracts.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Recovery.get -> OmniResourceSuite.Messaging.CodeGen.RecoveryContract!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Recovery.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.RootNamespace.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.RootNamespace.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.SchemaToTopicMap.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+OmniResourceSuite.Messaging.CodeGen.GenerationPlan.SchemaToTopicMap.init -> void
+OmniResourceSuite.Messaging.CodeGen.GenerationProfileNames
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.GeneratorOptions!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.CatalogModuleName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.CatalogModuleName.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.CatalogRegistrationMethodName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.CatalogRegistrationMethodName.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.ContextMappings.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.ContextMappings.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.DefaultContext.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.DefaultContext.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.EmitValidators.get -> bool
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.EmitValidators.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.Equals(OmniResourceSuite.Messaging.CodeGen.GeneratorOptions? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.FieldIdManifestPath.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.FieldIdManifestPath.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.GeneratorOptions() -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.IncludesProfile(string! name) -> bool
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.OutputDirectory.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.OutputDirectory.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.PackageName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.PackageName.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.Profiles.get -> System.Collections.Generic.IReadOnlySet<string!>!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.Profiles.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.ResolveContextFromChannel(string? channelName) -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.RootNamespace.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.RootNamespace.init -> void
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.SpecPath.get -> string!
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.SpecPath.init -> void
+OmniResourceSuite.Messaging.CodeGen.ICodeGenerationProfile
+OmniResourceSuite.Messaging.CodeGen.ICodeGenerationProfile.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, OmniResourceSuite.Messaging.CodeGen.GeneratorOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.ICodeGenerationProfile.GetExpectedFiles(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, OmniResourceSuite.Messaging.CodeGen.GeneratorOptions! options) -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.ICodeGenerationProfile.Name.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ICodeGenerationProfile.Order.get -> int
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Deconstruct(out int SchemaVersion, out string! Source, out System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner!>! OutboxOwners, out System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition!>! RetiredOutboxProducerDispositions, out System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic!>! Topics) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.KafkaProvisioningManifest(int SchemaVersion, string! Source, System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner!>! OutboxOwners, System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition!>! RetiredOutboxProducerDispositions, System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic!>! Topics) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.OutboxOwners.get -> System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.OutboxOwners.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.RetiredOutboxProducerDispositions.get -> System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.RetiredOutboxProducerDispositions.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.SchemaVersion.get -> int
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.SchemaVersion.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Source.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Source.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Topics.get -> System.Collections.Generic.IReadOnlyList<OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Topics.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Audience.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Audience.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.CallerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.CallerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Deconstruct(out string! CallerKey, out string! Topic, out string! PrefixTemplate, out string! Audience, out string! Scope, out string! KubernetesServiceAccountKey) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.KafkaProvisioningManifestArchiveVerifier(string! CallerKey, string! Topic, string! PrefixTemplate, string! Audience, string! Scope, string! KubernetesServiceAccountKey) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.KubernetesServiceAccountKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.KubernetesServiceAccountKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.PrefixTemplate.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.PrefixTemplate.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Scope.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Scope.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Topic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Topic.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.ConsumerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.ConsumerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.Deconstruct(out string! ConsumerKey, out string! KeyReference, out string! KeyVersion, out string! Retention, out string! ReconciliationWorker, out int HardRowLimit, out long HardEncryptedByteLimit, out decimal WarningUtilization) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.HardEncryptedByteLimit.get -> long
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.HardEncryptedByteLimit.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.HardRowLimit.get -> int
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.HardRowLimit.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.KafkaProvisioningManifestEscrow(string! ConsumerKey, string! KeyReference, string! KeyVersion, string! Retention, string! ReconciliationWorker, int HardRowLimit, long HardEncryptedByteLimit, decimal WarningUtilization) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.KeyReference.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.KeyReference.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.KeyVersion.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.KeyVersion.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.ReconciliationWorker.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.ReconciliationWorker.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.Retention.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.Retention.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.WarningUtilization.get -> decimal
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.WarningUtilization.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestGenerator
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestGenerator.KafkaProvisioningManifestGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.DbContext.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.DbContext.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.Deconstruct(out string! OwnerKey, out string! DbContext, out string! MarkerType, out System.Collections.Generic.IReadOnlyList<string!>! Topics) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.KafkaProvisioningManifestOutboxOwner(string! OwnerKey, string! DbContext, string! MarkerType, System.Collections.Generic.IReadOnlyList<string!>! Topics) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.MarkerType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.MarkerType.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.OwnerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.OwnerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.Topics.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.Topics.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Deconstruct(out string! Mode, out string? Property) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.KafkaProvisioningManifestPartitionKey(string! Mode, string? Property) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Mode.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Mode.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Property.get -> string?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Property.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ArchiveVerifier.get -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ArchiveVerifier.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.Deconstruct(out string! RecoveryClass, out string! SourceMechanism, out string! DlqPolicy, out bool ExternalArchiveRequired, out string! OffsetStrategy, out string! ReplayWindow, out string! ObjectiveReference, out System.Collections.Generic.IReadOnlyList<string!>! OutboxProducers, out OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? ValidationRoute, out OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? ArchiveVerifier, out OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? Escrow) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.DlqPolicy.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.DlqPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.Escrow.get -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.Escrow.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ExternalArchiveRequired.get -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ExternalArchiveRequired.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.KafkaProvisioningManifestRecovery(string! RecoveryClass, string! SourceMechanism, string! DlqPolicy, bool ExternalArchiveRequired, string! OffsetStrategy, string! ReplayWindow, string! ObjectiveReference, System.Collections.Generic.IReadOnlyList<string!>! OutboxProducers, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? ValidationRoute, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? ArchiveVerifier, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? Escrow) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ObjectiveReference.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ObjectiveReference.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.OffsetStrategy.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.OffsetStrategy.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.OutboxProducers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.OutboxProducers.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.RecoveryClass.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.RecoveryClass.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ReplayWindow.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ReplayWindow.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.SourceMechanism.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.SourceMechanism.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ValidationRoute.get -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ValidationRoute.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Deconstruct(out string! Topic, out string! OutboxOwnerKey, out string! Disposition, out string! Reason) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Disposition.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Disposition.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.KafkaProvisioningManifestRetiredOutboxProducerDisposition(string! Topic, string! OutboxOwnerKey, string! Disposition, string! Reason) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.OutboxOwnerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.OutboxOwnerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Reason.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Reason.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Topic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Topic.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.AllowedContentTypes.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.AllowedContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Context.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Context.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Deconstruct(out string! Context, out string! Topic, out System.Collections.Generic.IReadOnlyList<string!>! SchemaIds, out System.Collections.Generic.IReadOnlyList<string!>! MessageNames, out string! DefaultContentType, out System.Collections.Generic.IReadOnlyList<string!>! AllowedContentTypes, out bool IsSensitive, out bool RequiresConsumerIdempotency, out string? IdempotencyKey, out OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey! PartitionKey, out int? Partitions, out short? Replicas, out System.Collections.Generic.IReadOnlyDictionary<string!, string!>? TopicConfiguration, out string! DlqTopic, out OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.DefaultContentType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.DlqTopic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.DlqTopic.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.IdempotencyKey.get -> string?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.IdempotencyKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.IsSensitive.get -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.IsSensitive.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.KafkaProvisioningManifestTopic(string! Context, string! Topic, System.Collections.Generic.IReadOnlyList<string!>! SchemaIds, System.Collections.Generic.IReadOnlyList<string!>! MessageNames, string! DefaultContentType, System.Collections.Generic.IReadOnlyList<string!>! AllowedContentTypes, bool IsSensitive, bool RequiresConsumerIdempotency, string? IdempotencyKey, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey! PartitionKey, int? Partitions, short? Replicas, System.Collections.Generic.IReadOnlyDictionary<string!, string!>? TopicConfiguration, string! DlqTopic, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.MessageNames.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.MessageNames.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.PartitionKey.get -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.PartitionKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Partitions.get -> int?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Partitions.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Recovery.get -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Recovery.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Replicas.get -> short?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Replicas.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.RequiresConsumerIdempotency.get -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.RequiresConsumerIdempotency.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.SchemaIds.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.SchemaIds.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Topic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Topic.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.TopicConfiguration.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.TopicConfiguration.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.AcceptedSchemaIds.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.AcceptedSchemaIds.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ConsumerGroupPolicy.get -> string?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ConsumerGroupPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ConsumerIdentity.get -> string?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ConsumerIdentity.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Deconstruct(out string! Mode, out string! Destination, out System.Collections.Generic.IReadOnlyList<string!>! AcceptedSchemaIds, out string? ProducerIdentity, out string? ConsumerIdentity, out string? ConsumerGroupPolicy, out string? ReplayDlqTopic) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Destination.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Destination.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.KafkaProvisioningManifestValidationRoute(string! Mode, string! Destination, System.Collections.Generic.IReadOnlyList<string!>! AcceptedSchemaIds, string? ProducerIdentity, string? ConsumerIdentity, string? ConsumerGroupPolicy, string? ReplayDlqTopic) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Mode.get -> string!
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Mode.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ProducerIdentity.get -> string?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ProducerIdentity.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ReplayDlqTopic.get -> string?
+OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ReplayDlqTopic.init -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration!
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.Deconstruct(out System.Collections.Generic.IReadOnlyDictionary<string!, string!>! Properties) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.Equals(OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.KafkaTopicConfiguration(System.Collections.Generic.IReadOnlyDictionary<string!, string!>! Properties) -> void
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.Properties.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.Properties.init -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.MessagePlan!
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.Deconstruct(out string! Name, out string? SchemaId, out string! TypeName, out string! DefaultContentType, out System.Collections.Generic.IReadOnlyCollection<string!>! SupportedContentTypes, out int SchemaVersion) -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.DefaultContentType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.Equals(OmniResourceSuite.Messaging.CodeGen.MessagePlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.MessagePlan(string! Name, string? SchemaId, string! TypeName, string! DefaultContentType, System.Collections.Generic.IReadOnlyCollection<string!>! SupportedContentTypes, int SchemaVersion) -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.Name.get -> string!
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.Name.init -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.SchemaId.get -> string?
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.SchemaId.init -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.SchemaVersion.get -> int
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.SchemaVersion.init -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.SupportedContentTypes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.SupportedContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.TypeName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.MessagePlan.TypeName.init -> void
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames!
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.ContentType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.ContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.Deconstruct(out string! ContentType, out string! SchemaId, out string! SchemaVersion) -> void
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.Equals(OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.OmniHeaderNames(string! ContentType, string! SchemaId, string! SchemaVersion) -> void
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.SchemaId.get -> string!
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.SchemaId.init -> void
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.SchemaVersion.get -> string!
+OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.SchemaVersion.init -> void
+OmniResourceSuite.Messaging.CodeGen.OmniHeadersGenerator
+OmniResourceSuite.Messaging.CodeGen.OmniHeadersGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.OmniHeadersGenerator.OmniHeadersGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition!
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.DbContext.get -> string!
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.DbContext.init -> void
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.Deconstruct(out string! OwnerKey, out string! DbContext, out string! MarkerType) -> void
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.Equals(OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.MarkerType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.MarkerType.init -> void
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.OutboxOwnerDefinition(string! OwnerKey, string! DbContext, string! MarkerType) -> void
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.OwnerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.OwnerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.OutputPlanner
+OmniResourceSuite.Messaging.CodeGen.OutputPlanner.Build(OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel! document) -> OmniResourceSuite.Messaging.CodeGen.GenerationPlan!
+OmniResourceSuite.Messaging.CodeGen.OutputPlanner.OutputPlanner(OmniResourceSuite.Messaging.CodeGen.GeneratorOptions! options) -> void
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy!
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Deconstruct(out OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode Mode, out string? Property) -> void
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Equals(OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Mode.get -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Mode.init -> void
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.PartitionKeyPolicy(OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode Mode, string? Property) -> void
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Property.get -> string?
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Property.init -> void
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode.ByProperty = 1 -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode
+OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode.None = 0 -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicyMode
+OmniResourceSuite.Messaging.CodeGen.Program
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan!
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.ContractTypeName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.ContractTypeName.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.Deconstruct(out string! ContractTypeName, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan!>! Subtypes, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan!>! MemberDefaults) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.Equals(OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.MemberDefaults.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan!>!
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.MemberDefaults.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.ProtobufContractMetadataPlan(string! ContractTypeName, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan!>! Subtypes, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan!>! MemberDefaults) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.Subtypes.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan!>!
+OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.Subtypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata!
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.Deconstruct(out int FieldNumber, out string! EnumSchemaName, out int Value, out bool IsInline) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.EnumSchemaName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.EnumSchemaName.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.Equals(OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.FieldNumber.get -> int
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.FieldNumber.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.IsInline.get -> bool
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.IsInline.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.ProtobufEnumDefaultMetadata(int FieldNumber, string! EnumSchemaName, int Value, bool IsInline = false) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.Value.get -> int
+OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.Value.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan!
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.Deconstruct(out int FieldNumber, out string! EnumTypeName, out int Value) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.EnumTypeName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.EnumTypeName.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.Equals(OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.FieldNumber.get -> int
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.FieldNumber.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.ProtobufMemberDefaultMetadataPlan(int FieldNumber, string! EnumTypeName, int Value) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.Value.get -> int
+OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.Value.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata!
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.BaseSchemaName.get -> string?
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.BaseSchemaName.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.Deconstruct(out string? BaseSchemaName, out int? SubtypeFieldNumber, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata!>! EnumDefaults) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.EnumDefaults.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata!>!
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.EnumDefaults.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.Equals(OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.ProtobufSchemaMetadata(string? BaseSchemaName, int? SubtypeFieldNumber, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata!>! EnumDefaults) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.SubtypeFieldNumber.get -> int?
+OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.SubtypeFieldNumber.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan!
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.Deconstruct(out int FieldNumber, out string! DerivedTypeName) -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.DerivedTypeName.get -> string!
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.DerivedTypeName.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.Equals(OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.FieldNumber.get -> int
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.FieldNumber.init -> void
+OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.ProtobufSubtypeMetadataPlan(int FieldNumber, string! DerivedTypeName) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Audience.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Audience.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.CallerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.CallerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Deconstruct(out string! CallerKey, out string! Topic, out string! PrefixTemplate, out string! Audience, out string! Scope, out string! KubernetesServiceAccountKey) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Equals(OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.KubernetesServiceAccountKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.KubernetesServiceAccountKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.PrefixTemplate.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.PrefixTemplate.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.RecoveryArchiveVerifierPolicy(string! CallerKey, string! Topic, string! PrefixTemplate, string! Audience, string! Scope, string! KubernetesServiceAccountKey) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Scope.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Scope.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Topic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Topic.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.RecoveryContract!
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.Deconstruct(out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition!>! OutboxOwners, out System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy!>! Topics, out System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition!>! RetiredOutboxProducerDispositions) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.Equals(OmniResourceSuite.Messaging.CodeGen.RecoveryContract? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.OutboxOwners.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition!>!
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.OutboxOwners.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.RecoveryContract(System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition!>! OutboxOwners, System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy!>! Topics, System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition!>! RetiredOutboxProducerDispositions) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.RetiredOutboxProducerDispositions.get -> System.Collections.Generic.IReadOnlyCollection<OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition!>!
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.RetiredOutboxProducerDispositions.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy!>!
+OmniResourceSuite.Messaging.CodeGen.RecoveryContract.Topics.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy!
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.ConsumerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.ConsumerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.Deconstruct(out string! ConsumerKey, out string! KeyReference, out string! KeyVersion, out string! Retention, out string! ReconciliationWorker, out int HardRowLimit, out long HardEncryptedByteLimit, out decimal WarningUtilization) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.Equals(OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.HardEncryptedByteLimit.get -> long
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.HardEncryptedByteLimit.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.HardRowLimit.get -> int
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.HardRowLimit.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.KeyReference.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.KeyReference.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.KeyVersion.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.KeyVersion.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.ReconciliationWorker.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.ReconciliationWorker.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.RecoveryEscrowPolicy(string! ConsumerKey, string! KeyReference, string! KeyVersion, string! Retention, string! ReconciliationWorker, int HardRowLimit, long HardEncryptedByteLimit, decimal WarningUtilization) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.Retention.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.Retention.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.WarningUtilization.get -> decimal
+OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.WarningUtilization.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ArchiveVerifier.get -> OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy?
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ArchiveVerifier.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.Deconstruct(out string! RecoveryClass, out string! SourceMechanism, out string! DlqPolicy, out bool ExternalArchiveRequired, out string! OffsetStrategy, out string! ReplayWindow, out string! ObjectiveReference, out System.Collections.Generic.IReadOnlyList<string!>! OutboxProducers, out OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? ValidationRoute, out OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? ArchiveVerifier, out OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? Escrow) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.DlqPolicy.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.DlqPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.Equals(OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.Escrow.get -> OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy?
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.Escrow.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ExternalArchiveRequired.get -> bool
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ExternalArchiveRequired.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ObjectiveReference.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ObjectiveReference.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.OffsetStrategy.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.OffsetStrategy.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.OutboxProducers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.OutboxProducers.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.RecoveryClass.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.RecoveryClass.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.RecoveryTopicPolicy(string! RecoveryClass, string! SourceMechanism, string! DlqPolicy, bool ExternalArchiveRequired, string! OffsetStrategy, string! ReplayWindow, string! ObjectiveReference, System.Collections.Generic.IReadOnlyList<string!>! OutboxProducers, OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? ValidationRoute, OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? ArchiveVerifier, OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? Escrow) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ReplayWindow.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ReplayWindow.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.SourceMechanism.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.SourceMechanism.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ValidationRoute.get -> OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute?
+OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ValidationRoute.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute!
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.AcceptedSchemaIds.get -> System.Collections.Generic.IReadOnlyList<string!>!
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.AcceptedSchemaIds.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ConsumerGroupPolicy.get -> string?
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ConsumerGroupPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ConsumerIdentity.get -> string?
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ConsumerIdentity.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Deconstruct(out string! Mode, out string! Destination, out System.Collections.Generic.IReadOnlyList<string!>! AcceptedSchemaIds, out string? ProducerIdentity, out string? ConsumerIdentity, out string? ConsumerGroupPolicy, out string? ReplayDlqTopic) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Destination.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Destination.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Equals(OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Mode.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Mode.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ProducerIdentity.get -> string?
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ProducerIdentity.init -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.RecoveryValidationRoute(string! Mode, string! Destination, System.Collections.Generic.IReadOnlyList<string!>! AcceptedSchemaIds, string? ProducerIdentity, string? ConsumerIdentity, string? ConsumerGroupPolicy, string? ReplayDlqTopic) -> void
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ReplayDlqTopic.get -> string?
+OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ReplayDlqTopic.init -> void
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition!
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Deconstruct(out string! Topic, out string! OutboxOwnerKey, out string! Disposition, out string! Reason) -> void
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Disposition.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Disposition.init -> void
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Equals(OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.OutboxOwnerKey.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.OutboxOwnerKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Reason.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Reason.init -> void
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.RetiredOutboxProducerDisposition(string! Topic, string! OutboxOwnerKey, string! Disposition, string! Reason) -> void
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Topic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Topic.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaDescriptorGenerator
+OmniResourceSuite.Messaging.CodeGen.SchemaDescriptorGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.SchemaDescriptorGenerator.SchemaDescriptorGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.SchemaPlan!
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Deconstruct(out string! Name, out System.Text.Json.Nodes.JsonObject! Schema, out System.Collections.Generic.IReadOnlyCollection<string!>! Dependencies, out bool IsPrimary, out bool IsExternal, out System.Collections.Generic.IReadOnlyDictionary<string!, int>! FieldIds) -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Dependencies.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Dependencies.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Equals(OmniResourceSuite.Messaging.CodeGen.SchemaPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.FieldIds.get -> System.Collections.Generic.IReadOnlyDictionary<string!, int>!
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.FieldIds.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.IsExternal.get -> bool
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.IsExternal.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.IsPrimary.get -> bool
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.IsPrimary.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Name.get -> string!
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Name.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Schema.get -> System.Text.Json.Nodes.JsonObject!
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Schema.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaPlan.SchemaPlan(string! Name, System.Text.Json.Nodes.JsonObject! Schema, System.Collections.Generic.IReadOnlyCollection<string!>! Dependencies, bool IsPrimary, bool IsExternal, System.Collections.Generic.IReadOnlyDictionary<string!, int>! FieldIds) -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaRegistryGenerator
+OmniResourceSuite.Messaging.CodeGen.SchemaRegistryGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.SchemaRegistryGenerator.SchemaRegistryGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaToTopicMapGenerator
+OmniResourceSuite.Messaging.CodeGen.SchemaToTopicMapGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.SchemaToTopicMapGenerator.SchemaToTopicMapGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions!
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.Equals(OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.RequireKafkaContract.get -> bool
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.RequireKafkaContract.init -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.SchemaTransformationOptions() -> void
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformer
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformer.LoadAsync(string! path, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel!>!
+OmniResourceSuite.Messaging.CodeGen.SchemaTransformer.SchemaTransformer(OmniResourceSuite.Messaging.CodeGen.FieldIdManifest? fieldIdManifest = null, OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions? options = null) -> void
+OmniResourceSuite.Messaging.CodeGen.TopicCatalogGenerator
+OmniResourceSuite.Messaging.CodeGen.TopicCatalogGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.TopicCatalogGenerator.TopicCatalogGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.TopicConstantsGenerator
+OmniResourceSuite.Messaging.CodeGen.TopicConstantsGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.TopicConstantsGenerator.TopicConstantsGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.<Clone>$() -> OmniResourceSuite.Messaging.CodeGen.TopicPlan!
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.AllowedContentTypes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.AllowedContentTypes.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Deconstruct(out string! Topic, out string! DefaultContentType, out System.Collections.Generic.IReadOnlyCollection<string!>! AllowedContentTypes, out bool IsSensitive, out bool RequiresConsumerIdempotency, out string? IdempotencyKey, out OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy! PartitionKeyPolicy, out int? Partitions, out short? Replicas, out OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? TopicConfiguration, out OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.DefaultContentType.get -> string!
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.DefaultContentType.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Equals(OmniResourceSuite.Messaging.CodeGen.TopicPlan? other) -> bool
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.IdempotencyKey.get -> string?
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.IdempotencyKey.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.IsSensitive.get -> bool
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.IsSensitive.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.PartitionKeyPolicy.get -> OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy!
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.PartitionKeyPolicy.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Partitions.get -> int?
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Partitions.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Recovery.get -> OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy!
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Recovery.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Replicas.get -> short?
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Replicas.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.RequiresConsumerIdempotency.get -> bool
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.RequiresConsumerIdempotency.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Topic.get -> string!
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.Topic.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.TopicConfiguration.get -> OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration?
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.TopicConfiguration.init -> void
+OmniResourceSuite.Messaging.CodeGen.TopicPlan.TopicPlan(string! Topic, string! DefaultContentType, System.Collections.Generic.IReadOnlyCollection<string!>! AllowedContentTypes, bool IsSensitive, bool RequiresConsumerIdempotency, string? IdempotencyKey, OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy! PartitionKeyPolicy, int? Partitions, short? Replicas, OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? TopicConfiguration, OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy! Recovery) -> void
+OmniResourceSuite.Messaging.CodeGen.TopicRegistryGenerator
+OmniResourceSuite.Messaging.CodeGen.TopicRegistryGenerator.EmitAsync(OmniResourceSuite.Messaging.CodeGen.GenerationPlan! plan, string! outputDirectory, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+OmniResourceSuite.Messaging.CodeGen.TopicRegistryGenerator.TopicRegistryGenerator() -> void
+OmniResourceSuite.Messaging.CodeGen.ValidatorEmitter
+const OmniResourceSuite.Messaging.CodeGen.GenerationProfileNames.Kafka = "kafka" -> string!
+const OmniResourceSuite.Messaging.CodeGen.GenerationProfileNames.Neutral = "neutral" -> string!
+const OmniResourceSuite.Messaging.CodeGen.GenerationProfileNames.OmniV1 = "omni-v1" -> string!
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ContextPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ContextPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ContextPlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.GenerationPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.GenerationPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.GenerationPlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.MessagePlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.MessagePlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.MessagePlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.RecoveryContract.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.RecoveryContract.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.RecoveryContract.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.SchemaPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.SchemaPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.SchemaPlan.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.ToString() -> string!
+override OmniResourceSuite.Messaging.CodeGen.TopicPlan.Equals(object? obj) -> bool
+override OmniResourceSuite.Messaging.CodeGen.TopicPlan.GetHashCode() -> int
+override OmniResourceSuite.Messaging.CodeGen.TopicPlan.ToString() -> string!
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.operator !=(OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel.operator ==(OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiChannel? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.operator !=(OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel.operator ==(OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiDocumentModel? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.operator !=(OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage.operator ==(OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiMessage? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.operator !=(OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema.operator ==(OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiSchema? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.operator !=(OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping.operator ==(OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping? left, OmniResourceSuite.Messaging.CodeGen.AsyncApiTopicMapping? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.operator !=(OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan? left, OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan.operator ==(OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan? left, OmniResourceSuite.Messaging.CodeGen.ChannelContentTypePlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ContextPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.ContextPlan? left, OmniResourceSuite.Messaging.CodeGen.ContextPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ContextPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.ContextPlan? left, OmniResourceSuite.Messaging.CodeGen.ContextPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.operator !=(OmniResourceSuite.Messaging.CodeGen.EventRoutePlan? left, OmniResourceSuite.Messaging.CodeGen.EventRoutePlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.EventRoutePlan.operator ==(OmniResourceSuite.Messaging.CodeGen.EventRoutePlan? left, OmniResourceSuite.Messaging.CodeGen.EventRoutePlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.FieldIdManifest.CreateInMemory() -> OmniResourceSuite.Messaging.CodeGen.FieldIdManifest!
+static OmniResourceSuite.Messaging.CodeGen.FieldIdManifest.LoadAsync(string! path, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<OmniResourceSuite.Messaging.CodeGen.FieldIdManifest!>!
+static OmniResourceSuite.Messaging.CodeGen.GenerationPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.GenerationPlan? left, OmniResourceSuite.Messaging.CodeGen.GenerationPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.GenerationPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.GenerationPlan? left, OmniResourceSuite.Messaging.CodeGen.GenerationPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.FromArgs(string![]! args) -> OmniResourceSuite.Messaging.CodeGen.GeneratorOptions!
+static OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.operator !=(OmniResourceSuite.Messaging.CodeGen.GeneratorOptions? left, OmniResourceSuite.Messaging.CodeGen.GeneratorOptions? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.operator ==(OmniResourceSuite.Messaging.CodeGen.GeneratorOptions? left, OmniResourceSuite.Messaging.CodeGen.GeneratorOptions? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifest? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestArchiveVerifier? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestEscrow? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestOutboxOwner? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestPartitionKey? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRecovery? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestRetiredOutboxProducerDisposition? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestTopic? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? left, OmniResourceSuite.Messaging.CodeGen.KafkaProvisioningManifestValidationRoute? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.operator !=(OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? left, OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration.operator ==(OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? left, OmniResourceSuite.Messaging.CodeGen.KafkaTopicConfiguration? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.MessagePlan.operator !=(OmniResourceSuite.Messaging.CodeGen.MessagePlan? left, OmniResourceSuite.Messaging.CodeGen.MessagePlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.MessagePlan.operator ==(OmniResourceSuite.Messaging.CodeGen.MessagePlan? left, OmniResourceSuite.Messaging.CodeGen.MessagePlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.operator !=(OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames? left, OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames.operator ==(OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames? left, OmniResourceSuite.Messaging.CodeGen.OmniHeaderNames? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.operator !=(OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition? left, OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition.operator ==(OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition? left, OmniResourceSuite.Messaging.CodeGen.OutboxOwnerDefinition? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.operator !=(OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy? left, OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy.operator ==(OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy? left, OmniResourceSuite.Messaging.CodeGen.PartitionKeyPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.Program.Main(string![]! args) -> System.Threading.Tasks.Task!
+static OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan? left, OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan? left, OmniResourceSuite.Messaging.CodeGen.ProtobufContractMetadataPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.operator !=(OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata? left, OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata.operator ==(OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata? left, OmniResourceSuite.Messaging.CodeGen.ProtobufEnumDefaultMetadata? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan? left, OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan? left, OmniResourceSuite.Messaging.CodeGen.ProtobufMemberDefaultMetadataPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.operator !=(OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? left, OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata.operator ==(OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? left, OmniResourceSuite.Messaging.CodeGen.ProtobufSchemaMetadata? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan? left, OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan? left, OmniResourceSuite.Messaging.CodeGen.ProtobufSubtypeMetadataPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.operator !=(OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? left, OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy.operator ==(OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? left, OmniResourceSuite.Messaging.CodeGen.RecoveryArchiveVerifierPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryContract.operator !=(OmniResourceSuite.Messaging.CodeGen.RecoveryContract? left, OmniResourceSuite.Messaging.CodeGen.RecoveryContract? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryContract.operator ==(OmniResourceSuite.Messaging.CodeGen.RecoveryContract? left, OmniResourceSuite.Messaging.CodeGen.RecoveryContract? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.operator !=(OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? left, OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy.operator ==(OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? left, OmniResourceSuite.Messaging.CodeGen.RecoveryEscrowPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.operator !=(OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy? left, OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy.operator ==(OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy? left, OmniResourceSuite.Messaging.CodeGen.RecoveryTopicPolicy? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.operator !=(OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? left, OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute.operator ==(OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? left, OmniResourceSuite.Messaging.CodeGen.RecoveryValidationRoute? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.operator !=(OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition? left, OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition.operator ==(OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition? left, OmniResourceSuite.Messaging.CodeGen.RetiredOutboxProducerDisposition? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.SchemaPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.SchemaPlan? left, OmniResourceSuite.Messaging.CodeGen.SchemaPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.SchemaPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.SchemaPlan? left, OmniResourceSuite.Messaging.CodeGen.SchemaPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.operator !=(OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions? left, OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions.operator ==(OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions? left, OmniResourceSuite.Messaging.CodeGen.SchemaTransformationOptions? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.TopicPlan.operator !=(OmniResourceSuite.Messaging.CodeGen.TopicPlan? left, OmniResourceSuite.Messaging.CodeGen.TopicPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.TopicPlan.operator ==(OmniResourceSuite.Messaging.CodeGen.TopicPlan? left, OmniResourceSuite.Messaging.CodeGen.TopicPlan? right) -> bool
+static OmniResourceSuite.Messaging.CodeGen.ValidatorEmitter.EmitValidators(OmniResourceSuite.Messaging.CodeGen.ContextPlan! context, NJsonSchema.CodeGeneration.CSharp.CSharpTypeResolver! resolver, System.Collections.Generic.ISet<string!>! emittedTypes) -> System.Collections.Generic.IReadOnlyCollection<string!>!

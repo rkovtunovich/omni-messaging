@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Idempotency.EFCore</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Idempotency.EFCore</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.Idempotency</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>EF Core-backed idempotency storage and cleanup services for OmniResourceSuite messaging consumers.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+    <ProjectReference Include="../OmniResourceSuite.Core.Identifiers/Core.Identifiers.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+  </ItemGroup>
+</Project>

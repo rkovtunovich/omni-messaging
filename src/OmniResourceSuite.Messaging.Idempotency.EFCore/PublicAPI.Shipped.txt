@@ -1,0 +1,55 @@
+#nullable enable
+Infrastructure.Messaging.Idempotency.ConsumerIdempotencyCleanupService<TDbContext>
+Infrastructure.Messaging.Idempotency.ConsumerIdempotencyCleanupService<TDbContext>.ConsumerIdempotencyCleanupService(Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!>! options, System.TimeProvider! timeProvider, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Idempotency.ConsumerIdempotencyCleanupService<TDbContext!>!>! logger) -> void
+Infrastructure.Messaging.Idempotency.EfCoreConsumerIdempotencyStore<TDbContext>
+Infrastructure.Messaging.Idempotency.EfCoreConsumerIdempotencyStore<TDbContext>.EfCoreConsumerIdempotencyStore(TDbContext! dbContext, System.TimeProvider! timeProvider, Core.Abstraction.Services.IGuidGenerator! guidGenerator) -> void
+Infrastructure.Messaging.Idempotency.EfCoreConsumerIdempotencyStore<TDbContext>.MarkCompletedAsync(System.Guid recordId, string! ownerId, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Idempotency.EfCoreConsumerIdempotencyStore<TDbContext>.MarkFailedAsync(System.Guid recordId, string! ownerId, string! reason, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Idempotency.EfCoreConsumerIdempotencyStore<TDbContext>.TryClaimAsync(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken! token, string! ownerId, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim!>!
+Infrastructure.Messaging.Idempotency.EfCoreConsumerRetryAttemptStore<TDbContext>
+Infrastructure.Messaging.Idempotency.EfCoreConsumerRetryAttemptStore<TDbContext>.ClearAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<bool>!
+Infrastructure.Messaging.Idempotency.EfCoreConsumerRetryAttemptStore<TDbContext>.EfCoreConsumerRetryAttemptStore(TDbContext! dbContext, System.TimeProvider! timeProvider, Core.Abstraction.Services.IGuidGenerator! guidGenerator) -> void
+Infrastructure.Messaging.Idempotency.EfCoreConsumerRetryAttemptStore<TDbContext>.IncrementAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata! metadata, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt!>!
+Infrastructure.Messaging.Idempotency.EfCoreIdempotencyServiceCollectionExtensions
+Infrastructure.Messaging.Idempotency.IConsumerIdempotencyDbContext
+Infrastructure.Messaging.Idempotency.IConsumerIdempotencyDbContext.ProcessedMessages.get -> Microsoft.EntityFrameworkCore.DbSet<Infrastructure.Messaging.Idempotency.ProcessedMessageEntity!>!
+Infrastructure.Messaging.Idempotency.IConsumerIdempotencyDbContext.SaveChangesAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<int>!
+Infrastructure.Messaging.Idempotency.IdempotencyModelBuilderExtensions
+Infrastructure.Messaging.Idempotency.IdempotencyProcessingState
+Infrastructure.Messaging.Idempotency.IdempotencyProcessingState.Completed = 1 -> Infrastructure.Messaging.Idempotency.IdempotencyProcessingState
+Infrastructure.Messaging.Idempotency.IdempotencyProcessingState.Failed = 2 -> Infrastructure.Messaging.Idempotency.IdempotencyProcessingState
+Infrastructure.Messaging.Idempotency.IdempotencyProcessingState.InProgress = 0 -> Infrastructure.Messaging.Idempotency.IdempotencyProcessingState
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Attempt.get -> int
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Attempt.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.CompletedAtUtc.get -> System.DateTimeOffset?
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.CompletedAtUtc.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.ContractId.get -> string?
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.ContractId.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.ContractVersion.get -> int?
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.ContractVersion.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.FailedAtUtc.get -> System.DateTimeOffset?
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.FailedAtUtc.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.FirstSeenAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.FirstSeenAtUtc.init -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Id.get -> System.Guid
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Id.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Key.get -> string!
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Key.init -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.LastError.get -> string?
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.LastError.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.LastSeenAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.LastSeenAtUtc.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.LogicalRoute.get -> string?
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.LogicalRoute.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.OwnerId.get -> string!
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.OwnerId.set -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.ProcessedMessageEntity() -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Scope.get -> string!
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.Scope.init -> void
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.State.get -> Infrastructure.Messaging.Idempotency.IdempotencyProcessingState
+Infrastructure.Messaging.Idempotency.ProcessedMessageEntity.State.set -> void
+static Infrastructure.Messaging.Idempotency.EfCoreIdempotencyServiceCollectionExtensions.AddConsumerIdempotency<TDbContext>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Idempotency.EfCoreIdempotencyServiceCollectionExtensions.AddEfCoreConsumerIdempotency<TDbContext>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Idempotency.IdempotencyModelBuilderExtensions.ConfigureConsumerIdempotency(this Microsoft.EntityFrameworkCore.Metadata.Builders.EntityTypeBuilder<Infrastructure.Messaging.Idempotency.ProcessedMessageEntity!>! builder) -> void
+static Infrastructure.Messaging.Idempotency.IdempotencyModelBuilderExtensions.ConfigureConsumerIdempotency(this Microsoft.EntityFrameworkCore.ModelBuilder! modelBuilder) -> void

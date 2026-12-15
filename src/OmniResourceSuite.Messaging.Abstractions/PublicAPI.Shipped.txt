@@ -1,0 +1,145 @@
+#nullable enable
+Contracts.Events.Generated.OmniHeaders
+Contracts.Events.IEvent
+Contracts.Events.IEvent.ActivityId.get -> string?
+Contracts.Events.IEvent.ActivityType.get -> string?
+Contracts.Events.IEvent.CorrelationId.get -> string?
+Contracts.Events.IEvent.EventId.get -> System.Guid
+Contracts.Events.IEvent.EventType.get -> string!
+Contracts.Events.IEvent.OccurredOn.get -> System.DateTime
+Contracts.Events.IEvent.SchemaId.get -> string!
+Contracts.Events.IEvent.Version.get -> int
+Contracts.Events.IMutableEventEnvelopeMetadata
+Contracts.Events.IMutableEventEnvelopeMetadata.CorrelationId.get -> string?
+Contracts.Events.IMutableEventEnvelopeMetadata.CorrelationId.set -> void
+Contracts.Events.IMutableEventEnvelopeMetadata.EventId.get -> System.Guid
+Contracts.Events.IMutableEventEnvelopeMetadata.EventId.set -> void
+Contracts.Events.IMutableEventEnvelopeMetadata.EventType.get -> string!
+Contracts.Events.IMutableEventEnvelopeMetadata.EventType.set -> void
+Contracts.Events.IMutableEventEnvelopeMetadata.SchemaId.get -> string!
+Contracts.Events.IMutableEventEnvelopeMetadata.SchemaId.set -> void
+Contracts.Events.IMutableEventEnvelopeMetadata.Version.get -> int
+Contracts.Events.IMutableEventEnvelopeMetadata.Version.set -> void
+Contracts.Events.UnknownEventEnvelope
+Contracts.Events.UnknownEventEnvelope.<Clone>$() -> Contracts.Events.UnknownEventEnvelope!
+Contracts.Events.UnknownEventEnvelope.ActivityId.get -> string?
+Contracts.Events.UnknownEventEnvelope.ActivityId.init -> void
+Contracts.Events.UnknownEventEnvelope.ActivityType.get -> string?
+Contracts.Events.UnknownEventEnvelope.ActivityType.init -> void
+Contracts.Events.UnknownEventEnvelope.ContentType.get -> string?
+Contracts.Events.UnknownEventEnvelope.ContentType.init -> void
+Contracts.Events.UnknownEventEnvelope.CorrelationId.get -> string?
+Contracts.Events.UnknownEventEnvelope.CorrelationId.init -> void
+Contracts.Events.UnknownEventEnvelope.Equals(Contracts.Events.UnknownEventEnvelope? other) -> bool
+Contracts.Events.UnknownEventEnvelope.EventId.get -> System.Guid
+Contracts.Events.UnknownEventEnvelope.EventId.init -> void
+Contracts.Events.UnknownEventEnvelope.EventType.get -> string!
+Contracts.Events.UnknownEventEnvelope.OccurredOn.get -> System.DateTimeOffset
+Contracts.Events.UnknownEventEnvelope.OccurredOn.init -> void
+Contracts.Events.UnknownEventEnvelope.RawEventType.get -> string?
+Contracts.Events.UnknownEventEnvelope.RawEventType.init -> void
+Contracts.Events.UnknownEventEnvelope.RawPayload.get -> string!
+Contracts.Events.UnknownEventEnvelope.RawPayloadBytes.get -> System.ReadOnlyMemory<byte>
+Contracts.Events.UnknownEventEnvelope.RawPayloadBytes.init -> void
+Contracts.Events.UnknownEventEnvelope.RawSchemaId.get -> string?
+Contracts.Events.UnknownEventEnvelope.RawSchemaId.init -> void
+Contracts.Events.UnknownEventEnvelope.RawSchemaVersion.get -> int?
+Contracts.Events.UnknownEventEnvelope.RawSchemaVersion.init -> void
+Contracts.Events.UnknownEventEnvelope.SchemaId.get -> string!
+Contracts.Events.UnknownEventEnvelope.UnknownEventEnvelope() -> void
+Contracts.Events.UnknownEventEnvelope.Version.get -> int
+Infrastructure.Messaging.Abstraction.EventDispatchOptions
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.<Clone>$() -> Infrastructure.Messaging.Abstraction.EventDispatchOptions!
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.Deconstruct(out bool ParallelHandlersEnabled, out int MaxDegreeOfParallelism) -> void
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.Equals(Infrastructure.Messaging.Abstraction.EventDispatchOptions? other) -> bool
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.EventDispatchOptions(bool ParallelHandlersEnabled, int MaxDegreeOfParallelism) -> void
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.MaxDegreeOfParallelism.get -> int
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.MaxDegreeOfParallelism.init -> void
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.Normalize() -> Infrastructure.Messaging.Abstraction.EventDispatchOptions!
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.ParallelHandlersEnabled.get -> bool
+Infrastructure.Messaging.Abstraction.EventDispatchOptions.ParallelHandlersEnabled.init -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext
+Infrastructure.Messaging.Abstraction.EventOrderingContext.<Clone>$() -> Infrastructure.Messaging.Abstraction.EventOrderingContext!
+Infrastructure.Messaging.Abstraction.EventOrderingContext.ContractId.get -> string!
+Infrastructure.Messaging.Abstraction.EventOrderingContext.ContractId.init -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.ContractVersion.get -> int
+Infrastructure.Messaging.Abstraction.EventOrderingContext.ContractVersion.init -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Deconstruct(out string! LogicalRoute, out string! ContractId, out int ContractVersion, out object! Event, out Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! Message, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers) -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Equals(Infrastructure.Messaging.Abstraction.EventOrderingContext? other) -> bool
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Event.get -> object!
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Event.init -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.EventOrderingContext(string! LogicalRoute, string! ContractId, int ContractVersion, object! Event, Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! Message, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers) -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Headers.init -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.LogicalRoute.get -> string!
+Infrastructure.Messaging.Abstraction.EventOrderingContext.LogicalRoute.init -> void
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Message.get -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Abstraction.EventOrderingContext.Message.init -> void
+Infrastructure.Messaging.Abstraction.IEventConsumer
+Infrastructure.Messaging.Abstraction.IEventConsumer.StartConsumingAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Abstraction.IEventDispatchOptionsResolver
+Infrastructure.Messaging.Abstraction.IEventDispatchOptionsResolver.Resolve(string! subscriptionKey, Contracts.Events.IEvent! event) -> Infrastructure.Messaging.Abstraction.EventDispatchOptions?
+Infrastructure.Messaging.Abstraction.IEventDispatcher
+Infrastructure.Messaging.Abstraction.IEventDispatcher.DispatchAsync(Contracts.Events.IEvent! event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken), Infrastructure.Messaging.Abstraction.EventDispatchOptions? options = null) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Abstraction.IEventHandler<TEvent>
+Infrastructure.Messaging.Abstraction.IEventHandler<TEvent>.HandleAsync(TEvent! event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Abstraction.IEventMessageFactory
+Infrastructure.Messaging.Abstraction.IEventMessageFactory.Create(Contracts.Events.IEvent! event) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Abstraction.IEventOutbox
+Infrastructure.Messaging.Abstraction.IEventOutbox.EnqueueAsync<TEvent>(TEvent event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Abstraction.IEventPublisher
+Infrastructure.Messaging.Abstraction.IEventPublisher.PublishAsync<TEvent>(TEvent event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Abstraction.IInboundEventDecoder
+Infrastructure.Messaging.Abstraction.IInboundEventDecoder.Decode(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage! message) -> Contracts.Events.IEvent!
+Infrastructure.Messaging.Abstraction.IOrderingKeyResolver
+Infrastructure.Messaging.Abstraction.IOrderingKeyResolver.TryResolve(Infrastructure.Messaging.Abstraction.EventOrderingContext! context) -> string?
+Infrastructure.Messaging.Abstraction.MessageTooLargeEventPublishingException
+Infrastructure.Messaging.Abstraction.MessageTooLargeEventPublishingException.ActualSizeBytes.get -> long
+Infrastructure.Messaging.Abstraction.MessageTooLargeEventPublishingException.MaximumSizeBytes.get -> long
+Infrastructure.Messaging.Abstraction.MessageTooLargeEventPublishingException.MessageTooLargeEventPublishingException(string! transportName, long actualSizeBytes, long maximumSizeBytes) -> void
+Infrastructure.Messaging.Abstraction.MessageTooLargeEventPublishingException.TransportName.get -> string!
+Infrastructure.Messaging.Abstraction.MessagingTelemetry
+Infrastructure.Messaging.Abstraction.MessagingTelemetry.Outbox
+Infrastructure.Messaging.Abstraction.MessagingTelemetry.Runtime
+Infrastructure.Messaging.Abstraction.PermanentEventPublishingException
+Infrastructure.Messaging.Abstraction.PermanentEventPublishingException.PermanentEventPublishingException(string! message) -> void
+Infrastructure.Messaging.Abstraction.PermanentEventPublishingException.PermanentEventPublishingException(string! message, System.Exception! innerException) -> void
+Infrastructure.Messaging.Abstraction.TransientEventProcessingException
+Infrastructure.Messaging.Abstraction.TransientEventProcessingException.TransientEventProcessingException(string! message) -> void
+Infrastructure.Messaging.Abstraction.TransientEventProcessingException.TransientEventProcessingException(string! message, System.Exception? innerException) -> void
+Infrastructure.Messaging.Abstraction.TransientEventPublishingException
+Infrastructure.Messaging.Abstraction.TransientEventPublishingException.TransientEventPublishingException(string! message) -> void
+Infrastructure.Messaging.Abstraction.TransientEventPublishingException.TransientEventPublishingException(string! message, System.Exception! innerException) -> void
+const Contracts.Events.Generated.OmniHeaders.ContentType = "omni.contentType" -> string!
+const Contracts.Events.Generated.OmniHeaders.CorrelationId = "omni.correlationId" -> string!
+const Contracts.Events.Generated.OmniHeaders.EventId = "omni.eventId" -> string!
+const Contracts.Events.Generated.OmniHeaders.ProducerApp = "omni.producer.app" -> string!
+const Contracts.Events.Generated.OmniHeaders.ReplayId = "omni.replayId" -> string!
+const Contracts.Events.Generated.OmniHeaders.Replayed = "omni.replayed" -> string!
+const Contracts.Events.Generated.OmniHeaders.SchemaId = "omni.schemaId" -> string!
+const Contracts.Events.Generated.OmniHeaders.SchemaVersion = "omni.schemaVersion" -> string!
+const Contracts.Events.Generated.OmniHeaders.TraceParent = "traceparent" -> string!
+const Contracts.Events.UnknownEventEnvelope.UnknownSchemaId = "asyncapi.schema.unknown" -> string!
+const Contracts.Events.UnknownEventEnvelope.UnknownSchemaVersion = -1 -> int
+const Infrastructure.Messaging.Abstraction.MessagingTelemetry.Outbox.ActivitySourceName = "Infrastructure.Messaging.Outbox" -> string!
+const Infrastructure.Messaging.Abstraction.MessagingTelemetry.Outbox.MeterName = "Infrastructure.Messaging.Outbox" -> string!
+const Infrastructure.Messaging.Abstraction.MessagingTelemetry.Runtime.ActivitySourceName = "Infrastructure.Messaging.Runtime" -> string!
+const Infrastructure.Messaging.Abstraction.MessagingTelemetry.Runtime.MeterName = "Infrastructure.Messaging.Runtime" -> string!
+override Contracts.Events.UnknownEventEnvelope.Equals(object? obj) -> bool
+override Contracts.Events.UnknownEventEnvelope.GetHashCode() -> int
+override Contracts.Events.UnknownEventEnvelope.ToString() -> string!
+override Infrastructure.Messaging.Abstraction.EventDispatchOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Abstraction.EventDispatchOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Abstraction.EventDispatchOptions.ToString() -> string!
+override Infrastructure.Messaging.Abstraction.EventOrderingContext.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Abstraction.EventOrderingContext.GetHashCode() -> int
+override Infrastructure.Messaging.Abstraction.EventOrderingContext.ToString() -> string!
+static Contracts.Events.UnknownEventEnvelope.From(System.Text.Json.JsonDocument! document, string? schemaId = null, int? schemaVersion = null, string? contentType = null, System.ReadOnlyMemory<byte> rawPayloadBytes = default(System.ReadOnlyMemory<byte>)) -> Contracts.Events.UnknownEventEnvelope!
+static Contracts.Events.UnknownEventEnvelope.From(string? schemaId, int? schemaVersion, string? contentType, System.ReadOnlyMemory<byte> rawPayloadBytes) -> Contracts.Events.UnknownEventEnvelope!
+static Contracts.Events.UnknownEventEnvelope.operator !=(Contracts.Events.UnknownEventEnvelope? left, Contracts.Events.UnknownEventEnvelope? right) -> bool
+static Contracts.Events.UnknownEventEnvelope.operator ==(Contracts.Events.UnknownEventEnvelope? left, Contracts.Events.UnknownEventEnvelope? right) -> bool
+static Infrastructure.Messaging.Abstraction.EventDispatchOptions.Sequential.get -> Infrastructure.Messaging.Abstraction.EventDispatchOptions!
+static Infrastructure.Messaging.Abstraction.EventDispatchOptions.operator !=(Infrastructure.Messaging.Abstraction.EventDispatchOptions? left, Infrastructure.Messaging.Abstraction.EventDispatchOptions? right) -> bool
+static Infrastructure.Messaging.Abstraction.EventDispatchOptions.operator ==(Infrastructure.Messaging.Abstraction.EventDispatchOptions? left, Infrastructure.Messaging.Abstraction.EventDispatchOptions? right) -> bool
+static Infrastructure.Messaging.Abstraction.EventOrderingContext.operator !=(Infrastructure.Messaging.Abstraction.EventOrderingContext? left, Infrastructure.Messaging.Abstraction.EventOrderingContext? right) -> bool
+static Infrastructure.Messaging.Abstraction.EventOrderingContext.operator ==(Infrastructure.Messaging.Abstraction.EventOrderingContext? left, Infrastructure.Messaging.Abstraction.EventOrderingContext? right) -> bool

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MessagePack.Annotations" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Abstractions/Infrastructure.Messaging.Abstraction.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+    <PackageReference Include="protobuf-net" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.CodeGen/Omni.AsyncApi.CodeGen.csproj" ReferenceOutputAssembly="false" OutputItemType="GeneratorAssembly" />
+  </ItemGroup>
+  <Target Name="GenerateWidgetContracts" BeforeTargets="CoreCompile" DependsOnTargets="ResolveProjectReferences">
+    <Exec Command="dotnet &quot;@(GeneratorAssembly)&quot; --spec clean-room.events.yaml --output &quot;$(IntermediateOutputPath)Generated&quot; --field-ids &quot;$(IntermediateOutputPath)field-ids.json&quot; --root-namespace CleanRoom.Synthetic --package-name CleanRoom.Synthetic.Contracts --catalog-module CleanRoom.Synthetic.Contracts --registration-method AddCleanRoomSyntheticContracts --profiles neutral" />
+    <Copy SourceFiles="THIRD-PARTY-NOTICES" DestinationFolder="$(IntermediateOutputPath)Generated" />
+    <ItemGroup>
+      <Compile Include="$(IntermediateOutputPath)Generated/*.cs" />
+    </ItemGroup>
+  </Target>
+</Project>

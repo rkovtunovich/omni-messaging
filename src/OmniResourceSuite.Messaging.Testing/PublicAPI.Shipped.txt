@@ -1,0 +1,95 @@
+#nullable enable
+Infrastructure.Messaging.Testing.DeterministicTestDelivery
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.<Clone>$() -> Infrastructure.Messaging.Testing.DeterministicTestDelivery!
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! Message, out string! StableDeliveryKey, out int DeliveryAttempt) -> void
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.DeliveryAttempt.get -> int
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.DeliveryAttempt.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.DeterministicTestDelivery(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! Message, string! StableDeliveryKey, int DeliveryAttempt) -> void
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.Equals(Infrastructure.Messaging.Testing.DeterministicTestDelivery? other) -> bool
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.Message.get -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.Message.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.StableDeliveryKey.get -> string!
+Infrastructure.Messaging.Testing.DeterministicTestDelivery.StableDeliveryKey.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransport
+Infrastructure.Messaging.Testing.DeterministicTestTransport.Completed.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Testing.DeterministicTestDelivery!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.DeadLetters.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Testing.DeterministicTestDelivery!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.DeterministicTestTransport(Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule! bindingModule, Infrastructure.Messaging.Testing.DeterministicTestTransportOptions! options) -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransport.Duplicate(System.Guid eventId) -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransport.GetCapabilities(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! binding) -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.Halted.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Testing.DeterministicTestDelivery!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.Name.get -> string!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.Pending.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Testing.DeterministicTestDelivery!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.ProcessNextAsync(string! subscriptionKey, Infrastructure.Messaging.Transport.Abstractions.IInboundMessageProcessor! processor, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult?>!
+Infrastructure.Messaging.Testing.DeterministicTestTransport.PublishAsync(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule
+Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule.Bindings.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule.Capabilities.get -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule.DeterministicTestTransportBindingModule(Infrastructure.Messaging.Testing.DeterministicTestTransportOptions! options) -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule.Name.get -> string!
+Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule.Routes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.AddRoute(string! logicalRoute, string! destination, string! bindingVersion = "1", Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? requirements = null) -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.DeterministicTestTransportOptions() -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.MaximumMessageSizeBytes.get -> long
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.MaximumMessageSizeBytes.set -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.PublishFailureFactory.get -> System.Func<Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!, System.Exception?>?
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.PublishFailureFactory.set -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportOptions.Routes.get -> System.Collections.Generic.IList<Infrastructure.Messaging.Testing.DeterministicTestTransportRoute!>!
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.<Clone>$() -> Infrastructure.Messaging.Testing.DeterministicTestTransportRoute!
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.BindingVersion.get -> string!
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.BindingVersion.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Deconstruct(out string! LogicalRoute, out string! Destination, out string! BindingVersion, out Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? Requirements) -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Destination.get -> string!
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Destination.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.DeterministicTestTransportRoute(string! LogicalRoute, string! Destination, string! BindingVersion, Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? Requirements) -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Equals(Infrastructure.Messaging.Testing.DeterministicTestTransportRoute? other) -> bool
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.LogicalRoute.get -> string!
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.LogicalRoute.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Requirements.get -> Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements?
+Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Requirements.init -> void
+Infrastructure.Messaging.Testing.DeterministicTestTransportServiceCollectionExtensions
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.Capabilities.get -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.ObserveDuplicateDeliveryIdentitiesAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!>!>!
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.ProcessDispositionAsync(Infrastructure.Messaging.Transport.Abstractions.MessageDisposition disposition, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Testing.TransportDispositionObservation!>!
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.PublishAndReadOrderingKeyAsync(string! orderingKey, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<string?>!
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.PublishOversizedAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.StopReceivingAsync(System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<bool>!
+Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness.TransportName.get -> string!
+Infrastructure.Messaging.Testing.TransportAdapterConformanceKit
+Infrastructure.Messaging.Testing.TransportConformanceException
+Infrastructure.Messaging.Testing.TransportConformanceException.Scenario.get -> string!
+Infrastructure.Messaging.Testing.TransportConformanceException.TransportConformanceException(string! transportName, string! scenario, string! detail) -> void
+Infrastructure.Messaging.Testing.TransportConformanceException.TransportName.get -> string!
+Infrastructure.Messaging.Testing.TransportDispositionObservation
+Infrastructure.Messaging.Testing.TransportDispositionObservation.<Clone>$() -> Infrastructure.Messaging.Testing.TransportDispositionObservation!
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Completed.get -> bool
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Completed.init -> void
+Infrastructure.Messaging.Testing.TransportDispositionObservation.DeadLettered.get -> bool
+Infrastructure.Messaging.Testing.TransportDispositionObservation.DeadLettered.init -> void
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Deconstruct(out bool Completed, out bool Retried, out bool DeadLettered, out bool Halted) -> void
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Equals(Infrastructure.Messaging.Testing.TransportDispositionObservation? other) -> bool
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Halted.get -> bool
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Halted.init -> void
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Retried.get -> bool
+Infrastructure.Messaging.Testing.TransportDispositionObservation.Retried.init -> void
+Infrastructure.Messaging.Testing.TransportDispositionObservation.TransportDispositionObservation(bool Completed, bool Retried, bool DeadLettered, bool Halted) -> void
+const Infrastructure.Messaging.Testing.DeterministicTestTransportBindingModule.TransportName = "deterministic-test" -> string!
+override Infrastructure.Messaging.Testing.DeterministicTestDelivery.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Testing.DeterministicTestDelivery.GetHashCode() -> int
+override Infrastructure.Messaging.Testing.DeterministicTestDelivery.ToString() -> string!
+override Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.GetHashCode() -> int
+override Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.ToString() -> string!
+override Infrastructure.Messaging.Testing.TransportDispositionObservation.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Testing.TransportDispositionObservation.GetHashCode() -> int
+override Infrastructure.Messaging.Testing.TransportDispositionObservation.ToString() -> string!
+static Infrastructure.Messaging.Testing.DeterministicTestDelivery.operator !=(Infrastructure.Messaging.Testing.DeterministicTestDelivery? left, Infrastructure.Messaging.Testing.DeterministicTestDelivery? right) -> bool
+static Infrastructure.Messaging.Testing.DeterministicTestDelivery.operator ==(Infrastructure.Messaging.Testing.DeterministicTestDelivery? left, Infrastructure.Messaging.Testing.DeterministicTestDelivery? right) -> bool
+static Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.operator !=(Infrastructure.Messaging.Testing.DeterministicTestTransportRoute? left, Infrastructure.Messaging.Testing.DeterministicTestTransportRoute? right) -> bool
+static Infrastructure.Messaging.Testing.DeterministicTestTransportRoute.operator ==(Infrastructure.Messaging.Testing.DeterministicTestTransportRoute? left, Infrastructure.Messaging.Testing.DeterministicTestTransportRoute? right) -> bool
+static Infrastructure.Messaging.Testing.DeterministicTestTransportServiceCollectionExtensions.AddDeterministicTestTransport(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<Infrastructure.Messaging.Testing.DeterministicTestTransportOptions!>! configure) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Testing.TransportAdapterConformanceKit.VerifyAsync(Infrastructure.Messaging.Testing.ITransportAdapterConformanceHarness! harness, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Infrastructure.Messaging.Testing.TransportDispositionObservation.operator !=(Infrastructure.Messaging.Testing.TransportDispositionObservation? left, Infrastructure.Messaging.Testing.TransportDispositionObservation? right) -> bool
+static Infrastructure.Messaging.Testing.TransportDispositionObservation.operator ==(Infrastructure.Messaging.Testing.TransportDispositionObservation? left, Infrastructure.Messaging.Testing.TransportDispositionObservation? right) -> bool

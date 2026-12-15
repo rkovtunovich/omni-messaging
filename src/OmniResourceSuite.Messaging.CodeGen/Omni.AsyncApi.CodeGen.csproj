@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.CodeGen</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.CodeGen</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.CodeGen</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>Profile-based AsyncAPI contract and codec metadata generation tool.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <OutputType>Exe</OutputType>
+    <PackAsTool>true</PackAsTool>
+    <CopyOutputSymbolsToPublishDirectory>false</CopyOutputSymbolsToPublishDirectory>
+    <ToolCommandName>omniresourcesuite-messaging-codegen</ToolCommandName>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="THIRD-PARTY-NOTICES" Pack="true" PackagePath="/" />
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <PackageReference Include="NJsonSchema" />
+    <PackageReference Include="NJsonSchema.CodeGeneration.CSharp" />
+    <PackageReference Include="YamlDotNet" />
+  </ItemGroup>
+</Project>

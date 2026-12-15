@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Serialization</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Serialization</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.Serialization</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>Serialization codecs and schema registry tooling for OmniResourceSuite messaging.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <PackageReference Include="Apache.Avro" />
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="MessagePack" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" />
+    <PackageReference Include="protobuf-net" />
+    <ProjectReference Include="../OmniResourceSuite.Core.Identifiers/Core.Identifiers.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Abstractions/Infrastructure.Messaging.Abstraction.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Transport.Abstractions/Infrastructure.Messaging.Transport.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

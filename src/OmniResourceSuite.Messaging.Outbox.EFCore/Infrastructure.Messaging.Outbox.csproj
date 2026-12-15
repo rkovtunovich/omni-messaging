@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Outbox.EFCore</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Outbox.EFCore</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.Outbox</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>EF Core outbox publishing components for OmniResourceSuite messaging.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <ProjectReference Include="../OmniResourceSuite.Core.Identifiers/Core.Identifiers.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Abstractions/Infrastructure.Messaging.Abstraction.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Serialization/Infrastructure.Messaging.Serialization.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Transport.Abstractions/Infrastructure.Messaging.Transport.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

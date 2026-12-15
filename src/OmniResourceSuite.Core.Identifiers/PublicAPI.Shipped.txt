@@ -1,0 +1,3 @@
+#nullable enable
+Core.Abstraction.Services.IGuidGenerator
+Core.Abstraction.Services.IGuidGenerator.Create() -> System.Guid

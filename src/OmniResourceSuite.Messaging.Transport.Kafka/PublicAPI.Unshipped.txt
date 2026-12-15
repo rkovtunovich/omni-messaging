@@ -1,0 +1,39 @@
+#nullable enable
+*REMOVED*Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.KafkaClientConfigFactory(Infrastructure.SecretManagement.Abstraction.ISecretManager! secretManager, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory!>! logger) -> void
+*REMOVED*Infrastructure.Messaging.Kafka.MessageSerializer
+*REMOVED*Infrastructure.Messaging.Kafka.MessageSerializer.Deserialize(System.ReadOnlySpan<byte> data, bool isNull, Confluent.Kafka.SerializationContext context) -> Infrastructure.Messaging.Kafka.Message!
+*REMOVED*Infrastructure.Messaging.Kafka.MessageSerializer.MessageSerializer(Infrastructure.Serialization.Abstraction.IDataSerializer! dataSerializer) -> void
+*REMOVED*Infrastructure.Messaging.Kafka.MessageSerializer.Serialize(Infrastructure.Messaging.Kafka.Message! data, Confluent.Kafka.SerializationContext context) -> byte[]!
+Infrastructure.Messaging.Kafka.Configuration.IKafkaCredentialSource
+Infrastructure.Messaging.Kafka.Configuration.IKafkaCredentialSource.ResolveAsync(string! reference, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<string?>!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateAdminClientConfigAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Confluent.Kafka.AdminClientConfig!>!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateConsumerConfigAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings! consumer, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Confluent.Kafka.ConsumerConfig!>!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateDeadLetterProducerConfigAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Confluent.Kafka.ProducerConfig!>!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateProducerConfigAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Confluent.Kafka.ProducerConfig!>!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.KafkaClientConfigFactory(Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory!>! logger, Infrastructure.Messaging.Kafka.Configuration.IKafkaCredentialSource? credentialSource = null) -> void
+Infrastructure.Messaging.Kafka.Configuration.MessagingRegistrationOptions
+Infrastructure.Messaging.Kafka.Configuration.MessagingRegistrationOptions.MessagingRegistrationOptions() -> void
+Infrastructure.Messaging.Kafka.Configuration.MessagingRegistrationOptions.Tracing.get -> Infrastructure.Messaging.Kafka.Configuration.MessagingTracingMode
+Infrastructure.Messaging.Kafka.Configuration.MessagingRegistrationOptions.Tracing.set -> void
+Infrastructure.Messaging.Kafka.Configuration.MessagingTracingMode
+Infrastructure.Messaging.Kafka.Configuration.MessagingTracingMode.Disabled = 1 -> Infrastructure.Messaging.Kafka.Configuration.MessagingTracingMode
+Infrastructure.Messaging.Kafka.Configuration.MessagingTracingMode.Enabled = 0 -> Infrastructure.Messaging.Kafka.Configuration.MessagingTracingMode
+Infrastructure.Messaging.Kafka.IKafkaAdminClientFactory.CreateAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Kafka.IKafkaAdminClient!>!
+Infrastructure.Messaging.Kafka.KafkaAdminClientFactory.CreateAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Kafka.IKafkaAdminClient!>!
+Infrastructure.Messaging.Kafka.KafkaConsumerIdempotencyOptionsResolver
+Infrastructure.Messaging.Kafka.KafkaConsumerIdempotencyOptionsResolver.KafkaConsumerIdempotencyOptionsResolver(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!>! defaults) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerIdempotencyOptionsResolver.Resolve(string! subscriptionKey) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerClientRetries = "kafka_consumer_client_retries_total" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerDeadLetters = "kafka_consumer_dlq_total" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerGroupBacklog = "kafka_consumer_group_backlog" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerGroupLag = "kafka_consumer_group_lag" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerIdempotencyClaims = "kafka_consumer_idempotency_total" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerIdempotencyStoreErrors = "kafka_consumer_idempotency_store_errors_total" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerLag = "kafka_consumer_lag" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerLifecycleTransitions = "kafka_consumer_lifecycle_transitions_total" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerProcessingDuration = "kafka_consumer_processing_duration_ms" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ConsumerRetryAttempts = "kafka_consumer_retry_attempt_total" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.ProducerPublishes = "kafka_producer_publish_total" -> string!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddKafkaConsumerPolicy(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Func<Microsoft.Extensions.Configuration.IConfiguration!, System.Action<System.Collections.Generic.IList<Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings!>!>!>! bind) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddMessaging(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration, System.Action<Infrastructure.Messaging.Kafka.Configuration.MessagingRegistrationOptions!>! configure) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddMessagingCore(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration, System.Action<Infrastructure.Messaging.Kafka.Configuration.MessagingRegistrationOptions!>! configure) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!

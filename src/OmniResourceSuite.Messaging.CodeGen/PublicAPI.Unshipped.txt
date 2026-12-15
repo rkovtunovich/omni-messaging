@@ -1,0 +1,3 @@
+#nullable enable
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.ValidatorRootNamespace.get -> string?
+OmniResourceSuite.Messaging.CodeGen.GeneratorOptions.ValidatorRootNamespace.init -> void

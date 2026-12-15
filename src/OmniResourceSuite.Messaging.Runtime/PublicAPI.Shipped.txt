@@ -1,0 +1,240 @@
+#nullable enable
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.Deconstruct(out string! Route, out bool RequiresIdempotency, out string? IdempotencyKey, out string? OrderingKeyPath) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.EventConsumerPolicyDescriptor(string! Route, bool RequiresIdempotency, string? IdempotencyKey, string? OrderingKeyPath) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.IdempotencyKey.get -> string?
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.IdempotencyKey.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.OrderingKeyPath.get -> string?
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.OrderingKeyPath.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.RequiresIdempotency.get -> bool
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.RequiresIdempotency.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.Route.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.Route.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogException
+Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogException.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogException.EventContractCatalogException(System.Collections.Generic.IReadOnlyList<string!>! diagnostics) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogServiceCollectionExtensions
+Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogSet
+Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogSet.EventContractCatalogSet(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule!>! modules) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.AllowedContentTypes.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.AllowedContentTypes.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.Deconstruct(out string! Route, out string! DefaultContentType, out System.Collections.Generic.IReadOnlyList<string!>! AllowedContentTypes, out System.Collections.Generic.IReadOnlyList<string!>! SchemaIds, out Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? TransportRequirements) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.DefaultContentType.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.DefaultContentType.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.EventRouteDescriptor(string! Route, string! DefaultContentType, System.Collections.Generic.IReadOnlyList<string!>! AllowedContentTypes, System.Collections.Generic.IReadOnlyList<string!>! SchemaIds, Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? TransportRequirements = null) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.Route.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.Route.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.SchemaIds.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.SchemaIds.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.TransportRequirements.get -> Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements?
+Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.TransportRequirements.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.ClrType.get -> System.Type!
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.ClrType.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.Deconstruct(out string! SchemaId, out int Version, out System.Type! ClrType, out string! DefaultContentType, out System.Collections.Generic.IReadOnlyList<string!>! SupportedContentTypes) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.DefaultContentType.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.DefaultContentType.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.EventSchemaDescriptor(string! SchemaId, int Version, System.Type! ClrType, string! DefaultContentType, System.Collections.Generic.IReadOnlyList<string!>! SupportedContentTypes) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.SchemaId.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.SchemaId.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.SupportedContentTypes.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.SupportedContentTypes.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.Version.get -> int
+Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.Version.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.Deconstruct(out string! Route, out bool IsSensitive) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.EventSecurityPolicyDescriptor(string! Route, bool IsSensitive) -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.IsSensitive.get -> bool
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.IsSensitive.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.Route.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.Route.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.IEventCodecMetadataCatalog
+Infrastructure.Messaging.Runtime.Catalogs.IEventCodecMetadataCatalog.ProtobufContracts.get -> System.Collections.Generic.IReadOnlyDictionary<System.Type!, Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog
+Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog.Get(string! route) -> Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog.TryGet(string! route, out Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor! descriptor) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule.ConsumerPolicies.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule.Name.get -> string!
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule.ProtobufContracts.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule.Routes.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule.Schemas.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventContractCatalogModule.SecurityPolicies.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog.All.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog.Get(string! route) -> Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog.TryGet(string! route, out Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor! descriptor) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog.TryGetRouteForSchema(string! schemaId, out string! route) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteUsageSource
+Infrastructure.Messaging.Runtime.Catalogs.IEventRouteUsageSource.Routes.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog
+Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog.All.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog.Get(string! schemaId) -> Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog.TryGet(string! schemaId, out Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor! descriptor) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.IEventSecurityPolicyCatalog
+Infrastructure.Messaging.Runtime.Catalogs.IEventSecurityPolicyCatalog.Get(string! route) -> Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.IEventSecurityPolicyCatalog.TryGet(string! route, out Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor! descriptor) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.ContractType.get -> System.Type!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.ContractType.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.Deconstruct(out System.Type! ContractType, out System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor!>! Subtypes, out System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor!>! MemberDefaults) -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.MemberDefaults.get -> System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.MemberDefaults.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.ProtobufContractDescriptor(System.Type! ContractType, System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor!>! Subtypes, System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor!>! MemberDefaults) -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.Subtypes.get -> System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor!>!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.Subtypes.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.Deconstruct(out int FieldNumber, out object! Value) -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.FieldNumber.get -> int
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.FieldNumber.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.ProtobufMemberDefaultDescriptor(int FieldNumber, object! Value) -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.Value.get -> object!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.Value.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.<Clone>$() -> Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.Deconstruct(out int FieldNumber, out System.Type! DerivedType) -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.DerivedType.get -> System.Type!
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.DerivedType.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.Equals(Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor? other) -> bool
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.FieldNumber.get -> int
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.FieldNumber.init -> void
+Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.ProtobufSubtypeDescriptor(int FieldNumber, System.Type! DerivedType) -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.<Clone>$() -> Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.ContentType.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.ContentType.init -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.CorrelationId.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.CorrelationId.init -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.Deconstruct(out string! ContentType, out string! SchemaId, out string! SchemaVersion, out string! EventId, out string! CorrelationId, out string! TraceParent) -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.Equals(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames? other) -> bool
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.EventEnvelopeHeaderNames(string! ContentType, string! SchemaId, string! SchemaVersion, string! EventId, string! CorrelationId, string! TraceParent) -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.EventId.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.EventId.init -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.SchemaId.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.SchemaId.init -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.SchemaVersion.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.SchemaVersion.init -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.TraceParent.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.TraceParent.init -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile.EventEnvelopeProfile(string! name, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames! headers) -> void
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile.Headers.get -> Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile.Name.get -> string!
+Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfileServiceCollectionExtensions
+Infrastructure.Messaging.Runtime.Processing.DefaultEventDispatchOptionsResolver
+Infrastructure.Messaging.Runtime.Processing.DefaultEventDispatchOptionsResolver.DefaultEventDispatchOptionsResolver() -> void
+Infrastructure.Messaging.Runtime.Processing.DefaultEventDispatchOptionsResolver.Resolve(string! subscriptionKey, Contracts.Events.IEvent! event) -> Infrastructure.Messaging.Abstraction.EventDispatchOptions?
+Infrastructure.Messaging.Runtime.Processing.DefaultIdempotencyKeyResolver
+Infrastructure.Messaging.Runtime.Processing.DefaultIdempotencyKeyResolver.DefaultIdempotencyKeyResolver(Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog! consumerPolicyCatalog, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile) -> void
+Infrastructure.Messaging.Runtime.Processing.DefaultIdempotencyKeyResolver.TryResolve(string! consumerName, string! logicalRoute, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, object? decodedEvent) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken?
+Infrastructure.Messaging.Runtime.Processing.DefaultInboundFailureClassifier
+Infrastructure.Messaging.Runtime.Processing.DefaultInboundFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+Infrastructure.Messaging.Runtime.Processing.DefaultInboundFailureClassifier.DefaultInboundFailureClassifier() -> void
+Infrastructure.Messaging.Runtime.Processing.DefaultInboundProcessingPolicyResolver
+Infrastructure.Messaging.Runtime.Processing.DefaultInboundProcessingPolicyResolver.DefaultInboundProcessingPolicyResolver() -> void
+Infrastructure.Messaging.Runtime.Processing.DefaultInboundProcessingPolicyResolver.Resolve(string! subscriptionKey) -> Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy!
+Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor
+Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor.ConfirmDeadLetterAsync(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage! message, Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult! result, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor.InboundMessageProcessor(Infrastructure.Messaging.Abstraction.IInboundEventDecoder! decoder, Infrastructure.Messaging.Abstraction.IEventDispatcher! dispatcher, Infrastructure.Messaging.Abstraction.IEventDispatchOptionsResolver! dispatchOptionsResolver, Infrastructure.Messaging.Idempotency.Abstractions.IIdempotencyKeyResolver! idempotencyKeyResolver, Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Infrastructure.Messaging.Transport.Abstractions.IInboundFailureClassifier! failureClassifier, Infrastructure.Messaging.Transport.Abstractions.IInboundProcessingPolicyResolver! policyResolver, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!>! idempotencyOptions, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Core.Abstraction.Services.IGuidGenerator! guidGenerator, System.TimeProvider! timeProvider, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor!>! logger) -> void
+Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor.ProcessAsync(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!>!
+Infrastructure.Messaging.Runtime.Publishing.NullOrderingKeyResolver
+Infrastructure.Messaging.Runtime.Publishing.NullOrderingKeyResolver.NullOrderingKeyResolver() -> void
+Infrastructure.Messaging.Runtime.Publishing.NullOrderingKeyResolver.TryResolve(Infrastructure.Messaging.Abstraction.EventOrderingContext! context) -> string?
+Infrastructure.Messaging.Runtime.Publishing.TypedEventPublisher
+Infrastructure.Messaging.Runtime.Publishing.TypedEventPublisher.PublishAsync<TEvent>(TEvent event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Runtime.Publishing.TypedEventPublisher.TypedEventPublisher(Infrastructure.Messaging.Abstraction.IEventMessageFactory! messageFactory, Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog! bindingCatalog, Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry! adapterRegistry, Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator! capabilityValidator) -> void
+Infrastructure.Messaging.Runtime.Transport.MessagingRuntimeServiceCollectionExtensions
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator.TransportAdapterCapabilityValidator() -> void
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator.ValidateBinding(Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor! binding, Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter! adapter) -> void
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator.ValidateMessage(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! message, Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor! binding, Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter! adapter) -> void
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterRegistry
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterRegistry.Get(string! transportName) -> Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter!
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterRegistry.TransportAdapterRegistry(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter!>! adapters) -> void
+Infrastructure.Messaging.Runtime.Transport.TransportAdapterRegistry.TryGet(string! transportName, out Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter! adapter) -> bool
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogException
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogException.Diagnostics.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogException.TransportBindingCatalogException(System.Collections.Generic.IReadOnlyList<string!>! diagnostics) -> void
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogSet
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogSet.All.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!>!
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogSet.Get(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! snapshot) -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogSet.GetForRoute(string! logicalRoute) -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogSet.TransportBindingCatalogSet(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Transport.Abstractions.ITransportBindingModule!>! modules, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Runtime.Catalogs.IEventRouteUsageSource!>? routeUsageSources = null) -> void
+Infrastructure.Messaging.Runtime.Transport.TransportBindingCatalogSet.TryGet(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! snapshot, out Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor! binding) -> bool
+Infrastructure.Messaging.Runtime.Transport.TransportCompositionValidationHostedService
+Infrastructure.Messaging.Runtime.Transport.TransportCompositionValidationHostedService.StartAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Runtime.Transport.TransportCompositionValidationHostedService.StopAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Runtime.Transport.TransportCompositionValidationHostedService.TransportCompositionValidationHostedService(Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog! bindingCatalog, Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry! adapterRegistry, Infrastructure.Messaging.Runtime.Transport.TransportAdapterCapabilityValidator! capabilityValidator, System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection!>! publishingSelections) -> void
+Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection
+Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.<Clone>$() -> Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection!
+Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.Equals(Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection? other) -> bool
+Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.TransportName.get -> string!
+Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.TransportPublishingSelection(string! transportName) -> void
+const Infrastructure.Messaging.Runtime.Processing.DefaultIdempotencyKeyResolver.EventIdHeaderName = "omni.eventId" -> string!
+const Infrastructure.Messaging.Runtime.Processing.DefaultIdempotencyKeyResolver.ReplayIdHeaderName = "omni.replayId" -> string!
+const Infrastructure.Messaging.Runtime.Processing.DefaultIdempotencyKeyResolver.ReplayedHeaderName = "omni.replayed" -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.ToString() -> string!
+override Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.GetHashCode() -> int
+override Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.ToString() -> string!
+static Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventConsumerPolicyDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogServiceCollectionExtensions.AddEventContractCatalogModule<TModule>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Catalogs.EventContractCatalogServiceCollectionExtensions.AddEventContractCatalogs(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.EventSecurityPolicyDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.ProtobufContractDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.ProtobufMemberDefaultDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.operator !=(Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor.operator ==(Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor? left, Infrastructure.Messaging.Runtime.Catalogs.ProtobufSubtypeDescriptor? right) -> bool
+static Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.operator !=(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames? left, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames? right) -> bool
+static Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames.operator ==(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames? left, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames? right) -> bool
+static Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfileServiceCollectionExtensions.AddEventEnvelopeProfile(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! profile) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Transport.MessagingRuntimeServiceCollectionExtensions.AddInboundMessageProcessing(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Transport.MessagingRuntimeServiceCollectionExtensions.AddMessagingRuntime(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Transport.MessagingRuntimeServiceCollectionExtensions.AddTransportPublishing(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, string! transportName) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Transport.MessagingRuntimeServiceCollectionExtensions.RemoveTransportPublishing(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, string! transportName) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.operator !=(Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection? left, Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection? right) -> bool
+static Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection.operator ==(Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection? left, Infrastructure.Messaging.Runtime.Transport.TransportPublishingSelection? right) -> bool

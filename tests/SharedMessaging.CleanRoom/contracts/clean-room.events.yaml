@@ -1,0 +1,72 @@
+asyncapi: 2.6.0
+info:
+  title: Clean-room Widget Events
+  version: 1.0.0
+defaultContentType: application/json
+channels:
+  widgets.changed:
+    x-omni-idempotency-key: eventId
+    publish:
+      message:
+        $ref: '#/components/messages/WidgetChanged'
+components:
+  messages:
+    WidgetChanged:
+      messageId: clean-room.widget.changed.v1
+      contentType: application/json
+      payload:
+        $ref: '#/components/schemas/WidgetChangedEvent'
+  schemas:
+    CleanRoomEventEnvelope:
+      type: object
+      required:
+        - eventId
+        - occurredOn
+        - schemaId
+        - version
+        - eventType
+      properties:
+        eventId:
+          type: string
+          format: uuid
+        occurredOn:
+          type: string
+          format: date-time
+        schemaId:
+          type: string
+        version:
+          type: integer
+          format: int32
+        eventType:
+          type: string
+        correlationId:
+          type: string
+          nullable: true
+        activityId:
+          type: string
+          nullable: true
+        activityType:
+          type: string
+          nullable: true
+    WidgetMode:
+      type: string
+      enum:
+        - Standard
+        - Express
+    WidgetChangedEvent:
+      allOf:
+        - $ref: '#/components/schemas/CleanRoomEventEnvelope'
+        - type: object
+          required:
+            - widgetId
+            - mode
+            - quantity
+          properties:
+            widgetId:
+              type: string
+              format: uuid
+            mode:
+              $ref: '#/components/schemas/WidgetMode'
+            quantity:
+              type: integer
+              format: int32

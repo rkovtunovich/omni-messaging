@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="tests/SharedMessaging.CleanRoom/app/CleanRoom.PackageSmoke.csproj" />
+  <Project Path="tests/SharedMessaging.CleanRoom/contracts/CleanRoom.Synthetic.Contracts.csproj" />
+  <Project Path="tests/Infrastructure.Messaging.Idempotency.Sqlite.IntegrationTests/Infrastructure.Messaging.Idempotency.Sqlite.IntegrationTests.csproj" />
+  <Project Path="tests/Infrastructure.Messaging.Runtime.UnitTests/Infrastructure.Messaging.Runtime.UnitTests.csproj" />
+  <Project Path="src/OmniResourceSuite.Core.Identifiers/Core.Identifiers.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Abstractions/Infrastructure.Messaging.Abstraction.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.CodeGen/Omni.AsyncApi.CodeGen.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Idempotency.EFCore/Infrastructure.Messaging.Idempotency.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Outbox.EFCore/Infrastructure.Messaging.Outbox.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Serialization/Infrastructure.Messaging.Serialization.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Testing/Infrastructure.Messaging.Testing.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Transport.Abstractions/Infrastructure.Messaging.Transport.Abstractions.csproj" />
+  <Project Path="src/OmniResourceSuite.Messaging.Transport.Kafka/Infrastructure.Messaging.Kafka.csproj" />
+</Solution>

@@ -1,0 +1,48 @@
+#nullable enable
+Infrastructure.Messaging.Outbox.IOutboxCleanupPolicy<TDbContext>
+Infrastructure.Messaging.Outbox.IOutboxCleanupPolicy<TDbContext>.EvaluateAsync(System.DateTimeOffset observedAtUtc, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization?>
+Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization
+Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization.Bindings.get -> System.Collections.Generic.IReadOnlyList<Infrastructure.Messaging.Outbox.OutboxCleanupBinding!>!
+Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization.MinimumRetention.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization.OutboxCleanupAuthorization(System.TimeSpan minimumRetention, System.DateTimeOffset validFromUtc, System.DateTimeOffset validUntilUtc, System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Outbox.OutboxCleanupBinding!>! bindings) -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization.ValidFromUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization.ValidUntilUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.<Clone>$() -> Infrastructure.Messaging.Outbox.OutboxCleanupBinding!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.BindingVersion.get -> string!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.BindingVersion.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ContentType.get -> string!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ContentType.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ContractId.get -> string!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ContractId.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ContractVersion.get -> int
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ContractVersion.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.Deconstruct(out string! LogicalRoute, out string! ContractId, out int ContractVersion, out string! ContentType, out string! TransportName, out string! BindingVersion, out string! Destination, out System.DateTimeOffset? RetiredAtUtc) -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.Destination.get -> string!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.Destination.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.Equals(Infrastructure.Messaging.Outbox.OutboxCleanupBinding? other) -> bool
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.LogicalRoute.get -> string!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.LogicalRoute.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.OutboxCleanupBinding(string! LogicalRoute, string! ContractId, int ContractVersion, string! ContentType, string! TransportName, string! BindingVersion, string! Destination, System.DateTimeOffset? RetiredAtUtc = null) -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.RetiredAtUtc.get -> System.DateTimeOffset?
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.RetiredAtUtc.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.TransportName.get -> string!
+Infrastructure.Messaging.Outbox.OutboxCleanupBinding.TransportName.init -> void
+Infrastructure.Messaging.Outbox.OutboxCleanupService<TDbContext>
+Infrastructure.Messaging.Outbox.OutboxCleanupService<TDbContext>.OutboxCleanupService(Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Outbox.OutboxOptions!>! options, System.TimeProvider! timeProvider, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Outbox.OutboxCleanupService<TDbContext!>!>! logger) -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupBatchSize.get -> int
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupBatchSize.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupEnabled.get -> bool
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupEnabled.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupInterval.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupInterval.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupTimeout.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.CleanupTimeout.init -> void
+Infrastructure.Messaging.Outbox.OutboxOptions.DispatchedRetention.get -> System.TimeSpan
+Infrastructure.Messaging.Outbox.OutboxOptions.DispatchedRetention.init -> void
+const Infrastructure.Messaging.Outbox.OutboxCleanupAuthorization.MaximumBindings = 256 -> int
+override Infrastructure.Messaging.Outbox.OutboxCleanupBinding.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Outbox.OutboxCleanupBinding.GetHashCode() -> int
+override Infrastructure.Messaging.Outbox.OutboxCleanupBinding.ToString() -> string!
+static Infrastructure.Messaging.Outbox.OutboxCleanupBinding.operator !=(Infrastructure.Messaging.Outbox.OutboxCleanupBinding? left, Infrastructure.Messaging.Outbox.OutboxCleanupBinding? right) -> bool
+static Infrastructure.Messaging.Outbox.OutboxCleanupBinding.operator ==(Infrastructure.Messaging.Outbox.OutboxCleanupBinding? left, Infrastructure.Messaging.Outbox.OutboxCleanupBinding? right) -> bool

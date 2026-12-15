@@ -1,0 +1,171 @@
+#nullable enable
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.<Clone>$() -> Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.Attempt.get -> int
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.Attempt.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.ConsumerRetryAttempt(int Attempt, System.DateTimeOffset FirstSeenAtUtc, System.DateTimeOffset LastSeenAtUtc) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.Deconstruct(out int Attempt, out System.DateTimeOffset FirstSeenAtUtc, out System.DateTimeOffset LastSeenAtUtc) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.Equals(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt? other) -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.FirstSeenAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.FirstSeenAtUtc.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.LastSeenAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.LastSeenAtUtc.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.<Clone>$() -> Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.ConsumerRetryAttemptKey(string! TransportName, string! SubscriptionKey, string! DestinationKey, string! StableDeliveryKey) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.Deconstruct(out string! TransportName, out string! SubscriptionKey, out string! DestinationKey, out string! StableDeliveryKey) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.DestinationKey.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.DestinationKey.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.Equals(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey? other) -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.StableDeliveryKey.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.StableDeliveryKey.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.SubscriptionKey.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.SubscriptionKey.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.TransportName.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.TransportName.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.<Clone>$() -> Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.ConsumerName.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.ConsumerName.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.ConsumerRetryAttemptMetadata(string! ConsumerName, string! LogicalRoute, string? SchemaId = null, int? SchemaVersion = null, string? ContentType = null) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.ContentType.get -> string?
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.ContentType.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.Deconstruct(out string! ConsumerName, out string! LogicalRoute, out string? SchemaId, out int? SchemaVersion, out string? ContentType) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.Equals(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata? other) -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.LogicalRoute.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.LogicalRoute.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.SchemaId.get -> string?
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.SchemaId.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.SchemaVersion.get -> int?
+Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.SchemaVersion.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyOptionsResolver
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyOptionsResolver.Resolve(string! subscriptionKey) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyStore
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyStore.MarkCompletedAsync(System.Guid recordId, string! ownerId, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyStore.MarkFailedAsync(System.Guid recordId, string! ownerId, string! reason, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyStore.TryClaimAsync(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken! token, string! ownerId, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim!>!
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerRetryAttemptStore
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerRetryAttemptStore.ClearAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<bool>!
+Infrastructure.Messaging.Idempotency.Abstractions.IConsumerRetryAttemptStore.IncrementAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata! metadata, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt!>!
+Infrastructure.Messaging.Idempotency.Abstractions.IIdempotencyKeyResolver
+Infrastructure.Messaging.Idempotency.Abstractions.IIdempotencyKeyResolver.TryResolve(string! consumerName, string! logicalRoute, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, object? decodedEvent) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.<Clone>$() -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Attempt.get -> int
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Attempt.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Deconstruct(out Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus Status, out System.Guid? RecordId, out int Attempt, out System.DateTimeOffset? LockedUntilUtc) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Equals(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim? other) -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.IdempotencyClaim(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus Status, System.Guid? RecordId, int Attempt, System.DateTimeOffset? LockedUntilUtc = null) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.LockedUntilUtc.get -> System.DateTimeOffset?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.LockedUntilUtc.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.RecordId.get -> System.Guid?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.RecordId.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Status.get -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Status.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus.AlreadyProcessed = 1 -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus.InProgressOther = 2 -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus.PreviouslyFailed = 3 -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus.Proceed = 0 -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaimStatus
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyKeyResolutionException
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyKeyResolutionException.DecodedEventType.get -> System.Type!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyKeyResolutionException.IdempotencyKeyResolutionException(string! logicalRoute, string! propertyPath, System.Type! decodedEventType, System.Type? resolvedValueType = null) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyKeyResolutionException.LogicalRoute.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyKeyResolutionException.PropertyPath.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyKeyResolutionException.ResolvedValueType.get -> System.Type?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.<Clone>$() -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.CleanupBatchSize.get -> int
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.CleanupBatchSize.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.CleanupEnabled.get -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.CleanupEnabled.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.CleanupInterval.get -> System.TimeSpan
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.CleanupInterval.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.Enabled.get -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.Enabled.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.Equals(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions? other) -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.IdempotencyOptions() -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.InProgressResetAfter.get -> System.TimeSpan
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.InProgressResetAfter.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.Retention.get -> System.TimeSpan
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.Retention.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.ScopeMode.get -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.ScopeMode.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode.Consumer = 0 -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode.Handler = 1 -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyStoreException
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyStoreException.IdempotencyStoreException(string! message, System.Exception! innerException) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.<Clone>$() -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.ContractId.get -> string?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.ContractId.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.ContractVersion.get -> int?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.ContractVersion.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Deconstruct(out string! Scope, out string! Key, out string? LogicalRoute, out string? ContractId, out int? ContractVersion) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Equals(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken? other) -> bool
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.IdempotencyToken(string! Scope, string! Key, string? LogicalRoute = null, string? ContractId = null, int? ContractVersion = null) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Key.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Key.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.LogicalRoute.get -> string?
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.LogicalRoute.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Scope.get -> string!
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Scope.init -> void
+Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyTokenFactory
+Infrastructure.Messaging.Idempotency.Abstractions.InMemoryConsumerRetryAttemptStore
+Infrastructure.Messaging.Idempotency.Abstractions.InMemoryConsumerRetryAttemptStore.ClearAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<bool>!
+Infrastructure.Messaging.Idempotency.Abstractions.InMemoryConsumerRetryAttemptStore.InMemoryConsumerRetryAttemptStore(System.TimeProvider? timeProvider = null) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.InMemoryConsumerRetryAttemptStore.IncrementAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata! metadata, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt!>!
+Infrastructure.Messaging.Idempotency.Abstractions.NullConsumerIdempotencyStore
+Infrastructure.Messaging.Idempotency.Abstractions.NullConsumerIdempotencyStore.MarkCompletedAsync(System.Guid _, string! __, System.Threading.CancellationToken ___) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Idempotency.Abstractions.NullConsumerIdempotencyStore.MarkFailedAsync(System.Guid _, string! __, string! ___, System.Threading.CancellationToken ____) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Idempotency.Abstractions.NullConsumerIdempotencyStore.NullConsumerIdempotencyStore() -> void
+Infrastructure.Messaging.Idempotency.Abstractions.NullConsumerIdempotencyStore.TryClaimAsync(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken! token, string! ownerId, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim!>!
+Infrastructure.Messaging.Idempotency.Abstractions.NullIdempotencyKeyResolver
+Infrastructure.Messaging.Idempotency.Abstractions.NullIdempotencyKeyResolver.NullIdempotencyKeyResolver() -> void
+Infrastructure.Messaging.Idempotency.Abstractions.NullIdempotencyKeyResolver.TryResolve(string! consumerName, string! logicalRoute, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, object? decodedEvent) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken?
+Infrastructure.Messaging.Idempotency.Abstractions.RetryAttemptStoreException
+Infrastructure.Messaging.Idempotency.Abstractions.RetryAttemptStoreException.RetryAttemptStoreException(string! message) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.RetryAttemptStoreException.RetryAttemptStoreException(string! message, System.Exception! innerException) -> void
+Infrastructure.Messaging.Idempotency.Abstractions.UnavailableConsumerRetryAttemptStore
+Infrastructure.Messaging.Idempotency.Abstractions.UnavailableConsumerRetryAttemptStore.ClearAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<bool>!
+Infrastructure.Messaging.Idempotency.Abstractions.UnavailableConsumerRetryAttemptStore.IncrementAsync(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey! key, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata! metadata, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt!>!
+Infrastructure.Messaging.Idempotency.Abstractions.UnavailableConsumerRetryAttemptStore.UnavailableConsumerRetryAttemptStore() -> void
+Infrastructure.Messaging.Runtime.Processing.DefaultConsumerIdempotencyOptionsResolver
+Infrastructure.Messaging.Runtime.Processing.DefaultConsumerIdempotencyOptionsResolver.DefaultConsumerIdempotencyOptionsResolver(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!>! options) -> void
+Infrastructure.Messaging.Runtime.Processing.DefaultConsumerIdempotencyOptionsResolver.Resolve(string! subscriptionKey) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!
+Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor.InboundMessageProcessor(Infrastructure.Messaging.Abstraction.IInboundEventDecoder! decoder, Infrastructure.Messaging.Abstraction.IEventDispatcher! dispatcher, Infrastructure.Messaging.Abstraction.IEventDispatchOptionsResolver! dispatchOptionsResolver, Infrastructure.Messaging.Idempotency.Abstractions.IIdempotencyKeyResolver! idempotencyKeyResolver, Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Infrastructure.Messaging.Transport.Abstractions.IInboundFailureClassifier! failureClassifier, Infrastructure.Messaging.Transport.Abstractions.IInboundProcessingPolicyResolver! policyResolver, Infrastructure.Messaging.Idempotency.Abstractions.IConsumerIdempotencyOptionsResolver! idempotencyOptionsResolver, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Core.Abstraction.Services.IGuidGenerator! guidGenerator, System.TimeProvider! timeProvider, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Runtime.Processing.InboundMessageProcessor!>! logger) -> void
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.GetHashCode() -> int
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.ToString() -> string!
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.GetHashCode() -> int
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.ToString() -> string!
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.GetHashCode() -> int
+override Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.ToString() -> string!
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.GetHashCode() -> int
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.ToString() -> string!
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.ToString() -> string!
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.GetHashCode() -> int
+override Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.ToString() -> string!
+static Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.operator !=(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt? left, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt.operator ==(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt? left, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttempt? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.operator !=(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey? left, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey.operator ==(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey? left, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptKey? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.operator !=(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata? left, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata.operator ==(Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata? left, Infrastructure.Messaging.Idempotency.Abstractions.ConsumerRetryAttemptMetadata? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.operator !=(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim? left, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim.operator ==(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim? left, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyClaim? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.operator !=(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions? left, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions.operator ==(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions? left, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.operator !=(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken? left, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken.operator ==(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken? left, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken? right) -> bool
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyTokenFactory.ForConsumer(string! consumerName, System.Guid eventId, string? logicalRoute = null, string? contractId = null, int? contractVersion = null) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken!
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyTokenFactory.ForConsumerKey(string! consumerName, string! idempotencyKey, string? logicalRoute = null, string? contractId = null, int? contractVersion = null) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken!
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyTokenFactory.ForConsumerReplay(string! consumerName, System.Guid eventId, string! replayId, string? logicalRoute = null, string? contractId = null, int? contractVersion = null) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken!
+static Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyTokenFactory.ForConsumerReplayKey(string! consumerName, string! idempotencyKey, string! replayId, string? logicalRoute = null, string? contractId = null, int? contractVersion = null) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyToken!

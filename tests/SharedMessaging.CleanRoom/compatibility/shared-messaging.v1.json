@@ -1,0 +1,74 @@
+{
+  "supportedCombinations": [
+    {
+      "adapter": {
+        "id": "deterministic-test"
+      },
+      "behavioralContractIds": [
+        "adapter-capabilities",
+        "configuration-validation",
+        "envelope-profile",
+        "generated-code",
+        "idempotency",
+        "outbox-binding-snapshot",
+        "retry-dispositions",
+        "route-binding-resolution",
+        "serialization-round-trip",
+        "telemetry-names"
+      ],
+      "envelopeProfile": {
+        "headers": {
+          "contentType": "clean-room.content-type",
+          "correlationId": "clean-room.correlation-id",
+          "eventId": "clean-room.event-id",
+          "schemaId": "clean-room.schema-id",
+          "schemaVersion": "clean-room.schema-version",
+          "traceParent": "traceparent"
+        },
+        "id": "clean-room-v1",
+        "version": 1
+      },
+      "id": "net10-json-v1-deterministic-test",
+      "wireSchema": {
+        "format": "json",
+        "id": "clean-room.widget.changed.v1",
+        "version": 1
+      }
+    },
+    {
+      "adapter": {
+        "id": "kafka"
+      },
+      "behavioralContractIds": [
+        "adapter-capabilities",
+        "configuration-validation",
+        "envelope-profile",
+        "generated-code",
+        "idempotency",
+        "outbox-binding-snapshot",
+        "retry-dispositions",
+        "route-binding-resolution",
+        "serialization-round-trip",
+        "telemetry-names"
+      ],
+      "envelopeProfile": {
+        "headers": {
+          "contentType": "clean-room.content-type",
+          "correlationId": "clean-room.correlation-id",
+          "eventId": "clean-room.event-id",
+          "schemaId": "clean-room.schema-id",
+          "schemaVersion": "clean-room.schema-version",
+          "traceParent": "traceparent"
+        },
+        "id": "clean-room-v1",
+        "version": 1
+      },
+      "id": "net10-json-v1-kafka",
+      "wireSchema": {
+        "format": "json",
+        "id": "clean-room.widget.changed.v1",
+        "version": 1
+      }
+    }
+  ]
+}

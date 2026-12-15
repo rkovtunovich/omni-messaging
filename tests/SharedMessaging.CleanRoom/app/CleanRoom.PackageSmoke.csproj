@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../contracts/CleanRoom.Synthetic.Contracts.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
+    <PackageReference Include="NSubstitute" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Core.Identifiers/Core.Identifiers.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Abstractions/Infrastructure.Messaging.Abstraction.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Idempotency.EFCore/Infrastructure.Messaging.Idempotency.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Outbox.EFCore/Infrastructure.Messaging.Outbox.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Runtime/Infrastructure.Messaging.Runtime.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Serialization/Infrastructure.Messaging.Serialization.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Testing/Infrastructure.Messaging.Testing.csproj" />
+    <ProjectReference Include="../../../src/OmniResourceSuite.Messaging.Transport.Kafka/Infrastructure.Messaging.Kafka.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <None Include="../compatibility/shared-messaging.v1.json" Link="shared-messaging.compatibility.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

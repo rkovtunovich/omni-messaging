@@ -1,0 +1,404 @@
+#nullable enable
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.<Clone>$() -> Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet!
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.AsyncApiEventMetricSet(System.Diagnostics.Metrics.Counter<long>! DecodeCounter, System.Diagnostics.Metrics.Counter<long>! UnknownSchemaCounter, System.Diagnostics.Metrics.Counter<long>! ValidationFailedCounter) -> void
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.DecodeCounter.get -> System.Diagnostics.Metrics.Counter<long>!
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.DecodeCounter.init -> void
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.Deconstruct(out System.Diagnostics.Metrics.Counter<long>! DecodeCounter, out System.Diagnostics.Metrics.Counter<long>! UnknownSchemaCounter, out System.Diagnostics.Metrics.Counter<long>! ValidationFailedCounter) -> void
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.Equals(Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? other) -> bool
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.UnknownSchemaCounter.get -> System.Diagnostics.Metrics.Counter<long>!
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.UnknownSchemaCounter.init -> void
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.ValidationFailedCounter.get -> System.Diagnostics.Metrics.Counter<long>!
+Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.ValidationFailedCounter.init -> void
+Infrastructure.Messaging.Serialization.AsyncApiEventTelemetry
+Infrastructure.Messaging.Serialization.AvroEventCodec
+Infrastructure.Messaging.Serialization.AvroEventCodec.AvroEventCodec(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.AvroEventCodec!>! logger) -> void
+Infrastructure.Messaging.Serialization.AvroEventCodec.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.AvroEventCodec.Decode(System.ReadOnlyMemory<byte> payload, System.Type! eventType, System.Text.Json.JsonSerializerOptions! serializerOptions) -> object!
+Infrastructure.Messaging.Serialization.AvroEventCodec.Encode(object! event, System.Text.Json.JsonSerializerOptions! serializerOptions) -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.AvroEventCodec.ReadEnvelope(System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.AvroEventCodec.WriteEnvelope(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Serialization.CodecException
+Infrastructure.Messaging.Serialization.CodecException.CodecException(string! schemaId, string! contentType, string! message, System.Exception? innerException = null) -> void
+Infrastructure.Messaging.Serialization.CodecException.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.CodecException.SchemaId.get -> string!
+Infrastructure.Messaging.Serialization.CodecNotSupportedException
+Infrastructure.Messaging.Serialization.CodecNotSupportedException.CodecNotSupportedException(string! contentType, string! logicalRoute, string? message = null) -> void
+Infrastructure.Messaging.Serialization.CodecNotSupportedException.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.CodecNotSupportedException.LogicalRoute.get -> string!
+Infrastructure.Messaging.Serialization.D0ArchiveIdentity
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.<Clone>$() -> Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope!
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.ArchiveIdentity.get -> string!
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.ArchiveIdentity.init -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.D0CanonicalDeadLetterEnvelope(int EnvelopeVersion, string! ArchiveIdentity, Infrastructure.Messaging.Serialization.D0ReplayCriticalInput! ReplayInput, Infrastructure.Messaging.Serialization.DeadLetterReasonCategory FailureReason, string! FailureDescription, System.DateTimeOffset FailedAtUtc) -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.Deconstruct(out int EnvelopeVersion, out string! ArchiveIdentity, out Infrastructure.Messaging.Serialization.D0ReplayCriticalInput! ReplayInput, out Infrastructure.Messaging.Serialization.DeadLetterReasonCategory FailureReason, out string! FailureDescription, out System.DateTimeOffset FailedAtUtc) -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.EnvelopeVersion.get -> int
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.EnvelopeVersion.init -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.Equals(Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope? other) -> bool
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.FailedAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.FailedAtUtc.init -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.FailureDescription.get -> string!
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.FailureDescription.init -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.FailureReason.get -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.FailureReason.init -> void
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.ReplayInput.get -> Infrastructure.Messaging.Serialization.D0ReplayCriticalInput!
+Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.ReplayInput.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.<Clone>$() -> Infrastructure.Messaging.Serialization.D0ReplayCriticalInput!
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.ContentType.get -> string?
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.ContentType.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.CorrelationId.get -> string?
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.CorrelationId.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.D0ReplayCriticalInput(Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, string? EventId, string? SchemaId, string? SchemaVersion, string? ContentType, string? CorrelationId, string? TraceParent, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, byte[]! Payload, string! DeadLetterDestination) -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.DeadLetterDestination.get -> string!
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.DeadLetterDestination.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, out string? EventId, out string? SchemaId, out string? SchemaVersion, out string? ContentType, out string? CorrelationId, out string? TraceParent, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, out byte[]! Payload, out string! DeadLetterDestination) -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.DeliveryIdentity.get -> Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.DeliveryIdentity.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Equals(Infrastructure.Messaging.Serialization.D0ReplayCriticalInput? other) -> bool
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.EventId.get -> string?
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.EventId.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Headers.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Payload.get -> byte[]!
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Payload.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.SchemaId.get -> string?
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.SchemaId.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.SchemaVersion.get -> string?
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.SchemaVersion.init -> void
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.TraceParent.get -> string?
+Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.TraceParent.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterMetadata
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.<Clone>$() -> Infrastructure.Messaging.Serialization.DeadLetterMetadata!
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.DeadLetterMetadata(Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, Infrastructure.Messaging.Serialization.DeadLetterReasonCategory Reason, string! Failure, System.DateTimeOffset FailedAtUtc) -> void
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, out Infrastructure.Messaging.Serialization.DeadLetterReasonCategory Reason, out string! Failure, out System.DateTimeOffset FailedAtUtc) -> void
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.DeliveryIdentity.get -> Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.DeliveryIdentity.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.Equals(Infrastructure.Messaging.Serialization.DeadLetterMetadata? other) -> bool
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.FailedAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.FailedAtUtc.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.Failure.get -> string!
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.Failure.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.Reason.get -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterMetadata.Reason.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory.CodecMismatch = 5 -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory.DecodeFailed = 1 -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory.HandlerFailed = 3 -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory.TransientInfrastructure = 4 -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory.UnknownSchema = 0 -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterReasonCategory.ValidationFailed = 2 -> Infrastructure.Messaging.Serialization.DeadLetterReasonCategory
+Infrastructure.Messaging.Serialization.DeadLetterRecord
+Infrastructure.Messaging.Serialization.DeadLetterRecord.<Clone>$() -> Infrastructure.Messaging.Serialization.DeadLetterRecord!
+Infrastructure.Messaging.Serialization.DeadLetterRecord.BlobPointer.get -> string?
+Infrastructure.Messaging.Serialization.DeadLetterRecord.BlobPointer.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterRecord.DeadLetterDestination.get -> string?
+Infrastructure.Messaging.Serialization.DeadLetterRecord.DeadLetterDestination.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterRecord.DeadLetterRecord(Infrastructure.Messaging.Serialization.DeadLetterMetadata! Metadata, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, System.ReadOnlyMemory<byte> Payload, string? BlobPointer = null, string? DeadLetterDestination = null) -> void
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Deconstruct(out Infrastructure.Messaging.Serialization.DeadLetterMetadata! Metadata, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, out System.ReadOnlyMemory<byte> Payload, out string? BlobPointer, out string? DeadLetterDestination) -> void
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Equals(Infrastructure.Messaging.Serialization.DeadLetterRecord? other) -> bool
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Headers.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Metadata.get -> Infrastructure.Messaging.Serialization.DeadLetterMetadata!
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Metadata.init -> void
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Payload.get -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.DeadLetterRecord.Payload.init -> void
+Infrastructure.Messaging.Serialization.DecodeException
+Infrastructure.Messaging.Serialization.DecodeException.DecodeException(string! schemaId, string! contentType, string! message, System.Exception? innerException = null) -> void
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.<Clone>$() -> Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission!
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.ArchiveIdentity.get -> string!
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.ArchiveIdentity.init -> void
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.Deconstruct(out string! ArchiveIdentity, out Infrastructure.Messaging.Serialization.DurableDeadLetterState State) -> void
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.DurableDeadLetterAdmission(string! ArchiveIdentity, Infrastructure.Messaging.Serialization.DurableDeadLetterState State) -> void
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.Equals(Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission? other) -> bool
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.SourceDeliveryMayComplete.get -> bool
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.State.get -> Infrastructure.Messaging.Serialization.DurableDeadLetterState
+Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.State.init -> void
+Infrastructure.Messaging.Serialization.DurableDeadLetterHeaders
+Infrastructure.Messaging.Serialization.DurableDeadLetterState
+Infrastructure.Messaging.Serialization.DurableDeadLetterState.Archived = 1 -> Infrastructure.Messaging.Serialization.DurableDeadLetterState
+Infrastructure.Messaging.Serialization.DurableDeadLetterState.DlqDispatched = 2 -> Infrastructure.Messaging.Serialization.DurableDeadLetterState
+Infrastructure.Messaging.Serialization.DurableDeadLetterState.Pending = 0 -> Infrastructure.Messaging.Serialization.DurableDeadLetterState
+Infrastructure.Messaging.Serialization.DurableDeadLetterState.Quarantined = 3 -> Infrastructure.Messaging.Serialization.DurableDeadLetterState
+Infrastructure.Messaging.Serialization.EncodeException
+Infrastructure.Messaging.Serialization.EncodeException.EncodeException(string! schemaId, string! contentType, string! message, System.Exception? innerException = null) -> void
+Infrastructure.Messaging.Serialization.EventCodecRegistry
+Infrastructure.Messaging.Serialization.EventCodecRegistry.EventCodecRegistry(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Serialization.IEventCodec!>! codecs) -> void
+Infrastructure.Messaging.Serialization.EventCodecRegistry.TryResolve(string! contentType, out Infrastructure.Messaging.Serialization.IEventCodec? codec) -> bool
+Infrastructure.Messaging.Serialization.EventDeserializationRequest
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder.Build() -> Infrastructure.Messaging.Serialization.EventDeserializationRequest!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder.Builder(string! logicalRoute, System.ReadOnlyMemory<byte> payload) -> void
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder.WithHeaders(System.Collections.Generic.IReadOnlyDictionary<string!, string?>! value) -> Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder.WithRouteDescriptor(Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor! value) -> Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder.WithSchemaRegistry(System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>! value) -> Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder.WithSerializerOptions(System.Text.Json.JsonSerializerOptions! value) -> Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.EventDeserializationRequest(string! logicalRoute, System.ReadOnlyMemory<byte> payload, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>! schemaRegistry, Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor! routeDescriptor, System.Text.Json.JsonSerializerOptions! serializerOptions) -> void
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.LogicalRoute.get -> string!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.Payload.get -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.RouteDescriptor.get -> Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.SchemaRegistry.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>!
+Infrastructure.Messaging.Serialization.EventDeserializationRequest.SerializerOptions.get -> System.Text.Json.JsonSerializerOptions!
+Infrastructure.Messaging.Serialization.EventMessageFactory
+Infrastructure.Messaging.Serialization.EventMessageFactory.Create(Contracts.Events.IEvent! event) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Serialization.EventMessageFactory.Decode(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage! message) -> Contracts.Events.IEvent!
+Infrastructure.Messaging.Serialization.EventMessageFactory.EventMessageFactory(Infrastructure.Messaging.Serialization.IEventCodecRegistry! codecRegistry, Infrastructure.Messaging.Serialization.IEventDeserializer! deserializer, Infrastructure.Messaging.Serialization.IRouteRuntimePolicy! routePolicy, Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog! schemaCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog! bindingCatalog, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Infrastructure.Messaging.Abstraction.IOrderingKeyResolver! orderingKeyResolver, Core.Abstraction.Services.IGuidGenerator! guidGenerator, Microsoft.Extensions.Options.IOptions<System.Text.Json.JsonSerializerOptions!>! serializerOptions, Microsoft.Extensions.Hosting.IHostEnvironment! hostEnvironment, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.EventMessageFactory!>! logger) -> void
+Infrastructure.Messaging.Serialization.EventMetadata
+Infrastructure.Messaging.Serialization.EventMetadata.<Clone>$() -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.EventMetadata.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.EventMetadata.ContentType.init -> void
+Infrastructure.Messaging.Serialization.EventMetadata.Deconstruct(out string! SchemaId, out int SchemaVersion, out string! ContentType) -> void
+Infrastructure.Messaging.Serialization.EventMetadata.Equals(Infrastructure.Messaging.Serialization.EventMetadata? other) -> bool
+Infrastructure.Messaging.Serialization.EventMetadata.EventMetadata(string! SchemaId, int SchemaVersion, string! ContentType) -> void
+Infrastructure.Messaging.Serialization.EventMetadata.SchemaId.get -> string!
+Infrastructure.Messaging.Serialization.EventMetadata.SchemaId.init -> void
+Infrastructure.Messaging.Serialization.EventMetadata.SchemaVersion.get -> int
+Infrastructure.Messaging.Serialization.EventMetadata.SchemaVersion.init -> void
+Infrastructure.Messaging.Serialization.EventMetadataReader
+Infrastructure.Messaging.Serialization.EventMetadataReader.EventMetadataReader(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Infrastructure.Messaging.Serialization.IEventPayloadMetadataProbe? payloadMetadataProbe = null) -> void
+Infrastructure.Messaging.Serialization.EventMetadataReader.Read(Infrastructure.Messaging.Serialization.EventDeserializationRequest! request) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.EventSerializationServiceCollectionExtensions
+Infrastructure.Messaging.Serialization.IDeadLetterQueueProducer
+Infrastructure.Messaging.Serialization.IDeadLetterQueueProducer.ProduceAsync(Infrastructure.Messaging.Serialization.DeadLetterRecord! record, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Serialization.IDurableDeadLetterArchive
+Infrastructure.Messaging.Serialization.IDurableDeadLetterArchive.AdmitAsync(Infrastructure.Messaging.Serialization.DeadLetterRecord! record, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission!>!
+Infrastructure.Messaging.Serialization.IEventCodec
+Infrastructure.Messaging.Serialization.IEventCodec.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.IEventCodec.Decode(System.ReadOnlyMemory<byte> payload, System.Type! eventType, System.Text.Json.JsonSerializerOptions! serializerOptions) -> object!
+Infrastructure.Messaging.Serialization.IEventCodec.Encode(object! event, System.Text.Json.JsonSerializerOptions! serializerOptions) -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.IEventCodec.ReadEnvelope(System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.IEventCodec.WriteEnvelope(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Serialization.IEventCodecRegistry
+Infrastructure.Messaging.Serialization.IEventCodecRegistry.TryResolve(string! contentType, out Infrastructure.Messaging.Serialization.IEventCodec? codec) -> bool
+Infrastructure.Messaging.Serialization.IEventDeserializer
+Infrastructure.Messaging.Serialization.IEventDeserializer.Deserialize(Infrastructure.Messaging.Serialization.EventDeserializationRequest! request) -> Contracts.Events.IEvent!
+Infrastructure.Messaging.Serialization.IEventDeserializer.Deserialize(System.Text.Json.JsonDocument! document) -> Contracts.Events.IEvent!
+Infrastructure.Messaging.Serialization.IEventMetadataReader
+Infrastructure.Messaging.Serialization.IEventMetadataReader.Read(Infrastructure.Messaging.Serialization.EventDeserializationRequest! request) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.IEventPayloadMetadataProbe
+Infrastructure.Messaging.Serialization.IEventPayloadMetadataProbe.TryProbe(System.ReadOnlyMemory<byte> payload, out string? schemaId, out int? schemaVersion) -> bool
+Infrastructure.Messaging.Serialization.IRouteRuntimePolicy
+Infrastructure.Messaging.Serialization.IRouteRuntimePolicy.All.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!>!
+Infrastructure.Messaging.Serialization.IRouteRuntimePolicy.Get(string! route) -> Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!
+Infrastructure.Messaging.Serialization.ISchemaRegistryIndex
+Infrastructure.Messaging.Serialization.ISchemaRegistryIndex.All.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>!
+Infrastructure.Messaging.Serialization.ISchemaRegistryIndex.Get(string! schemaId) -> Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!
+Infrastructure.Messaging.Serialization.ISensitivePayloadStore
+Infrastructure.Messaging.Serialization.ISensitivePayloadStore.RetrieveAsync(string! blobPointer, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<System.ReadOnlyMemory<byte>?>!
+Infrastructure.Messaging.Serialization.ISensitivePayloadStore.StoreAsync(string! destinationKey, System.ReadOnlyMemory<byte> payload, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<string?>!
+Infrastructure.Messaging.Serialization.IUnknownEventPolicy
+Infrastructure.Messaging.Serialization.IUnknownEventPolicy.HandleAsync(Infrastructure.Messaging.Serialization.UnknownEventContext! context, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Serialization.JsonEventCodec
+Infrastructure.Messaging.Serialization.JsonEventCodec.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.JsonEventCodec.Decode(System.ReadOnlyMemory<byte> payload, System.Type! eventType, System.Text.Json.JsonSerializerOptions! serializerOptions) -> object!
+Infrastructure.Messaging.Serialization.JsonEventCodec.Encode(object! event, System.Text.Json.JsonSerializerOptions! serializerOptions) -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.JsonEventCodec.JsonEventCodec(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Infrastructure.Messaging.Serialization.IEventPayloadMetadataProbe? payloadMetadataProbe = null) -> void
+Infrastructure.Messaging.Serialization.JsonEventCodec.ReadEnvelope(System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.JsonEventCodec.WriteEnvelope(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Serialization.JsonEventPayloadMetadataProbe
+Infrastructure.Messaging.Serialization.JsonEventPayloadMetadataProbe.JsonEventPayloadMetadataProbe() -> void
+Infrastructure.Messaging.Serialization.JsonEventPayloadMetadataProbe.TryProbe(System.ReadOnlyMemory<byte> payload, out string? schemaId, out int? schemaVersion) -> bool
+Infrastructure.Messaging.Serialization.MessagePackEventCodec
+Infrastructure.Messaging.Serialization.MessagePackEventCodec.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.MessagePackEventCodec.Decode(System.ReadOnlyMemory<byte> payload, System.Type! eventType, System.Text.Json.JsonSerializerOptions! serializerOptions) -> object!
+Infrastructure.Messaging.Serialization.MessagePackEventCodec.Encode(object! event, System.Text.Json.JsonSerializerOptions! serializerOptions) -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.MessagePackEventCodec.MessagePackEventCodec(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile) -> void
+Infrastructure.Messaging.Serialization.MessagePackEventCodec.ReadEnvelope(System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.MessagePackEventCodec.WriteEnvelope(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Serialization.NullSensitivePayloadStore
+Infrastructure.Messaging.Serialization.NullSensitivePayloadStore.NullSensitivePayloadStore(Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.NullSensitivePayloadStore!>! logger) -> void
+Infrastructure.Messaging.Serialization.NullSensitivePayloadStore.RetrieveAsync(string! blobPointer, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<System.ReadOnlyMemory<byte>?>!
+Infrastructure.Messaging.Serialization.NullSensitivePayloadStore.StoreAsync(string! destinationKey, System.ReadOnlyMemory<byte> payload, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<string?>!
+Infrastructure.Messaging.Serialization.OmniEventsOptions
+Infrastructure.Messaging.Serialization.OmniEventsOptions.<Clone>$() -> Infrastructure.Messaging.Serialization.OmniEventsOptions!
+Infrastructure.Messaging.Serialization.OmniEventsOptions.AllowMigrationWidening.get -> bool
+Infrastructure.Messaging.Serialization.OmniEventsOptions.AllowMigrationWidening.init -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptions.AllowNarrowing.get -> bool
+Infrastructure.Messaging.Serialization.OmniEventsOptions.AllowNarrowing.init -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptions.Equals(Infrastructure.Messaging.Serialization.OmniEventsOptions? other) -> bool
+Infrastructure.Messaging.Serialization.OmniEventsOptions.OmniEventsOptions() -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptions.Ordering.get -> System.Collections.Generic.Dictionary<string!, Infrastructure.Messaging.Serialization.RouteOrderingOptions!>!
+Infrastructure.Messaging.Serialization.OmniEventsOptions.Ordering.init -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptions.RouteOverrides.get -> System.Collections.Generic.Dictionary<string!, Infrastructure.Messaging.Serialization.RouteCodecOptions!>!
+Infrastructure.Messaging.Serialization.OmniEventsOptions.RouteOverrides.init -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptions.StrictRouteCatalog.get -> bool
+Infrastructure.Messaging.Serialization.OmniEventsOptions.StrictRouteCatalog.init -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptionsValidator
+Infrastructure.Messaging.Serialization.OmniEventsOptionsValidator.OmniEventsOptionsValidator(Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog! schemaCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog! consumerPolicyCatalog, System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Runtime.Catalogs.IEventRouteUsageSource!>? routeUsageSources = null) -> void
+Infrastructure.Messaging.Serialization.OmniEventsOptionsValidator.Validate(string? name, Infrastructure.Messaging.Serialization.OmniEventsOptions! options) -> Microsoft.Extensions.Options.ValidateOptionsResult!
+Infrastructure.Messaging.Serialization.OrderingKeyMode
+Infrastructure.Messaging.Serialization.OrderingKeyMode.ByProperty = 1 -> Infrastructure.Messaging.Serialization.OrderingKeyMode
+Infrastructure.Messaging.Serialization.OrderingKeyMode.Composite = 2 -> Infrastructure.Messaging.Serialization.OrderingKeyMode
+Infrastructure.Messaging.Serialization.OrderingKeyMode.None = 0 -> Infrastructure.Messaging.Serialization.OrderingKeyMode
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.<Clone>$() -> Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions!
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Equals(Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions? other) -> bool
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Mode.get -> Infrastructure.Messaging.Serialization.OrderingKeyMode
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Mode.init -> void
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.OrderingKeyRuleOptions() -> void
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Properties.get -> System.Collections.Generic.List<string!>!
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Properties.init -> void
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Property.get -> string?
+Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Property.init -> void
+Infrastructure.Messaging.Serialization.OutboundTransportMessageExtensions
+Infrastructure.Messaging.Serialization.ProtobufEventCodec
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.ContentType.get -> string!
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.Decode(System.ReadOnlyMemory<byte> payload, System.Type! eventType, System.Text.Json.JsonSerializerOptions! serializerOptions) -> object!
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.Encode(object! event, System.Text.Json.JsonSerializerOptions! serializerOptions) -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.ProtobufEventCodec(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile) -> void
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.ProtobufEventCodec(Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Infrastructure.Messaging.Runtime.Catalogs.IEventCodecMetadataCatalog! metadataCatalog) -> void
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.ReadEnvelope(System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Serialization.EventMetadata!
+Infrastructure.Messaging.Serialization.ProtobufEventCodec.WriteEnvelope(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, System.Text.Json.JsonSerializerOptions! serializerOptions) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Serialization.RouteCodecOptions
+Infrastructure.Messaging.Serialization.RouteCodecOptions.<Clone>$() -> Infrastructure.Messaging.Serialization.RouteCodecOptions!
+Infrastructure.Messaging.Serialization.RouteCodecOptions.AllowedContentTypes.get -> System.Collections.Generic.List<string!>!
+Infrastructure.Messaging.Serialization.RouteCodecOptions.AllowedContentTypes.init -> void
+Infrastructure.Messaging.Serialization.RouteCodecOptions.DefaultContentType.get -> string?
+Infrastructure.Messaging.Serialization.RouteCodecOptions.DefaultContentType.init -> void
+Infrastructure.Messaging.Serialization.RouteCodecOptions.Equals(Infrastructure.Messaging.Serialization.RouteCodecOptions? other) -> bool
+Infrastructure.Messaging.Serialization.RouteCodecOptions.RouteCodecOptions() -> void
+Infrastructure.Messaging.Serialization.RouteOrderingOptions
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.<Clone>$() -> Infrastructure.Messaging.Serialization.RouteOrderingOptions!
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.Equals(Infrastructure.Messaging.Serialization.RouteOrderingOptions? other) -> bool
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.RouteOrderingOptions() -> void
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.Rule.get -> Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions!
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.Rule.init -> void
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.SchemaOverrides.get -> System.Collections.Generic.Dictionary<string!, Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions!>!
+Infrastructure.Messaging.Serialization.RouteOrderingOptions.SchemaOverrides.init -> void
+Infrastructure.Messaging.Serialization.RouteRuntimePolicy
+Infrastructure.Messaging.Serialization.RouteRuntimePolicy.All.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!>!
+Infrastructure.Messaging.Serialization.RouteRuntimePolicy.Get(string! route) -> Infrastructure.Messaging.Runtime.Catalogs.EventRouteDescriptor!
+Infrastructure.Messaging.Serialization.RouteRuntimePolicy.RouteRuntimePolicy(Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Serialization.OmniEventsOptions!>! options, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.RouteRuntimePolicy!>! logger) -> void
+Infrastructure.Messaging.Serialization.RouteRuntimePolicyServiceCollectionExtensions
+Infrastructure.Messaging.Serialization.RuleBasedOrderingKeyResolver
+Infrastructure.Messaging.Serialization.RuleBasedOrderingKeyResolver.RuleBasedOrderingKeyResolver(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Serialization.OmniEventsOptions!>! options, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.RuleBasedOrderingKeyResolver!>! logger, Infrastructure.Messaging.Serialization.IEventCodecRegistry! codecRegistry, Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog! schemaCatalog, Microsoft.Extensions.Options.IOptions<System.Text.Json.JsonSerializerOptions!>? serializerOptions = null) -> void
+Infrastructure.Messaging.Serialization.RuleBasedOrderingKeyResolver.TryResolve(Infrastructure.Messaging.Abstraction.EventOrderingContext! context) -> string?
+Infrastructure.Messaging.Serialization.SchemaRegistryEventDeserializer
+Infrastructure.Messaging.Serialization.SchemaRegistryEventDeserializer.Deserialize(Infrastructure.Messaging.Serialization.EventDeserializationRequest! request) -> Contracts.Events.IEvent!
+Infrastructure.Messaging.Serialization.SchemaRegistryEventDeserializer.SchemaRegistryEventDeserializer(Infrastructure.Messaging.Serialization.IEventMetadataReader! metadataReader, Infrastructure.Messaging.Serialization.IEventCodecRegistry! codecRegistry, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, System.Collections.Generic.IReadOnlyDictionary<System.Type!, FluentValidation.IValidator!>? validators = null, Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? metrics = null, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.SchemaRegistryEventDeserializer!>? logger = null) -> void
+Infrastructure.Messaging.Serialization.SchemaRegistryIndex
+Infrastructure.Messaging.Serialization.SchemaRegistryIndex.All.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!>!
+Infrastructure.Messaging.Serialization.SchemaRegistryIndex.Get(string! schemaId) -> Infrastructure.Messaging.Runtime.Catalogs.EventSchemaDescriptor!
+Infrastructure.Messaging.Serialization.SchemaRegistryIndex.SchemaRegistryIndex(Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog! schemaCatalog, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.SchemaRegistryIndex!>! logger) -> void
+Infrastructure.Messaging.Serialization.UnavailableDurableDeadLetterArchive
+Infrastructure.Messaging.Serialization.UnavailableDurableDeadLetterArchive.AdmitAsync(Infrastructure.Messaging.Serialization.DeadLetterRecord! record, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission!>!
+Infrastructure.Messaging.Serialization.UnavailableDurableDeadLetterArchive.UnavailableDurableDeadLetterArchive() -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext
+Infrastructure.Messaging.Serialization.UnknownEventContext.<Clone>$() -> Infrastructure.Messaging.Serialization.UnknownEventContext!
+Infrastructure.Messaging.Serialization.UnknownEventContext.BlobPointer.get -> string?
+Infrastructure.Messaging.Serialization.UnknownEventContext.BlobPointer.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext.Deconstruct(out string! LogicalRoute, out Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, out Contracts.Events.UnknownEventEnvelope! Envelope, out string? BlobPointer) -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext.DeliveryIdentity.get -> Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!
+Infrastructure.Messaging.Serialization.UnknownEventContext.DeliveryIdentity.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext.Envelope.get -> Contracts.Events.UnknownEventEnvelope!
+Infrastructure.Messaging.Serialization.UnknownEventContext.Envelope.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext.Equals(Infrastructure.Messaging.Serialization.UnknownEventContext? other) -> bool
+Infrastructure.Messaging.Serialization.UnknownEventContext.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Serialization.UnknownEventContext.Headers.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext.LogicalRoute.get -> string!
+Infrastructure.Messaging.Serialization.UnknownEventContext.LogicalRoute.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventContext.UnknownEventContext(string! LogicalRoute, Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, Contracts.Events.UnknownEventEnvelope! Envelope, string? BlobPointer = null) -> void
+Infrastructure.Messaging.Serialization.UnknownEventHandlingMode
+Infrastructure.Messaging.Serialization.UnknownEventHandlingMode.DeadLetter = 0 -> Infrastructure.Messaging.Serialization.UnknownEventHandlingMode
+Infrastructure.Messaging.Serialization.UnknownEventHandlingMode.LogAndSkip = 1 -> Infrastructure.Messaging.Serialization.UnknownEventHandlingMode
+Infrastructure.Messaging.Serialization.UnknownEventPolicy
+Infrastructure.Messaging.Serialization.UnknownEventPolicy.HandleAsync(Infrastructure.Messaging.Serialization.UnknownEventContext! context, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Serialization.UnknownEventPolicy.UnknownEventPolicy(Infrastructure.Messaging.Serialization.IDeadLetterQueueProducer! deadLetterQueueProducer, Infrastructure.Messaging.Serialization.ISensitivePayloadStore? sensitivePayloadStore, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Serialization.UnknownEventPolicy!>! logger, Infrastructure.Messaging.Runtime.Catalogs.IEventSecurityPolicyCatalog! securityPolicies, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions? options = null, Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? metrics = null, System.TimeProvider? timeProvider = null) -> void
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.<Clone>$() -> Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions!
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.Equals(Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions? other) -> bool
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.IncludeRawBytes.get -> bool
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.IncludeRawBytes.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.Mode.get -> Infrastructure.Messaging.Serialization.UnknownEventHandlingMode
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.Mode.init -> void
+Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.UnknownEventPolicyOptions() -> void
+Infrastructure.Messaging.Serialization.UnknownSchemaException
+Infrastructure.Messaging.Serialization.UnknownSchemaException.SchemaId.get -> string?
+Infrastructure.Messaging.Serialization.UnknownSchemaException.SchemaVersion.get -> int?
+Infrastructure.Messaging.Serialization.UnknownSchemaException.UnknownSchemaException(string? schemaId, int? schemaVersion, string? message = null, System.Exception? innerException = null) -> void
+Infrastructure.Messaging.Serialization.ValidationException
+Infrastructure.Messaging.Serialization.ValidationException.EventType.get -> System.Type!
+Infrastructure.Messaging.Serialization.ValidationException.ValidationException(System.Type! eventType, FluentValidation.Results.ValidationResult! validationResult) -> void
+Infrastructure.Messaging.Serialization.ValidationException.ValidationResult.get -> FluentValidation.Results.ValidationResult!
+const Infrastructure.Messaging.Serialization.AsyncApiEventTelemetry.MeterName = "Infrastructure.Messaging.Serialization.AsyncApiEvents" -> string!
+const Infrastructure.Messaging.Serialization.AsyncApiEventTelemetry.MeterVersion = "1.0" -> string!
+const Infrastructure.Messaging.Serialization.DurableDeadLetterHeaders.ArchiveIdentity = "omni.d0.archiveIdentity" -> string!
+const Infrastructure.Messaging.Serialization.DurableDeadLetterHeaders.CanonicalHash = "omni.d0.canonicalHash" -> string!
+const Infrastructure.Messaging.Serialization.DurableDeadLetterHeaders.ObjectKey = "omni.d0.objectKey" -> string!
+const Infrastructure.Messaging.Serialization.DurableDeadLetterHeaders.ObjectVersionId = "omni.d0.objectVersionId" -> string!
+const Infrastructure.Messaging.Serialization.DurableDeadLetterHeaders.VersionSetDigest = "omni.d0.versionSetDigest" -> string!
+const Infrastructure.Messaging.Serialization.OmniEventsOptions.SectionName = "OmniEvents" -> string!
+override Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.ToString() -> string!
+override Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.ToString() -> string!
+override Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.ToString() -> string!
+override Infrastructure.Messaging.Serialization.DeadLetterMetadata.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.DeadLetterMetadata.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.DeadLetterMetadata.ToString() -> string!
+override Infrastructure.Messaging.Serialization.DeadLetterRecord.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.DeadLetterRecord.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.DeadLetterRecord.ToString() -> string!
+override Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.ToString() -> string!
+override Infrastructure.Messaging.Serialization.EventMetadata.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.EventMetadata.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.EventMetadata.ToString() -> string!
+override Infrastructure.Messaging.Serialization.OmniEventsOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.OmniEventsOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.OmniEventsOptions.ToString() -> string!
+override Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.ToString() -> string!
+override Infrastructure.Messaging.Serialization.RouteCodecOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.RouteCodecOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.RouteCodecOptions.ToString() -> string!
+override Infrastructure.Messaging.Serialization.RouteOrderingOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.RouteOrderingOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.RouteOrderingOptions.ToString() -> string!
+override Infrastructure.Messaging.Serialization.UnknownEventContext.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.UnknownEventContext.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.UnknownEventContext.ToString() -> string!
+override Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.ToString() -> string!
+static Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.operator !=(Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? left, Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? right) -> bool
+static Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet.operator ==(Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? left, Infrastructure.Messaging.Serialization.AsyncApiEventMetricSet? right) -> bool
+static Infrastructure.Messaging.Serialization.D0ArchiveIdentity.Create(Infrastructure.Messaging.Serialization.D0ReplayCriticalInput! replayInput, string! replayInputHash) -> string!
+static Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.operator !=(Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope? left, Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope? right) -> bool
+static Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope.operator ==(Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope? left, Infrastructure.Messaging.Serialization.D0CanonicalDeadLetterEnvelope? right) -> bool
+static Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.operator !=(Infrastructure.Messaging.Serialization.D0ReplayCriticalInput? left, Infrastructure.Messaging.Serialization.D0ReplayCriticalInput? right) -> bool
+static Infrastructure.Messaging.Serialization.D0ReplayCriticalInput.operator ==(Infrastructure.Messaging.Serialization.D0ReplayCriticalInput? left, Infrastructure.Messaging.Serialization.D0ReplayCriticalInput? right) -> bool
+static Infrastructure.Messaging.Serialization.DeadLetterMetadata.operator !=(Infrastructure.Messaging.Serialization.DeadLetterMetadata? left, Infrastructure.Messaging.Serialization.DeadLetterMetadata? right) -> bool
+static Infrastructure.Messaging.Serialization.DeadLetterMetadata.operator ==(Infrastructure.Messaging.Serialization.DeadLetterMetadata? left, Infrastructure.Messaging.Serialization.DeadLetterMetadata? right) -> bool
+static Infrastructure.Messaging.Serialization.DeadLetterRecord.operator !=(Infrastructure.Messaging.Serialization.DeadLetterRecord? left, Infrastructure.Messaging.Serialization.DeadLetterRecord? right) -> bool
+static Infrastructure.Messaging.Serialization.DeadLetterRecord.operator ==(Infrastructure.Messaging.Serialization.DeadLetterRecord? left, Infrastructure.Messaging.Serialization.DeadLetterRecord? right) -> bool
+static Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.operator !=(Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission? left, Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission? right) -> bool
+static Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission.operator ==(Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission? left, Infrastructure.Messaging.Serialization.DurableDeadLetterAdmission? right) -> bool
+static Infrastructure.Messaging.Serialization.EventCodecRegistry.NormalizeContentType(string! contentType) -> string!
+static Infrastructure.Messaging.Serialization.EventDeserializationRequest.CreateBuilder(string! logicalRoute, System.ReadOnlyMemory<byte> payload) -> Infrastructure.Messaging.Serialization.EventDeserializationRequest.Builder!
+static Infrastructure.Messaging.Serialization.EventMetadata.operator !=(Infrastructure.Messaging.Serialization.EventMetadata? left, Infrastructure.Messaging.Serialization.EventMetadata? right) -> bool
+static Infrastructure.Messaging.Serialization.EventMetadata.operator ==(Infrastructure.Messaging.Serialization.EventMetadata? left, Infrastructure.Messaging.Serialization.EventMetadata? right) -> bool
+static Infrastructure.Messaging.Serialization.EventSerializationServiceCollectionExtensions.AddEventSerialization(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Serialization.OmniEventsOptions.operator !=(Infrastructure.Messaging.Serialization.OmniEventsOptions? left, Infrastructure.Messaging.Serialization.OmniEventsOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.OmniEventsOptions.operator ==(Infrastructure.Messaging.Serialization.OmniEventsOptions? left, Infrastructure.Messaging.Serialization.OmniEventsOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.operator !=(Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions? left, Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions.operator ==(Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions? left, Infrastructure.Messaging.Serialization.OrderingKeyRuleOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.OutboundTransportMessageExtensions.WithNormalizedEnvelope(this Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeHeaderNames! headerNames) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+static Infrastructure.Messaging.Serialization.RouteCodecOptions.operator !=(Infrastructure.Messaging.Serialization.RouteCodecOptions? left, Infrastructure.Messaging.Serialization.RouteCodecOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.RouteCodecOptions.operator ==(Infrastructure.Messaging.Serialization.RouteCodecOptions? left, Infrastructure.Messaging.Serialization.RouteCodecOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.RouteOrderingOptions.operator !=(Infrastructure.Messaging.Serialization.RouteOrderingOptions? left, Infrastructure.Messaging.Serialization.RouteOrderingOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.RouteOrderingOptions.operator ==(Infrastructure.Messaging.Serialization.RouteOrderingOptions? left, Infrastructure.Messaging.Serialization.RouteOrderingOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.RouteRuntimePolicyServiceCollectionExtensions.AddRouteRuntimePolicy(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Serialization.UnknownEventContext.operator !=(Infrastructure.Messaging.Serialization.UnknownEventContext? left, Infrastructure.Messaging.Serialization.UnknownEventContext? right) -> bool
+static Infrastructure.Messaging.Serialization.UnknownEventContext.operator ==(Infrastructure.Messaging.Serialization.UnknownEventContext? left, Infrastructure.Messaging.Serialization.UnknownEventContext? right) -> bool
+static Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.operator !=(Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions? left, Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions? right) -> bool
+static Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions.operator ==(Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions? left, Infrastructure.Messaging.Serialization.UnknownEventPolicyOptions? right) -> bool

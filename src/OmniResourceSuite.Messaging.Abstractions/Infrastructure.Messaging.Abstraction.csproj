@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Abstractions</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Abstractions</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>Messaging abstractions and contracts for OmniResourceSuite event publishing, consumption, and outbox integration.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Transport.Abstractions/Infrastructure.Messaging.Transport.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

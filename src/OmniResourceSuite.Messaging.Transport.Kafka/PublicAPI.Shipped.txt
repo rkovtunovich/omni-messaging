@@ -1,0 +1,852 @@
+#nullable enable
+Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging
+Infrastructure.Messaging.Kafka.Configuration.ConfigureTopics
+Infrastructure.Messaging.Kafka.Configuration.IdempotencyValidationHostedService
+Infrastructure.Messaging.Kafka.Configuration.IdempotencyValidationHostedService.IdempotencyValidationHostedService(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!>! idempotencyOptions, Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.Configuration.IdempotencyValidationHostedService!>! logger) -> void
+Infrastructure.Messaging.Kafka.Configuration.IdempotencyValidationHostedService.StartAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.Configuration.IdempotencyValidationHostedService.StopAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientCapabilityValidator
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateAdminClientConfig(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings) -> Confluent.Kafka.AdminClientConfig!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateConsumerConfig(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings! consumer) -> Confluent.Kafka.ConsumerConfig!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateDeadLetterProducerConfig(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings) -> Confluent.Kafka.ProducerConfig!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.CreateProducerConfig(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings) -> Confluent.Kafka.ProducerConfig!
+Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory.KafkaClientConfigFactory(Infrastructure.SecretManagement.Abstraction.ISecretManager! secretManager, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory!>! logger) -> void
+Infrastructure.Messaging.Kafka.Configuration.KafkaTopologyValidationHostedService
+Infrastructure.Messaging.Kafka.Configuration.KafkaTopologyValidationHostedService.KafkaTopologyValidationHostedService(Infrastructure.Messaging.Kafka.IKafkaTopologyValidator! validator, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! kafkaOptions, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!>! idempotencyOptions, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.Configuration.KafkaTopologyValidationHostedService!>! logger) -> void
+Infrastructure.Messaging.Kafka.Configuration.KafkaTopologyValidationHostedService.StartAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.Configuration.KafkaTopologyValidationHostedService.StopAsync(System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.<Clone>$() -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.ConsumerClientOptions(bool EnableAutoCommit, bool EnableAutoOffsetStore, Confluent.Kafka.GroupProtocol GroupProtocol, string? GroupInstanceId, string? GroupRemoteAssignor, Confluent.Kafka.PartitionAssignmentStrategy? PartitionAssignmentStrategy, int? SessionTimeoutMs, int? HeartbeatIntervalMs, int? MaxPollIntervalMs, int? MaxPartitionFetchBytes, int? FetchMaxBytes, int? QueuedMinMessages, int? QueuedMaxMessagesKbytes, int? FetchQueueBackoffMs, Confluent.Kafka.IsolationLevel IsolationLevel) -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.Deconstruct(out bool EnableAutoCommit, out bool EnableAutoOffsetStore, out Confluent.Kafka.GroupProtocol GroupProtocol, out string? GroupInstanceId, out string? GroupRemoteAssignor, out Confluent.Kafka.PartitionAssignmentStrategy? PartitionAssignmentStrategy, out int? SessionTimeoutMs, out int? HeartbeatIntervalMs, out int? MaxPollIntervalMs, out int? MaxPartitionFetchBytes, out int? FetchMaxBytes, out int? QueuedMinMessages, out int? QueuedMaxMessagesKbytes, out int? FetchQueueBackoffMs, out Confluent.Kafka.IsolationLevel IsolationLevel) -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.EnableAutoCommit.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.EnableAutoCommit.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.EnableAutoOffsetStore.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.EnableAutoOffsetStore.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.Equals(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions? other) -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.FetchMaxBytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.FetchMaxBytes.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.FetchQueueBackoffMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.FetchQueueBackoffMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GroupInstanceId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GroupInstanceId.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GroupProtocol.get -> Confluent.Kafka.GroupProtocol
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GroupProtocol.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GroupRemoteAssignor.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GroupRemoteAssignor.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.HeartbeatIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.HeartbeatIntervalMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.IsolationLevel.get -> Confluent.Kafka.IsolationLevel
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.IsolationLevel.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.MaxPartitionFetchBytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.MaxPartitionFetchBytes.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.MaxPollIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.MaxPollIntervalMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.PartitionAssignmentStrategy.get -> Confluent.Kafka.PartitionAssignmentStrategy?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.PartitionAssignmentStrategy.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.QueuedMaxMessagesKbytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.QueuedMaxMessagesKbytes.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.QueuedMinMessages.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.QueuedMinMessages.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.SessionTimeoutMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.SessionTimeoutMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.CommitBatchSize.get -> int
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.CommitBatchSize.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.CommitIntervalMs.get -> int
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.CommitIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.ConsumerDefaults() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.EnableAutoCommit.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.EnableAutoCommit.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.EnableAutoOffsetStore.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.EnableAutoOffsetStore.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.FetchMaxBytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.FetchMaxBytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.FetchQueueBackoffMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.FetchQueueBackoffMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.GroupProtocol.get -> Confluent.Kafka.GroupProtocol
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.GroupProtocol.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.GroupRemoteAssignor.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.GroupRemoteAssignor.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.HeartbeatIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.HeartbeatIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.IsolationLevel.get -> Confluent.Kafka.IsolationLevel
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.IsolationLevel.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxDegreeOfParallelism.get -> int
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxDegreeOfParallelism.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxPartitionFetchBytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxPartitionFetchBytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxPollIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxPollIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxProcessingAttempts.get -> int
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.MaxProcessingAttempts.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.ParallelHandlersEnabled.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.ParallelHandlersEnabled.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.PartitionAssignmentStrategy.get -> Confluent.Kafka.PartitionAssignmentStrategy?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.PartitionAssignmentStrategy.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.QueuedMaxMessagesKbytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.QueuedMaxMessagesKbytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.QueuedMinMessages.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.QueuedMinMessages.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.SessionTimeoutMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults.SessionTimeoutMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.<Clone>$() -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.ConsumerDispatchProfile(Infrastructure.Messaging.Abstraction.EventDispatchOptions! Defaults, System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Abstraction.EventDispatchOptions!>! Overrides) -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Deconstruct(out Infrastructure.Messaging.Abstraction.EventDispatchOptions! Defaults, out System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Abstraction.EventDispatchOptions!>! Overrides) -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Defaults.get -> Infrastructure.Messaging.Abstraction.EventDispatchOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Defaults.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Equals(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile? other) -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Overrides.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Abstraction.EventDispatchOptions!>!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Overrides.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Resolve(string? schemaId) -> Infrastructure.Messaging.Abstraction.EventDispatchOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.ConsumerDispatchSettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.EventOverrides.get -> System.Collections.Generic.Dictionary<string!, Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride!>?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.EventOverrides.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.MaxDegreeOfParallelism.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.MaxDegreeOfParallelism.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.ParallelHandlersEnabled.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings.ParallelHandlersEnabled.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.CleanupEnabled.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.CleanupEnabled.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.ConsumerIdempotencySettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.Enabled.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.Enabled.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.InProgressResetAfter.get -> System.TimeSpan?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.InProgressResetAfter.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.Retention.get -> System.TimeSpan?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.Retention.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.ScopeMode.get -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyScopeMode?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings.ScopeMode.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.CommitBatchSize.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.CommitBatchSize.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.CommitIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.CommitIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.ConsumerSettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.DeadLetterTopicName.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.DeadLetterTopicName.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.Dispatch.get -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchSettings?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.Dispatch.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.EnableAutoCommit.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.EnableAutoCommit.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.EnableAutoOffsetStore.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.EnableAutoOffsetStore.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.FetchMaxBytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.FetchMaxBytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.FetchQueueBackoffMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.FetchQueueBackoffMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupId.get -> string!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupInstanceId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupInstanceId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupProtocol.get -> Confluent.Kafka.GroupProtocol?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupProtocol.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupRemoteAssignor.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.GroupRemoteAssignor.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.HeartbeatIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.HeartbeatIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.Idempotency.get -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerIdempotencySettings?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.Idempotency.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.IsolationLevel.get -> Confluent.Kafka.IsolationLevel?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.IsolationLevel.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxPartitionFetchBytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxPartitionFetchBytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxPollIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxPollIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxPollRecords.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxPollRecords.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxProcessingAttempts.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxProcessingAttempts.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxRetryAttempts.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.MaxRetryAttempts.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.Name.get -> string!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.Name.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.PartitionAssignmentStrategy.get -> Confluent.Kafka.PartitionAssignmentStrategy?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.PartitionAssignmentStrategy.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.QueuedMaxMessagesKbytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.QueuedMaxMessagesKbytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.QueuedMinMessages.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.QueuedMinMessages.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.ResolveClientOptions(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults! defaults) -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.ResolveCommitOptions(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults! defaults) -> Infrastructure.Messaging.Kafka.ConsumerCommitOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.ResolveDispatchProfile(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults! defaults) -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.ResolveIdempotencyOptions(Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! defaults) -> Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.SchemaIds.get -> System.Collections.Generic.List<string!>?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.SchemaIds.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.SessionTimeoutMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings.SessionTimeoutMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride
+Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride.EventDispatchOverride() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride.MaxDegreeOfParallelism.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride.MaxDegreeOfParallelism.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride.ParallelHandlersEnabled.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.EventDispatchOverride.ParallelHandlersEnabled.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.BacklogThreshold.get -> long
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.BacklogThreshold.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.Enabled.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.Enabled.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.GroupBacklogThresholds.get -> System.Collections.Generic.Dictionary<string!, long>!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.GroupBacklogThresholds.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.GroupLagThresholds.get -> System.Collections.Generic.Dictionary<string!, long>!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.GroupLagThresholds.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.KafkaConsumerMonitoringSettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.LagThreshold.get -> long
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.LagThreshold.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.PollInterval.get -> System.TimeSpan
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.PollInterval.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.RequestTimeout.get -> System.TimeSpan
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.RequestTimeout.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.ResolveBacklogThreshold(string! groupId) -> long
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings.ResolveLagThreshold(string! groupId) -> long
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.AllowPlaintext.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.AllowPlaintext.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.KafkaSecuritySettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslMechanism.get -> Confluent.Kafka.SaslMechanism
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslMechanism.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslPassword.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslPassword.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslPasswordSecret.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslPasswordSecret.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslUsername.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslUsername.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslUsernameSecret.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SaslUsernameSecret.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SslCaLocation.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.SslCaLocation.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.UseSasl.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.UseSasl.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.UseTls.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings.UseTls.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.BootstrapServers.get -> string!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.BootstrapServers.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.CommitBatchSize.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.CommitBatchSize.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.CommitIntervalMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.CommitIntervalMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.ConsumerDefaults.get -> Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.ConsumerDefaults.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Consumers.get -> System.Collections.Generic.List<Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings!>!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Consumers.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.CreateTopicsOnStartup.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.CreateTopicsOnStartup.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.DeadLetterFlushTimeout.get -> System.TimeSpan
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.DeadLetterFlushTimeout.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Debug.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Debug.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.KafkaSettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Monitoring.get -> Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaConsumerMonitoringSettings!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Monitoring.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.ProducerDefaults.get -> Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.ProducerDefaults.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Producers.get -> System.Collections.Generic.List<Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings!>!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Producers.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Security.get -> Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSecuritySettings!
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.Security.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.StrictEventId.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.StrictEventId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.StrictTopology.get -> bool?
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.StrictTopology.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.ValidateTopology.get -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.ValidateTopology.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.<Clone>$() -> Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.BatchSize.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.BatchSize.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.ClientId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.ClientId.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.CompressionType.get -> Confluent.Kafka.CompressionType
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.CompressionType.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.Deconstruct(out Confluent.Kafka.CompressionType CompressionType, out int LingerMs, out int? BatchSize, out string? ClientId, out int? QueueBufferingMaxMessages, out int? QueueBufferingMaxKbytes, out int? MessageTimeoutMs, out int? MessageSendMaxRetries, out int? RetryBackoffMs, out int? MaxInFlight, out string? TransactionalId, out int? MaxBlockMs) -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.Equals(Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions? other) -> bool
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.LingerMs.get -> int
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.LingerMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MaxBlockMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MaxBlockMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MaxInFlight.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MaxInFlight.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MessageSendMaxRetries.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MessageSendMaxRetries.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MessageTimeoutMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.MessageTimeoutMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.ProducerClientOptions(Confluent.Kafka.CompressionType CompressionType, int LingerMs, int? BatchSize, string? ClientId, int? QueueBufferingMaxMessages, int? QueueBufferingMaxKbytes, int? MessageTimeoutMs, int? MessageSendMaxRetries, int? RetryBackoffMs, int? MaxInFlight, string? TransactionalId, int? MaxBlockMs) -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.QueueBufferingMaxKbytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.QueueBufferingMaxKbytes.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.QueueBufferingMaxMessages.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.QueueBufferingMaxMessages.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.RetryBackoffMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.RetryBackoffMs.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.TransactionalId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.TransactionalId.init -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.BatchSize.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.BatchSize.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.ClientId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.ClientId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.CompressionType.get -> Confluent.Kafka.CompressionType
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.CompressionType.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.LingerMs.get -> int
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.LingerMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MaxBlockMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MaxBlockMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MaxInFlight.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MaxInFlight.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MessageSendMaxRetries.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MessageSendMaxRetries.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MessageTimeoutMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.MessageTimeoutMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.ProducerDefaults() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.QueueBufferingMaxKbytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.QueueBufferingMaxKbytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.QueueBufferingMaxMessages.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.QueueBufferingMaxMessages.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.RetryBackoffMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.RetryBackoffMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.TransactionalId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults.TransactionalId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.BatchSize.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.BatchSize.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.ClientId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.ClientId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.CompressionType.get -> Confluent.Kafka.CompressionType?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.CompressionType.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.LingerMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.LingerMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MaxBlockMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MaxBlockMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MaxInFlight.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MaxInFlight.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MessageSendMaxRetries.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MessageSendMaxRetries.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MessageTimeoutMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.MessageTimeoutMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.Name.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.Name.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.ProducerSettings() -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.QueueBufferingMaxKbytes.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.QueueBufferingMaxKbytes.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.QueueBufferingMaxMessages.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.QueueBufferingMaxMessages.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.ResolveClientOptions(Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerDefaults! defaults, Confluent.Kafka.ProducerConfig! baseConfig) -> Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions!
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.RetryBackoffMs.get -> int?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.RetryBackoffMs.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.SchemaId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.SchemaId.set -> void
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.TransactionalId.get -> string?
+Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerSettings.TransactionalId.set -> void
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.<Clone>$() -> Infrastructure.Messaging.Kafka.ConsumerCommitOptions!
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.BatchSize.get -> int
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.BatchSize.init -> void
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.ConsumerCommitOptions(bool EnableAutoCommit, int BatchSize, System.TimeSpan Interval) -> void
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.Deconstruct(out bool EnableAutoCommit, out int BatchSize, out System.TimeSpan Interval) -> void
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.EnableAutoCommit.get -> bool
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.EnableAutoCommit.init -> void
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.Equals(Infrastructure.Messaging.Kafka.ConsumerCommitOptions? other) -> bool
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.Interval.get -> System.TimeSpan
+Infrastructure.Messaging.Kafka.ConsumerCommitOptions.Interval.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailure
+Infrastructure.Messaging.Kafka.ConsumerFailure.Category.get -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailure.Category.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailure.ConsumerFailure() -> void
+Infrastructure.Messaging.Kafka.ConsumerFailure.ConsumerFailure(Infrastructure.Messaging.Kafka.ConsumerFailureCategory Category, bool IsTransient) -> void
+Infrastructure.Messaging.Kafka.ConsumerFailure.Deconstruct(out Infrastructure.Messaging.Kafka.ConsumerFailureCategory Category, out bool IsTransient) -> void
+Infrastructure.Messaging.Kafka.ConsumerFailure.Equals(Infrastructure.Messaging.Kafka.ConsumerFailure other) -> bool
+Infrastructure.Messaging.Kafka.ConsumerFailure.IsTransient.get -> bool
+Infrastructure.Messaging.Kafka.ConsumerFailure.IsTransient.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureAction
+Infrastructure.Messaging.Kafka.ConsumerFailureAction.DeadLetter = 1 -> Infrastructure.Messaging.Kafka.ConsumerFailureAction
+Infrastructure.Messaging.Kafka.ConsumerFailureAction.Halt = 2 -> Infrastructure.Messaging.Kafka.ConsumerFailureAction
+Infrastructure.Messaging.Kafka.ConsumerFailureAction.Retry = 0 -> Infrastructure.Messaging.Kafka.ConsumerFailureAction
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.CodecMismatch = 1 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.Decode = 2 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.Handler = 4 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.IdempotencyStoreUnavailable = 6 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.RetryAttemptStoreUnavailable = 7 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.TransientInfrastructure = 5 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.UnknownSchema = 0 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureCategory.Validation = 3 -> Infrastructure.Messaging.Kafka.ConsumerFailureCategory
+Infrastructure.Messaging.Kafka.ConsumerFailureClassifier
+Infrastructure.Messaging.Kafka.ConsumerFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Kafka.ConsumerFailure
+Infrastructure.Messaging.Kafka.ConsumerFailureClassifier.ConsumerFailureClassifier() -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.<Clone>$() -> Infrastructure.Messaging.Kafka.ConsumerFailureContext!
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Attempt.get -> int
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Attempt.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.ConsumerFailureContext(string! ConsumerName, string! Topic, int? Partition, long? Offset, Infrastructure.Messaging.Kafka.ConsumerFailure Failure, System.Exception! Exception, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, System.ReadOnlyMemory<byte> Payload, int Attempt, int MaxProcessingAttempts) -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.ConsumerName.get -> string!
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.ConsumerName.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Deconstruct(out string! ConsumerName, out string! Topic, out int? Partition, out long? Offset, out Infrastructure.Messaging.Kafka.ConsumerFailure Failure, out System.Exception! Exception, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, out System.ReadOnlyMemory<byte> Payload, out int Attempt, out int MaxProcessingAttempts) -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Equals(Infrastructure.Messaging.Kafka.ConsumerFailureContext? other) -> bool
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Exception.get -> System.Exception!
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Exception.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Failure.get -> Infrastructure.Messaging.Kafka.ConsumerFailure
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Failure.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Headers.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.MaxProcessingAttempts.get -> int
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.MaxProcessingAttempts.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Offset.get -> long?
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Offset.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Partition.get -> int?
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Partition.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Payload.get -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Payload.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Topic.get -> string!
+Infrastructure.Messaging.Kafka.ConsumerFailureContext.Topic.init -> void
+Infrastructure.Messaging.Kafka.ConsumerFailurePolicy
+Infrastructure.Messaging.Kafka.ConsumerFailurePolicy.ConsumerFailurePolicy(Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.ConsumerFailurePolicy!>! logger, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile) -> void
+Infrastructure.Messaging.Kafka.ConsumerFailurePolicy.DecideAsync(Infrastructure.Messaging.Kafka.ConsumerFailureContext! context, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Kafka.ConsumerFailureAction>!
+Infrastructure.Messaging.Kafka.DlqRecoveryPolicy
+Infrastructure.Messaging.Kafka.DlqRecoveryPolicy.D0 = 0 -> Infrastructure.Messaging.Kafka.DlqRecoveryPolicy
+Infrastructure.Messaging.Kafka.DlqRecoveryPolicy.DL = 1 -> Infrastructure.Messaging.Kafka.DlqRecoveryPolicy
+Infrastructure.Messaging.Kafka.DlqRecoveryPolicy.DX = 2 -> Infrastructure.Messaging.Kafka.DlqRecoveryPolicy
+Infrastructure.Messaging.Kafka.EventConsumer
+Infrastructure.Messaging.Kafka.EventConsumer.EventConsumer(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings! consumerCfg, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings, Infrastructure.Messaging.Abstraction.IInboundEventDecoder! decoder, Infrastructure.Messaging.Abstraction.IEventDispatcher! dispatcher, Infrastructure.Messaging.Transport.Abstractions.IInboundMessageProcessor! inboundProcessor, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.EventConsumer!>! logger, Infrastructure.Messaging.Kafka.IConsumerFailureClassifier! failureClassifier, Infrastructure.Messaging.Kafka.IConsumerFailurePolicy! failurePolicy, Infrastructure.Messaging.Serialization.IDeadLetterQueueProducer! deadLetterQueueProducer, Infrastructure.Messaging.Serialization.ISensitivePayloadStore! sensitivePayloadStore, Microsoft.Extensions.DependencyInjection.IServiceScopeFactory! scopeFactory, Infrastructure.Messaging.Idempotency.Abstractions.IIdempotencyKeyResolver! idempotencyKeyResolver, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! idempotencyOptions, Core.Abstraction.Services.IGuidGenerator! guidGenerator, System.TimeProvider! timeProvider, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Infrastructure.Messaging.Kafka.IKafkaTransportManifest! transportManifest, Infrastructure.Messaging.Kafka.IKafkaRecoveryManifest! recoveryManifest, Infrastructure.Messaging.Serialization.IEventPayloadMetadataProbe! payloadMetadataProbe, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory! configFactory, Infrastructure.Messaging.Kafka.KafkaConsumerFactory? consumerFactory = null, System.Func<int, System.TimeSpan>? transientConsumeDelay = null, System.Action<string!>? consumeLoopStarted = null, System.Action<string!, System.Collections.Generic.IReadOnlyCollection<Confluent.Kafka.TopicPartition!>!>? partitionsAssigned = null, Infrastructure.Messaging.Serialization.IDurableDeadLetterArchive? durableDeadLetterArchive = null) -> void
+Infrastructure.Messaging.Kafka.EventConsumer.Name.get -> string!
+Infrastructure.Messaging.Kafka.EventConsumer.StartConsumingAsync(System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.EventConsumerWorker
+Infrastructure.Messaging.Kafka.EventConsumerWorker.EventConsumerWorker(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Kafka.IEventConsumerFactory!>! consumerFactories, Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore! lifecycleStore, Infrastructure.Messaging.Kafka.IConsumerFailureClassifier! failureClassifier, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.EventConsumerWorker!>! logger) -> void
+Infrastructure.Messaging.Kafka.EventDispatcher
+Infrastructure.Messaging.Kafka.EventDispatcher.DispatchAsync(Contracts.Events.IEvent! event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken), Infrastructure.Messaging.Abstraction.EventDispatchOptions? options = null) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.EventDispatcher.EventDispatcher(System.IServiceProvider! serviceProvider, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.EventDispatcher!>! logger, Polly.IAsyncPolicy! retry, Infrastructure.Messaging.Kafka.IEventHandlerInvokerCache! invokerCache) -> void
+Infrastructure.Messaging.Kafka.EventHandlerInvokerCache
+Infrastructure.Messaging.Kafka.EventHandlerInvokerCache.EventHandlerInvokerCache() -> void
+Infrastructure.Messaging.Kafka.EventHandlerInvokerCache.GetOrAdd(System.Type! handlerType, System.Type! eventType) -> System.Func<object!, Contracts.Events.IEvent!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>!
+Infrastructure.Messaging.Kafka.EventPublisher
+Infrastructure.Messaging.Kafka.EventPublisher.Dispose() -> void
+Infrastructure.Messaging.Kafka.EventPublisher.EventPublisher(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.EventPublisher!>! log, Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory! configFactory, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Infrastructure.Messaging.Kafka.IKafkaTransportManifest! transportManifest, Infrastructure.Messaging.Kafka.KafkaKeyedProducerFactory? producerFactory = null) -> void
+Infrastructure.Messaging.Kafka.EventPublisher.GetCapabilities(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! binding) -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Kafka.EventPublisher.Name.get -> string!
+Infrastructure.Messaging.Kafka.EventPublisher.PublishAsync(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! outboundEvent, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.HealthChecks.IKafkaClusterReadinessProbe
+Infrastructure.Messaging.Kafka.HealthChecks.IKafkaClusterReadinessProbe.ProbeAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.TimeSpan requestTimeout, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult!>!
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessHealthCheck
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessHealthCheck.CheckHealthAsync(Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckContext! context, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckResult>!
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessHealthCheck.KafkaClusterReadinessHealthCheck(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! kafkaOptions, Infrastructure.Messaging.Kafka.HealthChecks.IKafkaClusterReadinessProbe! readinessProbe) -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbe
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbe.KafkaClusterReadinessProbe(Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory! configFactory) -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbe.ProbeAsync(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, System.TimeSpan requestTimeout, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult!>!
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.<Clone>$() -> Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult!
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.BrokerCount.get -> int
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.BrokerCount.init -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.Deconstruct(out int BrokerCount, out int TopicCount) -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.Equals(Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult? other) -> bool
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.KafkaClusterReadinessProbeResult(int BrokerCount, int TopicCount) -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.TopicCount.get -> int
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.TopicCount.init -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaConsumerLagHealthCheck
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaConsumerLagHealthCheck.CheckHealthAsync(Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckContext! context, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckResult>!
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaConsumerLagHealthCheck.KafkaConsumerLagHealthCheck(Infrastructure.Messaging.Kafka.KafkaConsumerLagStore! store, Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! kafkaOptions) -> void
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaConsumerLifecycleHealthCheck
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaConsumerLifecycleHealthCheck.CheckHealthAsync(Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckContext! context, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Microsoft.Extensions.Diagnostics.HealthChecks.HealthCheckResult>!
+Infrastructure.Messaging.Kafka.HealthChecks.KafkaConsumerLifecycleHealthCheck.KafkaConsumerLifecycleHealthCheck(Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore! lifecycleStore) -> void
+Infrastructure.Messaging.Kafka.IConsumerFailureClassifier
+Infrastructure.Messaging.Kafka.IConsumerFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Kafka.ConsumerFailure
+Infrastructure.Messaging.Kafka.IConsumerFailurePolicy
+Infrastructure.Messaging.Kafka.IConsumerFailurePolicy.DecideAsync(Infrastructure.Messaging.Kafka.ConsumerFailureContext! context, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Kafka.ConsumerFailureAction>!
+Infrastructure.Messaging.Kafka.IEventConsumerFactory
+Infrastructure.Messaging.Kafka.IEventConsumerFactory.CreateConsumer() -> Infrastructure.Messaging.Abstraction.IEventConsumer!
+Infrastructure.Messaging.Kafka.IEventConsumerFactory.Name.get -> string!
+Infrastructure.Messaging.Kafka.IEventHandlerInvokerCache
+Infrastructure.Messaging.Kafka.IEventHandlerInvokerCache.GetOrAdd(System.Type! handlerType, System.Type! eventType) -> System.Func<object!, Contracts.Events.IEvent!, System.Threading.CancellationToken, System.Threading.Tasks.Task!>!
+Infrastructure.Messaging.Kafka.IKafkaAdminClient
+Infrastructure.Messaging.Kafka.IKafkaAdminClient.DescribeTopicsAsync(Confluent.Kafka.TopicCollection! topics, Confluent.Kafka.Admin.DescribeTopicsOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Confluent.Kafka.Admin.DescribeTopicsResult!>!
+Infrastructure.Messaging.Kafka.IKafkaAdminClient.ListConsumerGroupOffsetsAsync(System.Collections.Generic.IEnumerable<Confluent.Kafka.ConsumerGroupTopicPartitions!>! groupPartitions, Confluent.Kafka.Admin.ListConsumerGroupOffsetsOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<System.Collections.Generic.List<Confluent.Kafka.Admin.ListConsumerGroupOffsetsResult!>!>!
+Infrastructure.Messaging.Kafka.IKafkaAdminClient.ListOffsetsAsync(System.Collections.Generic.IEnumerable<Confluent.Kafka.Admin.TopicPartitionOffsetSpec!>! topicPartitionOffsets, Confluent.Kafka.Admin.ListOffsetsOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Confluent.Kafka.Admin.ListOffsetsResult!>!
+Infrastructure.Messaging.Kafka.IKafkaAdminClientFactory
+Infrastructure.Messaging.Kafka.IKafkaAdminClientFactory.Create(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings) -> Infrastructure.Messaging.Kafka.IKafkaAdminClient!
+Infrastructure.Messaging.Kafka.IKafkaRecoveryManifest
+Infrastructure.Messaging.Kafka.IKafkaRecoveryManifest.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor!>!
+Infrastructure.Messaging.Kafka.IKafkaRecoveryManifestModule
+Infrastructure.Messaging.Kafka.IKafkaRecoveryManifestModule.Name.get -> string!
+Infrastructure.Messaging.Kafka.IKafkaRecoveryManifestModule.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor!>!
+Infrastructure.Messaging.Kafka.IKafkaTopologyValidator
+Infrastructure.Messaging.Kafka.IKafkaTopologyValidator.Validate(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! idempotencyOptions, bool strictTopology) -> void
+Infrastructure.Messaging.Kafka.IKafkaTransportManifest
+Infrastructure.Messaging.Kafka.IKafkaTransportManifest.SchemaDestinations.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+Infrastructure.Messaging.Kafka.IKafkaTransportManifest.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor!>!
+Infrastructure.Messaging.Kafka.IKafkaTransportManifestModule
+Infrastructure.Messaging.Kafka.IKafkaTransportManifestModule.Name.get -> string!
+Infrastructure.Messaging.Kafka.IKafkaTransportManifestModule.SchemaDestinations.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+Infrastructure.Messaging.Kafka.IKafkaTransportManifestModule.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor!>!
+Infrastructure.Messaging.Kafka.ITopicManager
+Infrastructure.Messaging.Kafka.ITopicManager.EnsureTopicsCreatedAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.KafkaAdminClient
+Infrastructure.Messaging.Kafka.KafkaAdminClient.DescribeTopicsAsync(Confluent.Kafka.TopicCollection! topics, Confluent.Kafka.Admin.DescribeTopicsOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Confluent.Kafka.Admin.DescribeTopicsResult!>!
+Infrastructure.Messaging.Kafka.KafkaAdminClient.Dispose() -> void
+Infrastructure.Messaging.Kafka.KafkaAdminClient.KafkaAdminClient(Confluent.Kafka.IAdminClient! adminClient) -> void
+Infrastructure.Messaging.Kafka.KafkaAdminClient.ListConsumerGroupOffsetsAsync(System.Collections.Generic.IEnumerable<Confluent.Kafka.ConsumerGroupTopicPartitions!>! groupPartitions, Confluent.Kafka.Admin.ListConsumerGroupOffsetsOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<System.Collections.Generic.List<Confluent.Kafka.Admin.ListConsumerGroupOffsetsResult!>!>!
+Infrastructure.Messaging.Kafka.KafkaAdminClient.ListOffsetsAsync(System.Collections.Generic.IEnumerable<Confluent.Kafka.Admin.TopicPartitionOffsetSpec!>! topicPartitionOffsets, Confluent.Kafka.Admin.ListOffsetsOptions! options, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task<Confluent.Kafka.Admin.ListOffsetsResult!>!
+Infrastructure.Messaging.Kafka.KafkaAdminClientFactory
+Infrastructure.Messaging.Kafka.KafkaAdminClientFactory.Create(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings) -> Infrastructure.Messaging.Kafka.IKafkaAdminClient!
+Infrastructure.Messaging.Kafka.KafkaAdminClientFactory.KafkaAdminClientFactory(Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory! configFactory) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry!
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.Backlog.get -> long
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.Backlog.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.Deconstruct(out string! GroupId, out long Backlog) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.Equals(Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.GroupId.get -> string!
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.GroupId.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.KafkaConsumerBacklogEntry(string! GroupId, long Backlog) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerFactory
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Deconstruct(out string! GroupId, out string! Topic, out long Lag) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Equals(Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.GroupId.get -> string!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.GroupId.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.KafkaConsumerLagEntry(string! GroupId, string! Topic, long Lag) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Lag.get -> long
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Lag.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Topic.get -> string!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Topic.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagMetrics
+Infrastructure.Messaging.Kafka.KafkaConsumerLagMetrics.Dispose() -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagMetrics.KafkaConsumerLagMetrics(Infrastructure.Messaging.Kafka.KafkaConsumerLagStore! store) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagMonitor
+Infrastructure.Messaging.Kafka.KafkaConsumerLagMonitor.KafkaConsumerLagMonitor(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! kafkaOptions, Infrastructure.Messaging.Kafka.IKafkaAdminClientFactory! adminClientFactory, Infrastructure.Messaging.Kafka.KafkaConsumerLagMetrics! metrics, Infrastructure.Messaging.Kafka.KafkaConsumerLagStore! store, System.TimeProvider! timeProvider, Infrastructure.Messaging.Kafka.IKafkaTransportManifest! transportManifest, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.KafkaConsumerLagMonitor!>! logger) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.BacklogByGroup.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry!>!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.BacklogByGroup.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.CapturedAt.get -> System.DateTimeOffset
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.CapturedAt.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.Deconstruct(out System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry!>! LagByTopic, out System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry!>! BacklogByGroup, out System.DateTimeOffset CapturedAt) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.Equals(Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.KafkaConsumerLagSnapshot(System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry!>! LagByTopic, System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry!>! BacklogByGroup, System.DateTimeOffset CapturedAt) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.LagByTopic.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry!>!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.LagByTopic.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagStore
+Infrastructure.Messaging.Kafka.KafkaConsumerLagStore.GetSnapshot() -> Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot!
+Infrastructure.Messaging.Kafka.KafkaConsumerLagStore.KafkaConsumerLagStore() -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLagStore.Update(Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot! snapshot) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot!
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.ConsumerName.get -> string!
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.ConsumerName.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.Deconstruct(out string! ConsumerName, out Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState State, out string! FailureCategory, out int RestartAttempt, out System.DateTimeOffset LastTransitionAtUtc) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.Equals(Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.FailureCategory.get -> string!
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.FailureCategory.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.KafkaConsumerLifecycleSnapshot(string! ConsumerName, Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState State, string! FailureCategory, int RestartAttempt, System.DateTimeOffset LastTransitionAtUtc) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.LastTransitionAtUtc.get -> System.DateTimeOffset
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.LastTransitionAtUtc.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.RestartAttempt.get -> int
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.RestartAttempt.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.State.get -> Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.State.init -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState.Degraded = 1 -> Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState.Restarting = 2 -> Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState.Running = 0 -> Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState.Stopped = 3 -> Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleState
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore.GetSnapshots() -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot!>!
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore.KafkaConsumerLifecycleStore(System.TimeProvider! timeProvider) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore.MarkDegraded(string! consumerName, string! failureCategory, int restartAttempt) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore.MarkRestarting(string! consumerName, string! failureCategory, int restartAttempt) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore.MarkRunning(string! consumerName, int restartAttempt) -> void
+Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleStore.MarkStopped(string! consumerName, int restartAttempt) -> void
+Infrastructure.Messaging.Kafka.KafkaDeadLetterQueueProducer
+Infrastructure.Messaging.Kafka.KafkaDeadLetterQueueProducer.Dispose() -> void
+Infrastructure.Messaging.Kafka.KafkaDeadLetterQueueProducer.KafkaDeadLetterQueueProducer(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.KafkaDeadLetterQueueProducer!>! logger, Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory! configFactory, Infrastructure.Messaging.Runtime.Envelopes.EventEnvelopeProfile! envelopeProfile, Microsoft.Extensions.Options.IOptions<System.Text.Json.JsonSerializerOptions!>? serializerOptions = null, Infrastructure.Messaging.Kafka.KafkaProducerFactory? producerFactory = null) -> void
+Infrastructure.Messaging.Kafka.KafkaDeadLetterQueueProducer.ProduceAsync(Infrastructure.Messaging.Serialization.DeadLetterRecord! record, System.Threading.CancellationToken ct) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.KafkaEventDispatchOptionsResolver
+Infrastructure.Messaging.Kafka.KafkaEventDispatchOptionsResolver.KafkaEventDispatchOptionsResolver(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings) -> void
+Infrastructure.Messaging.Kafka.KafkaEventDispatchOptionsResolver.Resolve(string! subscriptionKey, Contracts.Events.IEvent! event) -> Infrastructure.Messaging.Abstraction.EventDispatchOptions?
+Infrastructure.Messaging.Kafka.KafkaInboundFailureClassifier
+Infrastructure.Messaging.Kafka.KafkaInboundFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+Infrastructure.Messaging.Kafka.KafkaInboundFailureClassifier.KafkaInboundFailureClassifier(Infrastructure.Messaging.Kafka.IConsumerFailureClassifier! classifier) -> void
+Infrastructure.Messaging.Kafka.KafkaInboundProcessingPolicyResolver
+Infrastructure.Messaging.Kafka.KafkaInboundProcessingPolicyResolver.KafkaInboundProcessingPolicyResolver(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings) -> void
+Infrastructure.Messaging.Kafka.KafkaInboundProcessingPolicyResolver.Resolve(string! subscriptionKey) -> Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy!
+Infrastructure.Messaging.Kafka.KafkaKeyedProducerFactory
+Infrastructure.Messaging.Kafka.KafkaManifestException
+Infrastructure.Messaging.Kafka.KafkaManifestException.Diagnostics.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+Infrastructure.Messaging.Kafka.KafkaManifestException.KafkaManifestException(string! manifest, System.Collections.Generic.IReadOnlyCollection<string!>! diagnostics) -> void
+Infrastructure.Messaging.Kafka.KafkaManifestServiceCollectionExtensions
+Infrastructure.Messaging.Kafka.KafkaMetrics
+Infrastructure.Messaging.Kafka.KafkaProducerFactory
+Infrastructure.Messaging.Kafka.KafkaRecoveryManifest
+Infrastructure.Messaging.Kafka.KafkaRecoveryManifest.KafkaRecoveryManifest(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Kafka.IKafkaRecoveryManifestModule!>! modules) -> void
+Infrastructure.Messaging.Kafka.KafkaRecoveryManifest.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor!>!
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor!
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.DeadLetterTopic.get -> string!
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.DeadLetterTopic.init -> void
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Deconstruct(out string! Topic, out string! DeadLetterTopic, out bool IsSensitive, out Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor! Recovery) -> void
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Equals(Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.IsSensitive.get -> bool
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.IsSensitive.init -> void
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.KafkaRecoveryPolicyDescriptor(string! Topic, string! DeadLetterTopic, bool IsSensitive, Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor! Recovery) -> void
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Recovery.get -> Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor!
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Recovery.init -> void
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Topic.get -> string!
+Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Topic.init -> void
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor!
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Deconstruct(out string! Topic, out int? Partitions, out short? Replicas, out Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? TopicConfiguration) -> void
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Equals(Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.KafkaTopicBindingDescriptor(string! Topic, int? Partitions, short? Replicas, Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? TopicConfiguration) -> void
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Partitions.get -> int?
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Partitions.init -> void
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Replicas.get -> short?
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Replicas.init -> void
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Topic.get -> string!
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Topic.init -> void
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.TopicConfiguration.get -> Infrastructure.Messaging.Kafka.KafkaTopicConfiguration?
+Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.TopicConfiguration.init -> void
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.<Clone>$() -> Infrastructure.Messaging.Kafka.KafkaTopicConfiguration!
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.Deconstruct(out System.Collections.Generic.IReadOnlyDictionary<string!, string!>! Properties) -> void
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.Equals(Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? other) -> bool
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.KafkaTopicConfiguration(System.Collections.Generic.IReadOnlyDictionary<string!, string!>! Properties) -> void
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.Properties.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.Properties.init -> void
+Infrastructure.Messaging.Kafka.KafkaTopologyValidator
+Infrastructure.Messaging.Kafka.KafkaTopologyValidator.KafkaTopologyValidator(Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.KafkaTopologyValidator!>! logger, Infrastructure.Messaging.Runtime.Catalogs.IEventSchemaCatalog! schemaCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventSecurityPolicyCatalog! securityPolicyCatalog, Infrastructure.Messaging.Runtime.Catalogs.IEventConsumerPolicyCatalog! consumerPolicyCatalog, Infrastructure.Messaging.Kafka.IKafkaTransportManifest! transportManifest, Infrastructure.Messaging.Kafka.IKafkaRecoveryManifest! recoveryManifest) -> void
+Infrastructure.Messaging.Kafka.KafkaTopologyValidator.Validate(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings, Infrastructure.Messaging.Idempotency.Abstractions.IdempotencyOptions! idempotencyOptions, bool strictTopology) -> void
+Infrastructure.Messaging.Kafka.KafkaTransportBindingModule
+Infrastructure.Messaging.Kafka.KafkaTransportBindingModule.Bindings.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!>!
+Infrastructure.Messaging.Kafka.KafkaTransportBindingModule.KafkaTransportBindingModule(Infrastructure.Messaging.Kafka.IKafkaTransportManifest! transportManifest, Infrastructure.Messaging.Runtime.Catalogs.IEventRouteCatalog! routeCatalog) -> void
+Infrastructure.Messaging.Kafka.KafkaTransportBindingModule.Name.get -> string!
+Infrastructure.Messaging.Kafka.KafkaTransportManifest
+Infrastructure.Messaging.Kafka.KafkaTransportManifest.KafkaTransportManifest(System.Collections.Generic.IEnumerable<Infrastructure.Messaging.Kafka.IKafkaTransportManifestModule!>! modules) -> void
+Infrastructure.Messaging.Kafka.KafkaTransportManifest.SchemaDestinations.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>!
+Infrastructure.Messaging.Kafka.KafkaTransportManifest.Topics.get -> System.Collections.Generic.IReadOnlyDictionary<string!, Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor!>!
+Infrastructure.Messaging.Kafka.Message
+Infrastructure.Messaging.Kafka.Message.DataType.get -> string!
+Infrastructure.Messaging.Kafka.Message.DataType.init -> void
+Infrastructure.Messaging.Kafka.Message.Deconstruct(out string! DataType, out string! Payload) -> void
+Infrastructure.Messaging.Kafka.Message.Message(Infrastructure.Messaging.Kafka.Message! original) -> void
+Infrastructure.Messaging.Kafka.Message.Message(string! DataType, string! Payload) -> void
+Infrastructure.Messaging.Kafka.Message.Payload.get -> string!
+Infrastructure.Messaging.Kafka.Message.Payload.init -> void
+Infrastructure.Messaging.Kafka.MessageSerializer
+Infrastructure.Messaging.Kafka.MessageSerializer.Deserialize(System.ReadOnlySpan<byte> data, bool isNull, Confluent.Kafka.SerializationContext context) -> Infrastructure.Messaging.Kafka.Message!
+Infrastructure.Messaging.Kafka.MessageSerializer.MessageSerializer(Infrastructure.Serialization.Abstraction.IDataSerializer! dataSerializer) -> void
+Infrastructure.Messaging.Kafka.MessageSerializer.Serialize(Infrastructure.Messaging.Kafka.Message! data, Confluent.Kafka.SerializationContext context) -> byte[]!
+Infrastructure.Messaging.Kafka.NoOpPublisher
+Infrastructure.Messaging.Kafka.NoOpPublisher.NoOpPublisher() -> void
+Infrastructure.Messaging.Kafka.NoOpPublisher.PublishAsync<TEvent>(TEvent event, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.<Clone>$() -> Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Audience.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Audience.init -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.CallerKey.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.CallerKey.init -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Deconstruct(out string! CallerKey, out string! Topic, out string! PrefixTemplate, out string! Audience, out string! Scope, out string! KubernetesServiceAccountKey) -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Equals(Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? other) -> bool
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.KubernetesServiceAccountKey.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.KubernetesServiceAccountKey.init -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.PrefixTemplate.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.PrefixTemplate.init -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.RecoveryArchiveVerifierDescriptor(string! CallerKey, string! Topic, string! PrefixTemplate, string! Audience, string! Scope, string! KubernetesServiceAccountKey) -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Scope.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Scope.init -> void
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Topic.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Topic.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.<Clone>$() -> Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor!
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.ConsumerKey.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.ConsumerKey.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.Deconstruct(out string! ConsumerKey, out string! KeyReference, out string! KeyVersion, out string! Retention, out string! ReconciliationWorker, out int HardRowLimit, out long HardEncryptedByteLimit, out decimal WarningUtilization) -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.Equals(Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? other) -> bool
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.HardEncryptedByteLimit.get -> long
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.HardEncryptedByteLimit.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.HardRowLimit.get -> int
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.HardRowLimit.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.KeyReference.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.KeyReference.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.KeyVersion.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.KeyVersion.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.ReconciliationWorker.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.ReconciliationWorker.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.RecoveryEscrowDescriptor(string! ConsumerKey, string! KeyReference, string! KeyVersion, string! Retention, string! ReconciliationWorker, int HardRowLimit, long HardEncryptedByteLimit, decimal WarningUtilization) -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.Retention.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.Retention.init -> void
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.WarningUtilization.get -> decimal
+Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.WarningUtilization.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.<Clone>$() -> Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ArchiveVerifier.get -> Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor?
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ArchiveVerifier.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.Deconstruct(out string! RecoveryClass, out string! SourceMechanism, out Infrastructure.Messaging.Kafka.DlqRecoveryPolicy DlqPolicy, out bool ExternalArchiveRequired, out string! OffsetStrategy, out string! ReplayWindow, out string! ObjectiveReference, out System.Collections.Generic.IReadOnlyList<string!>! OutboxProducers, out Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? ValidationRoute, out Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? ArchiveVerifier, out Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? Escrow) -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.DlqPolicy.get -> Infrastructure.Messaging.Kafka.DlqRecoveryPolicy
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.DlqPolicy.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.Equals(Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor? other) -> bool
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.Escrow.get -> Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor?
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.Escrow.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ExternalArchiveRequired.get -> bool
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ExternalArchiveRequired.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ObjectiveReference.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ObjectiveReference.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.OffsetStrategy.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.OffsetStrategy.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.OutboxProducers.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.OutboxProducers.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.RecoveryClass.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.RecoveryClass.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.RecoveryTopicDescriptor(string! RecoveryClass, string! SourceMechanism, Infrastructure.Messaging.Kafka.DlqRecoveryPolicy DlqPolicy, bool ExternalArchiveRequired, string! OffsetStrategy, string! ReplayWindow, string! ObjectiveReference, System.Collections.Generic.IReadOnlyList<string!>! OutboxProducers, Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? ValidationRoute, Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? ArchiveVerifier, Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? Escrow) -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ReplayWindow.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ReplayWindow.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.SourceMechanism.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.SourceMechanism.init -> void
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ValidationRoute.get -> Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor?
+Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ValidationRoute.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.<Clone>$() -> Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor!
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.AcceptedSchemaIds.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.AcceptedSchemaIds.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ConsumerGroupPolicy.get -> string?
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ConsumerGroupPolicy.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ConsumerIdentity.get -> string?
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ConsumerIdentity.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Deconstruct(out string! Mode, out string! Destination, out System.Collections.Generic.IReadOnlyList<string!>! AcceptedSchemaIds, out string? ProducerIdentity, out string? ConsumerIdentity, out string? ConsumerGroupPolicy, out string? ReplayDlqTopic) -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Destination.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Destination.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Equals(Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? other) -> bool
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Mode.get -> string!
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Mode.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ProducerIdentity.get -> string?
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ProducerIdentity.init -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.RecoveryValidationRouteDescriptor(string! Mode, string! Destination, System.Collections.Generic.IReadOnlyList<string!>! AcceptedSchemaIds, string? ProducerIdentity, string? ConsumerIdentity, string? ConsumerGroupPolicy, string? ReplayDlqTopic) -> void
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ReplayDlqTopic.get -> string?
+Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ReplayDlqTopic.init -> void
+Infrastructure.Messaging.Kafka.TopicManager
+Infrastructure.Messaging.Kafka.TopicManager.EnsureTopicsCreatedAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Kafka.TopicManager.TopicManager(Microsoft.Extensions.Options.IOptions<Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings!>! settings, Infrastructure.Messaging.Kafka.Configuration.KafkaClientConfigFactory! configFactory, Infrastructure.Messaging.Kafka.IKafkaTransportManifest! transportManifest, Microsoft.Extensions.Logging.ILogger<Infrastructure.Messaging.Kafka.TopicManager!>! logger) -> void
+Infrastructure.Messaging.Kafka.TransientEventProcessingException
+Infrastructure.Messaging.Kafka.TransientEventProcessingException.TransientEventProcessingException(string! message) -> void
+Infrastructure.Messaging.Kafka.TransientEventProcessingException.TransientEventProcessingException(string! message, System.Exception? innerException) -> void
+const Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings.SectionName = "Kafka" -> string!
+const Infrastructure.Messaging.Kafka.KafkaMetrics.MeterName = "Infrastructure.Messaging.Kafka" -> string!
+const Infrastructure.Messaging.Kafka.KafkaTransportBindingModule.BindingVersion = "1" -> string!
+const Infrastructure.Messaging.Kafka.KafkaTransportBindingModule.TransportName = "kafka" -> string!
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.ToString() -> string!
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.ToString() -> string!
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.ToString() -> string!
+override Infrastructure.Messaging.Kafka.ConsumerCommitOptions.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.ConsumerCommitOptions.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.ConsumerCommitOptions.ToString() -> string!
+override Infrastructure.Messaging.Kafka.ConsumerFailure.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.ConsumerFailureContext.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.ConsumerFailureContext.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.ConsumerFailureContext.ToString() -> string!
+override Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.ToString() -> string!
+override Infrastructure.Messaging.Kafka.Message.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.Message.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.Message.ToString() -> string!
+override Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.ToString() -> string!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddConsuming(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddKafkaClusterReadinessCheck(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddKafkaConsumerMonitoring(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddMessaging(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddMessagingCore(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddNoOpPublishing(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureMessaging.AddPublishing(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.Configuration.ConfigureTopics.EnsureKafkaTopicsCreated(this Microsoft.Extensions.Hosting.IHost! host) -> System.Threading.Tasks.Task!
+static Infrastructure.Messaging.Kafka.Configuration.KafkaClientCapabilityValidator.Validate(Infrastructure.Messaging.Kafka.Configuration.Settings.KafkaSettings! settings) -> void
+static Infrastructure.Messaging.Kafka.Configuration.KafkaClientCapabilityValidator.ValidateConsumer(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerSettings! consumer, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDefaults! defaults) -> void
+static Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.operator !=(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions? left, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions? right) -> bool
+static Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions.operator ==(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions? left, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerClientOptions? right) -> bool
+static Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.operator !=(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile? left, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile? right) -> bool
+static Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile.operator ==(Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile? left, Infrastructure.Messaging.Kafka.Configuration.Settings.ConsumerDispatchProfile? right) -> bool
+static Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.operator !=(Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions? left, Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions? right) -> bool
+static Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions.operator ==(Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions? left, Infrastructure.Messaging.Kafka.Configuration.Settings.ProducerClientOptions? right) -> bool
+static Infrastructure.Messaging.Kafka.ConsumerCommitOptions.operator !=(Infrastructure.Messaging.Kafka.ConsumerCommitOptions? left, Infrastructure.Messaging.Kafka.ConsumerCommitOptions? right) -> bool
+static Infrastructure.Messaging.Kafka.ConsumerCommitOptions.operator ==(Infrastructure.Messaging.Kafka.ConsumerCommitOptions? left, Infrastructure.Messaging.Kafka.ConsumerCommitOptions? right) -> bool
+static Infrastructure.Messaging.Kafka.ConsumerFailure.operator !=(Infrastructure.Messaging.Kafka.ConsumerFailure left, Infrastructure.Messaging.Kafka.ConsumerFailure right) -> bool
+static Infrastructure.Messaging.Kafka.ConsumerFailure.operator ==(Infrastructure.Messaging.Kafka.ConsumerFailure left, Infrastructure.Messaging.Kafka.ConsumerFailure right) -> bool
+static Infrastructure.Messaging.Kafka.ConsumerFailureContext.operator !=(Infrastructure.Messaging.Kafka.ConsumerFailureContext? left, Infrastructure.Messaging.Kafka.ConsumerFailureContext? right) -> bool
+static Infrastructure.Messaging.Kafka.ConsumerFailureContext.operator ==(Infrastructure.Messaging.Kafka.ConsumerFailureContext? left, Infrastructure.Messaging.Kafka.ConsumerFailureContext? right) -> bool
+static Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.operator !=(Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult? left, Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult? right) -> bool
+static Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult.operator ==(Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult? left, Infrastructure.Messaging.Kafka.HealthChecks.KafkaClusterReadinessProbeResult? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.operator !=(Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry? left, Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry.operator ==(Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry? left, Infrastructure.Messaging.Kafka.KafkaConsumerBacklogEntry? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.operator !=(Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry? left, Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry.operator ==(Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry? left, Infrastructure.Messaging.Kafka.KafkaConsumerLagEntry? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.operator !=(Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot? left, Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot.operator ==(Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot? left, Infrastructure.Messaging.Kafka.KafkaConsumerLagSnapshot? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.operator !=(Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot? left, Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot.operator ==(Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot? left, Infrastructure.Messaging.Kafka.KafkaConsumerLifecycleSnapshot? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaManifestServiceCollectionExtensions.AddKafkaManifestModule<TModule>(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.KafkaManifestServiceCollectionExtensions.AddKafkaManifests(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.operator !=(Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor? left, Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor.operator ==(Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor? left, Infrastructure.Messaging.Kafka.KafkaRecoveryPolicyDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.operator !=(Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor? left, Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor.operator ==(Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor? left, Infrastructure.Messaging.Kafka.KafkaTopicBindingDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.operator !=(Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? left, Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaTopicConfiguration.operator ==(Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? left, Infrastructure.Messaging.Kafka.KafkaTopicConfiguration? right) -> bool
+static Infrastructure.Messaging.Kafka.KafkaTransportBindingModule.Capabilities.get -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+static Infrastructure.Messaging.Kafka.Message.operator !=(Infrastructure.Messaging.Kafka.Message? left, Infrastructure.Messaging.Kafka.Message? right) -> bool
+static Infrastructure.Messaging.Kafka.Message.operator ==(Infrastructure.Messaging.Kafka.Message? left, Infrastructure.Messaging.Kafka.Message? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.operator !=(Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor.operator ==(Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryArchiveVerifierDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.operator !=(Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor.operator ==(Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryEscrowDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.Unspecified.get -> Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor!
+static Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.operator !=(Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor.operator ==(Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryTopicDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.operator !=(Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? right) -> bool
+static Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor.operator ==(Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? left, Infrastructure.Messaging.Kafka.RecoveryValidationRouteDescriptor? right) -> bool
+virtual Infrastructure.Messaging.Kafka.KafkaConsumerFactory.Invoke(Confluent.Kafka.ConsumerConfig! config) -> Confluent.Kafka.IConsumer<Confluent.Kafka.Ignore!, byte[]!>!
+virtual Infrastructure.Messaging.Kafka.KafkaKeyedProducerFactory.Invoke(Confluent.Kafka.ProducerConfig! config) -> Confluent.Kafka.IProducer<string!, byte[]!>!
+virtual Infrastructure.Messaging.Kafka.KafkaProducerFactory.Invoke(Confluent.Kafka.ProducerConfig! config) -> Confluent.Kafka.IProducer<Confluent.Kafka.Null!, byte[]!>!
+virtual Infrastructure.Messaging.Kafka.Message.<Clone>$() -> Infrastructure.Messaging.Kafka.Message!
+virtual Infrastructure.Messaging.Kafka.Message.EqualityContract.get -> System.Type!
+virtual Infrastructure.Messaging.Kafka.Message.Equals(Infrastructure.Messaging.Kafka.Message? other) -> bool
+virtual Infrastructure.Messaging.Kafka.Message.PrintMembers(System.Text.StringBuilder! builder) -> bool
+~override Infrastructure.Messaging.Kafka.ConsumerFailure.Equals(object obj) -> bool
+~override Infrastructure.Messaging.Kafka.ConsumerFailure.ToString() -> string

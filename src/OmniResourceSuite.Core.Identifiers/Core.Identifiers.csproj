@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Core.Identifiers</PackageId>
+    <AssemblyName>OmniResourceSuite.Core.Identifiers</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Core</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>GUID generation contract for applications and messaging components.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

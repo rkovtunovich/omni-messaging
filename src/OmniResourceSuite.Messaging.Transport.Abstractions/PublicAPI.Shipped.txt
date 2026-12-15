@@ -1,0 +1,251 @@
+#nullable enable
+Infrastructure.Messaging.Transport.Abstractions.IInboundFailureClassifier
+Infrastructure.Messaging.Transport.Abstractions.IInboundFailureClassifier.Classify(System.Exception! exception) -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+Infrastructure.Messaging.Transport.Abstractions.IInboundMessageProcessor
+Infrastructure.Messaging.Transport.Abstractions.IInboundMessageProcessor.ConfirmDeadLetterAsync(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage! message, Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult! result, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Transport.Abstractions.IInboundMessageProcessor.ProcessAsync(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!>!
+Infrastructure.Messaging.Transport.Abstractions.IInboundProcessingPolicyResolver
+Infrastructure.Messaging.Transport.Abstractions.IInboundProcessingPolicyResolver.Resolve(string! subscriptionKey) -> Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy!
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter.GetCapabilities(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! binding) -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter.Name.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter.PublishAsync(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage! message, System.Threading.CancellationToken ct = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry.Get(string! transportName) -> Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter!
+Infrastructure.Messaging.Transport.Abstractions.ITransportAdapterRegistry.TryGet(string! transportName, out Infrastructure.Messaging.Transport.Abstractions.ITransportAdapter! adapter) -> bool
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog.All.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!>!
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog.Get(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! snapshot) -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog.GetForRoute(string! logicalRoute) -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingCatalog.TryGet(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! snapshot, out Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor! binding) -> bool
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingModule
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingModule.Bindings.get -> System.Collections.Generic.IReadOnlyCollection<Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!>!
+Infrastructure.Messaging.Transport.Abstractions.ITransportBindingModule.Name.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Category.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Category.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Deconstruct(out string! Category, out bool IsRetryable, out bool MustHalt) -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Equals(Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.InboundFailureClassification(string! Category, bool IsRetryable, bool MustHalt = false) -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.IsRetryable.get -> bool
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.IsRetryable.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.MustHalt.get -> bool
+Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.MustHalt.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy!
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.Deconstruct(out int MaximumAttempts, out System.TimeSpan RetryDelay) -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.Equals(Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.InboundProcessingPolicy(int MaximumAttempts, System.TimeSpan RetryDelay) -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.MaximumAttempts.get -> int
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.MaximumAttempts.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.ResolveRetryDelay(int attempt) -> System.TimeSpan
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.RetryDelay.get -> System.TimeSpan
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.RetryDelay.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.RetryDelayFactory.get -> System.Func<int, System.TimeSpan>?
+Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.RetryDelayFactory.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage!
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Deconstruct(out string! LogicalRoute, out string! SubscriptionKey, out string! DestinationKey, out Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, out System.ReadOnlyMemory<byte> Payload) -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.DeliveryIdentity.get -> Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.DeliveryIdentity.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.DestinationKey.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.DestinationKey.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Equals(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Headers.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.InboundTransportMessage(string! LogicalRoute, string! SubscriptionKey, string! DestinationKey, Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! DeliveryIdentity, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, System.ReadOnlyMemory<byte> Payload) -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.LogicalRoute.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.LogicalRoute.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Payload.get -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Payload.init -> void
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.SubscriptionKey.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.SubscriptionKey.init -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDisposition
+Infrastructure.Messaging.Transport.Abstractions.MessageDisposition.Complete = 0 -> Infrastructure.Messaging.Transport.Abstractions.MessageDisposition
+Infrastructure.Messaging.Transport.Abstractions.MessageDisposition.DeadLetter = 2 -> Infrastructure.Messaging.Transport.Abstractions.MessageDisposition
+Infrastructure.Messaging.Transport.Abstractions.MessageDisposition.Halt = 3 -> Infrastructure.Messaging.Transport.Abstractions.MessageDisposition
+Infrastructure.Messaging.Transport.Abstractions.MessageDisposition.Retry = 1 -> Infrastructure.Messaging.Transport.Abstractions.MessageDisposition
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.MessageDisposition Disposition, out string! Outcome, out System.TimeSpan? RetryAfter, out System.Exception? Exception, out string? FailureCategory) -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Disposition.get -> Infrastructure.Messaging.Transport.Abstractions.MessageDisposition
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Disposition.init -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Equals(Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Exception.get -> System.Exception?
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Exception.init -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.FailureCategory.get -> string?
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.FailureCategory.init -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.MessageDispositionResult(Infrastructure.Messaging.Transport.Abstractions.MessageDisposition Disposition, string! Outcome, System.TimeSpan? RetryAfter = null, System.Exception? Exception = null, string? FailureCategory = null) -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Outcome.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Outcome.init -> void
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.RetryAfter.get -> System.TimeSpan?
+Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.RetryAfter.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Binding.get -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot!
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Binding.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ContentType.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ContentType.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ContractId.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ContractId.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ContractVersion.get -> int
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ContractVersion.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Deconstruct(out System.Guid EventId, out string! ContractId, out int ContractVersion, out Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! Binding, out string! ContentType, out System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, out System.ReadOnlyMemory<byte> Payload) -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Equals(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.EventId.get -> System.Guid
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.EventId.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Headers.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string?>!
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Headers.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.OrderingKey.get -> string?
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.OrderingKey.init -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.OutboundTransportMessage(System.Guid EventId, string! ContractId, int ContractVersion, Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! Binding, string! ContentType, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! Headers, System.ReadOnlyMemory<byte> Payload) -> void
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Payload.get -> System.ReadOnlyMemory<byte>
+Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Payload.init -> void
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements!
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.TransportCapability Required, out long MaximumMessageSizeBytes, out System.TimeSpan? MinimumReplayWindow, out System.TimeSpan? MinimumRetention) -> void
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.Equals(Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.MaximumMessageSizeBytes.get -> long
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.MaximumMessageSizeBytes.init -> void
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.MinimumReplayWindow.get -> System.TimeSpan?
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.MinimumReplayWindow.init -> void
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.MinimumRetention.get -> System.TimeSpan?
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.MinimumRetention.init -> void
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.Required.get -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.Required.init -> void
+Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.RouteTransportRequirements(Infrastructure.Messaging.Transport.Abstractions.TransportCapability Required, long MaximumMessageSizeBytes, System.TimeSpan? MinimumReplayWindow = null, System.TimeSpan? MinimumRetention = null) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.BindingVersion.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.BindingVersion.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Capabilities.get -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Capabilities.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Deconstruct(out string! LogicalRoute, out string! TransportName, out string! BindingVersion, out string! Destination, out Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities! Capabilities, out bool IsActive) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Destination.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Destination.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Equals(Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.IsActive.get -> bool
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.IsActive.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.LogicalRoute.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.LogicalRoute.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Snapshot() -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.TransportBindingDescriptor(string! LogicalRoute, string! TransportName, string! BindingVersion, string! Destination, Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities! Capabilities, bool IsActive = true) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.TransportName.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.TransportName.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.BindingVersion.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.BindingVersion.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.Deconstruct(out string! LogicalRoute, out string! TransportName, out string! BindingVersion, out string! Destination) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.Destination.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.Destination.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.Equals(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.LogicalRoute.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.LogicalRoute.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.TransportBindingSnapshot(string! LogicalRoute, string! TransportName, string! BindingVersion, string! Destination) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.TransportName.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.TransportName.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities!
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Deconstruct(out Infrastructure.Messaging.Transport.Abstractions.TransportCapability Supported, out long MaximumMessageSizeBytes, out System.TimeSpan? ReplayWindow, out System.TimeSpan? Retention) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Equals(Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.MaximumMessageSizeBytes.get -> long
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.MaximumMessageSizeBytes.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.ReplayWindow.get -> System.TimeSpan?
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.ReplayWindow.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Retention.get -> System.TimeSpan?
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Retention.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Supported.get -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Supported.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Supports(Infrastructure.Messaging.Transport.Abstractions.TransportCapability required) -> bool
+Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.TransportCapabilities(Infrastructure.Messaging.Transport.Abstractions.TransportCapability Supported, long MaximumMessageSizeBytes, System.TimeSpan? ReplayWindow = null, System.TimeSpan? Retention = null) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.AtLeastOnceDelivery = 1 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.Compaction = 512 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.CompetingConsumers = 2 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.DeadLetter = 16 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.DelayedRedelivery = 32 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.FanOut = 4 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.None = 0 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.PerKeyOrdering = 8 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.RestartStableDeliveryIdentity = 64 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.Retention = 256 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportCapability.TransactionalPublish = 128 -> Infrastructure.Messaging.Transport.Abstractions.TransportCapability
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.<Clone>$() -> Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.Deconstruct(out string! TransportName, out string! SubscriptionKey, out string! DestinationKey, out string! StableDeliveryKey) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.DestinationKey.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.DestinationKey.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.Equals(Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity? other) -> bool
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.StableDeliveryKey.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.StableDeliveryKey.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.SubscriptionKey.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.SubscriptionKey.init -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.TransportDeliveryIdentity(string! TransportName, string! SubscriptionKey, string! DestinationKey, string! StableDeliveryKey) -> void
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.TransportName.get -> string!
+Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.TransportName.init -> void
+override Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.ToString() -> string!
+override Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.Equals(object? obj) -> bool
+override Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.GetHashCode() -> int
+override Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.ToString() -> string!
+static Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.DeadLetter(string! category) -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+static Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Halt(string! category) -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+static Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.Retryable(string! category) -> Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification!
+static Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.operator !=(Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification? left, Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification.operator ==(Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification? left, Infrastructure.Messaging.Transport.Abstractions.InboundFailureClassification? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.Default.get -> Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy!
+static Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.operator !=(Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy? left, Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy.operator ==(Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy? left, Infrastructure.Messaging.Transport.Abstractions.InboundProcessingPolicy? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.Create(string! logicalRoute, string! subscriptionKey, string! destinationKey, Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity! deliveryIdentity, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload) -> Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage!
+static Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.operator !=(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage? left, Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage.operator ==(Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage? left, Infrastructure.Messaging.Transport.Abstractions.InboundTransportMessage? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Complete(string! outcome = "completed") -> Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!
+static Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.DeadLetter(string! outcome, System.Exception? exception = null, string? failureCategory = null) -> Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!
+static Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Halt(string! outcome, System.Exception! exception, string? failureCategory = null) -> Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!
+static Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.Retry(string! outcome, System.TimeSpan retryAfter, System.Exception? exception = null, string? failureCategory = null) -> Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult!
+static Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.operator !=(Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult? left, Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult.operator ==(Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult? left, Infrastructure.Messaging.Transport.Abstractions.MessageDispositionResult? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.Create(System.Guid eventId, string! contractId, int contractVersion, Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot! binding, string! contentType, System.Collections.Generic.IReadOnlyDictionary<string!, string?>! headers, System.ReadOnlyMemory<byte> payload, string? orderingKey = null) -> Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage!
+static Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.operator !=(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage? left, Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage.operator ==(Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage? left, Infrastructure.Messaging.Transport.Abstractions.OutboundTransportMessage? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.None.get -> Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements!
+static Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.Standard.get -> Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements!
+static Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.operator !=(Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? left, Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements.operator ==(Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? left, Infrastructure.Messaging.Transport.Abstractions.RouteTransportRequirements? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.operator !=(Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor? left, Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor.operator ==(Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor? left, Infrastructure.Messaging.Transport.Abstractions.TransportBindingDescriptor? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.Create(string! logicalRoute, string! transportName, string! bindingVersion, string! destination) -> Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot!
+static Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.operator !=(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot? left, Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot.operator ==(Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot? left, Infrastructure.Messaging.Transport.Abstractions.TransportBindingSnapshot? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.operator !=(Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities? left, Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities.operator ==(Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities? left, Infrastructure.Messaging.Transport.Abstractions.TransportCapabilities? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.Create(string! transportName, string! subscriptionKey, string! destinationKey, string! stableDeliveryKey) -> Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity!
+static Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.operator !=(Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity? left, Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity? right) -> bool
+static Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity.operator ==(Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity? left, Infrastructure.Messaging.Transport.Abstractions.TransportDeliveryIdentity? right) -> bool

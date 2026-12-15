@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Runtime</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Runtime</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.Runtime</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>Transport-neutral contract catalog composition and messaging runtime policies for OmniResourceSuite messaging.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+    <ProjectReference Include="../OmniResourceSuite.Core.Identifiers/Core.Identifiers.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Abstractions/Infrastructure.Messaging.Abstraction.csproj" />
+    <ProjectReference Include="../OmniResourceSuite.Messaging.Transport.Abstractions/Infrastructure.Messaging.Transport.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

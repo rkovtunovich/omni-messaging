@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>OmniResourceSuite.Messaging.Transport.Abstractions</PackageId>
+    <AssemblyName>OmniResourceSuite.Messaging.Transport.Abstractions</AssemblyName>
+    <RootNamespace>OmniResourceSuite.Messaging.Transport</RootNamespace>
+    <Authors>OmniResourceSuite</Authors>
+    <Description>Transport-neutral adapter ports, binding snapshots, delivery identity, dispositions, and capabilities for OmniResourceSuite messaging.</Description>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
