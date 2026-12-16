@@ -29,13 +29,13 @@ SUCCESS = "Shared messaging clean-room package smoke test passed."
 BUILD = f"""
 cp -R /source/. .
 dotnet --version
-{RESTORE}
-dotnet restore "$1" --configfile NuGet.config --locked-mode
-{COMPILE}
+{RESTORE} "${{@:2}}"
+dotnet restore "$1" --configfile NuGet.config --locked-mode "${{@:2}}"
+{COMPILE} "${{@:2}}"
 {TEST} --logger trx --results-directory /result/tests
 {RUN_SAMPLE} | tee /tmp/sample.log
 grep -Fxq '{SUCCESS}' /tmp/sample.log
-dotnet pack "$1" -c Release --no-build --no-restore -o /result/products
+dotnet pack "$1" -c Release --no-build --no-restore -o /result/products "${{@:2}}"
 mkdir /result/locks /result/restore
 find src tests/SharedMessaging.CleanRoom -name packages.lock.json -exec cp --parents -t /result/locks -- {{}} +
 find "$NUGET_PACKAGES" -name '*.nupkg' -exec cp -t /result/restore -- {{}} +
@@ -62,20 +62,27 @@ def git(*args: str, data: bytes = b"") -> bytes:
     return subprocess.check_output(["git", *args], cwd=ROOT, input=data, timeout=30)
 
 
-def stage_source(target: Path) -> None:
+def managed_tree(revision: str) -> str:
     # The baseline belongs to this repository. Keep independent guides, examples and CI outside it.
     roots = ["src", "tests", "Directory.Build.props", "Directory.Build.targets", "Directory.Packages.props",
              "global.json", "NuGet.config", SOLUTION, "LICENSE", "THIRD-PARTY-NOTICES"]
-    entries = git("ls-tree", "-z", "HEAD", "--", *roots)
-    tree = git("mktree", "-z", data=entries).decode().strip()
+    entries = git("ls-tree", "-z", revision, "--", *roots)
+    return git("mktree", "-z", data=entries).decode().strip()
+
+
+def stage_source(target: Path) -> None:
+    tree = managed_tree("HEAD")
     if tree != MANAGED_TREE:
         raise SystemExit(f"Managed source drift ({tree}). A reviewed source update is required.")
-    with zipfile.ZipFile(io.BytesIO(git("archive", "--format=zip", tree))) as archive:
+    # The managed tree excludes .gitattributes. Preserve reviewed blob bytes even on Windows.
+    snapshot = git("-c", "core.autocrlf=false", "archive", "--format=zip", tree)
+    with zipfile.ZipFile(io.BytesIO(snapshot)) as archive:
         archive.extractall(target)
     print(f"Verified managed tree {tree}.")
 
 
-def sdk(source: Path, script: str, argument: str, *, output: Path | None = None, feed: Path | None = None) -> None:
+def sdk(source: Path, script: str, argument: str, *properties: str,
+        output: Path | None = None, feed: Path | None = None) -> None:
     user = "1654:1654" if os.name == "nt" else f"{os.getuid()}:{os.getgid()}"
     args = ["docker", "run", "--rm", "--user", user,
             "-e", "HOME=/tmp/home", "-e", "NUGET_PACKAGES=/tmp/cache", "-e", "DOTNET_CLI_TELEMETRY_OPTOUT=1",
@@ -85,7 +92,7 @@ def sdk(source: Path, script: str, argument: str, *, output: Path | None = None,
     if feed is not None:
         args += ["--network=none", "--mount", f"type=bind,source={feed},target=/feed,readonly"]
     command = "mkdir -p /tmp/home /tmp/cache /tmp/build; cd /tmp/build\n" + script
-    subprocess.run([*args, SDK, "bash", "-euo", "pipefail", "-c", command, "verify", argument],
+    subprocess.run([*args, SDK, "bash", "-euo", "pipefail", "-c", command, "verify", argument, *properties],
                    check=True, timeout=600)
 
 
@@ -151,6 +158,7 @@ def prepare_consumer(source: Path, target: Path, products: list[str], version: s
         root = project.getroot()
         if path.stem == CONTRACTS:
             root.find("./PropertyGroup/IsPackable").text = "true"
+            ET.SubElement(root.find("./PropertyGroup"), "Version").text = version
             root.remove(root.find("./Target[@Name='GenerateWidgetContracts']"))
         for group in root.findall("ItemGroup"):
             for ref in group.findall("ProjectReference"):
