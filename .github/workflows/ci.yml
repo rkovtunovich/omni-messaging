@@ -27,5 +27,7 @@ jobs:
         run: python3 -B .github/ci/check_docs.py
       - name: Test documentation checks
         run: python3 -B .github/ci/test_docs.py
+      - name: Test the offline preview verifier and workflow permissions
+        run: python3 -B .github/ci/test_preview.py
       - name: Verify source and run the offline consumer
         run: python3 -u .github/ci/verify.py

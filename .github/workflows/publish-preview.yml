@@ -1,0 +1,42 @@
+name: Rehearse preview release
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_commit:
+        description: Reviewed package source commit (40 characters)
+        type: string
+        required: true
+      version:
+        description: Reviewed aligned preview version
+        type: string
+        required: true
+      confirm_rehearsal:
+        description: Build and verify disposable packages only
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository == 'rkovtunovich/omni-messaging' &&
+      github.repository_id == '1498942930' &&
+      github.ref == 'refs/heads/main' && github.ref_protected &&
+      inputs.confirm_rehearsal
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Rehearse package and symbol verification
+        env:
+          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          VERSION: ${{ inputs.version }}
+        run: python3 -B -u .github/ci/preview.py rehearse --commit "$SOURCE_COMMIT" --version "$VERSION"

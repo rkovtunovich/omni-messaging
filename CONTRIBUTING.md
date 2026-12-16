@@ -25,6 +25,8 @@ When changing the security or support policy, review the reporting instructions,
 
 Run the [sample](README.md#run-the-sample) when changing its instructions. The [package check](README.md#verify-the-packages) builds the committed snapshot at `HEAD`. Both documentation and packages are checked in the [Build, test and verify packages job](.github/workflows/ci.yml).
 
+For release tooling, follow the [preview rehearsal guide](docs/preview-release.md). The manual workflow builds disposable packages and cannot publish them.
+
 ## Framework changes
 
 The libraries, generator, tests including the widget sample, solution, root build inputs, license and notices arrive as a reviewed snapshot. A change to these files starts as a **proposal**. Use the following steps for non-security changes. Coordinate security fixes privately with the maintainer.
