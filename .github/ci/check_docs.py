@@ -23,6 +23,10 @@ INSTRUCTIONS = {
         ("sh", PACKAGE_CHECK),
     ],
     "CONTRIBUTING.md": [("sh", DOC_CHECKS)],
+    "docs/preview-release.md": [
+        ("sh", "python3 -B .github/ci/preview_delivery.py rehearse --transfer PATH "
+               "--sha256 TRANSFER_SHA256 --handoff-sha256 HANDOFF_SHA256"),
+    ],
 }
 LINK = re.compile(r"\[[^\]\n]*\]\(([^)\n]*)\)")
 FENCE = re.compile(r"^```([\w+-]+)\n(.*?)^```$", re.MULTILINE | re.DOTALL)
@@ -45,7 +49,7 @@ def checkout_files() -> set[str]:
 
 
 def read_guides(files: set[str]) -> dict[str, str]:
-    names = {"README.md"} | GUIDES | {p for p in files if p.startswith("docs/") and p.endswith(".md")}
+    names = set(INSTRUCTIONS) | GUIDES | {p for p in files if p.startswith("docs/") and p.endswith(".md")}
     if missing := names - files:
         raise ValueError(f"Missing guides: {sorted(missing)}")
     return {name: (verify.ROOT / name).read_text(encoding="utf-8") for name in sorted(names)}

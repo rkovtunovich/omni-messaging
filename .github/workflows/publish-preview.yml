@@ -3,6 +3,12 @@ name: Rehearse preview release
 on:
   workflow_dispatch:
     inputs:
+      operation:
+        description: Select a non-publishing operation
+        type: choice
+        options: [rehearse, verify-transfer]
+        default: rehearse
+        required: true
       source_commit:
         description: Reviewed package source commit (40 characters)
         type: string
@@ -27,7 +33,7 @@ jobs:
       github.repository == 'rkovtunovich/omni-messaging' &&
       github.repository_id == '1498942930' &&
       github.ref == 'refs/heads/main' && github.ref_protected &&
-      inputs.confirm_rehearsal
+      inputs.operation == 'rehearse' && inputs.confirm_rehearsal
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -40,3 +46,58 @@ jobs:
           SOURCE_COMMIT: ${{ inputs.source_commit }}
           VERSION: ${{ inputs.version }}
         run: python3 -B -u .github/ci/preview.py rehearse --commit "$SOURCE_COMMIT" --version "$VERSION"
+
+  verify-transfer:
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      github.repository == 'rkovtunovich/omni-messaging' &&
+      github.repository_id == '1498942930' &&
+      github.ref == 'refs/heads/main' && github.ref_protected &&
+      github.run_attempt == '1' && !inputs.confirm_rehearsal &&
+      (inputs.operation == 'verify-transfer' || inputs.operation == 'publish')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Independently verify the pinned transfer and simulate all requests
+        env:
+          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          VERSION: ${{ inputs.version }}
+        run: python3 -B .github/ci/preview_delivery.py check --commit "$SOURCE_COMMIT" --version "$VERSION"
+
+  publish:
+    needs: verify-transfer
+    if: >-
+      false && needs.verify-transfer.result == 'success' &&
+      inputs.operation == 'publish' && github.ref == 'refs/heads/main' &&
+      github.ref_protected && github.run_attempt == '1'
+    environment: nuget-preview
+    concurrency:
+      group: nuget-preview
+      cancel-in-progress: false
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SOURCE_COMMIT: ${{ inputs.source_commit }}
+      VERSION: ${{ inputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch and verify the same approved bytes before login
+        run: python3 -B .github/ci/preview_delivery.py stage --commit "$SOURCE_COMMIT" --version "$VERSION"
+      - name: Exchange the job identity for short-lived NuGet authorization
+        uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
+        id: login
+        with:
+          user: rkovtunovich
+      - name: Reverify the staged bytes and submit each archive once
+        env:
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+        run: python3 -B .github/ci/preview_delivery.py publish --commit "$SOURCE_COMMIT" --version "$VERSION"

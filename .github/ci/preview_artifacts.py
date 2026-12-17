@@ -145,8 +145,11 @@ def check_pair(name: str, package: bytes, symbols: bytes) -> None:
 def verify_directory(directory: Path, expected: str) -> dict[str, bytes]:
     if not re.fullmatch("[0-9a-f]{64}", expected):
         raise ValueError("Supply an independent lowercase SHA-256 digest.")
-    archives = read_archives(directory)
-    if inventory_digest(archives) != expected:
+    return verify_archives(read_archives(directory), expected)
+
+
+def verify_archives(archives: dict[str, bytes], expected: str) -> dict[str, bytes]:
+    if set(archives) != FILES or inventory_digest(archives) != expected:
         raise ValueError("Archive inventory digest mismatch.")
     for name in PRODUCTS:
         check_pair(name, archives[f"{name}.{VERSION}.nupkg"], archives[f"{name}.{VERSION}.snupkg"])

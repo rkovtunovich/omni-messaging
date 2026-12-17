@@ -11,6 +11,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 import preview_artifacts as artifacts
+import preview_delivery as delivery
 import verify
 from preview_artifacts import COMMIT, REPOSITORY, VERSION
 
@@ -55,6 +56,7 @@ def rehearse(commit: str, version: str) -> str:
         pairs = work / "handoff"
         products.rename(pairs)
         checked = artifacts.verify_directory(pairs, digest)
+        delivery.simulate(checked)
         products.mkdir()
         for name, data in checked.items():
             if name.endswith(".nupkg"):

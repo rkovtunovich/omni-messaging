@@ -5,17 +5,20 @@ import io
 import json
 import os
 import subprocess
+import sys
 import tempfile
 import unittest
 import zipfile
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest import mock
 
 import preview
 import preview_artifacts as artifacts
+import preview_delivery as delivery
 import verify
 
-REVIEWED_WORKFLOW_SHA256 = "e28c1e606a12a24ed84de42c6e4ca08f58521db12258ca51f9795f731fbb19d2"
+REVIEWED_WORKFLOW_SHA256 = "80f96935411b469c37353b487d5852c977b802330b223627302b0b5c91bd4116"
 
 
 def make_zip(entries: dict[str, bytes]) -> bytes:
@@ -67,8 +70,17 @@ class PreviewTests(unittest.TestCase):
             for name in ("LICENSE", f"src/{verify.TOOL}/THIRD-PARTY-NOTICES"):
                 self.assertEqual(verify.git("show", f"HEAD:{name}"), (Path(work) / name).read_bytes())
 
-    def test_workflow_matches_reviewed_read_only_manual_job(self):
+    def test_workflow_matches_reviewed_manual_jobs_with_publication_disabled(self):
         workflow = (verify.ROOT / ".github/workflows/publish-preview.yml").read_text(encoding="utf-8")
+        self.assertIsNone(delivery.APPROVED)
+        self.assertIs(delivery.PUBLICATION_ENABLED, False)
+        self.assertNotIn("id-token:", workflow)
+        self.assertNotIn(": write", workflow)
+        self.assertIn("options: [rehearse, verify-transfer]", workflow)
+        self.assertIn("false && needs.verify-transfer.result == 'success'", workflow)
+        self.assertIn("environment: nuget-preview", workflow)
+        self.assertLess(workflow.index("preview_delivery.py stage"), workflow.index("uses: NuGet/login@"))
+        self.assertLess(workflow.index("uses: NuGet/login@"), workflow.index("preview_delivery.py publish"))
         self.assertEqual(REVIEWED_WORKFLOW_SHA256, hashlib.sha256(workflow.encode()).hexdigest(),
                          "Review all triggers, inputs, guards, permissions, checkout and steps before repinning.")
         ci = (verify.ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
@@ -181,6 +193,169 @@ class ArchiveTests(unittest.TestCase):
             self.reject_rehashed(self.path.with_suffix(".snupkg"), {**entries, symbol: content})
         tool = self.root / f"{verify.TOOL}.{artifacts.VERSION}.nupkg"
         self.reject_rehashed(tool, {**fixture(verify.TOOL, False), "THIRD-PARTY-NOTICES": b"wrong"})
+
+
+def transfer_zip(files: dict[str, bytes]) -> bytes:
+    output = io.BytesIO()
+    with zipfile.ZipFile(output, "w") as archive:
+        for name, data in sorted(files.items()):
+            info = zipfile.ZipInfo(name)
+            info.create_system = 3
+            info.external_attr = 0o100444 << 16
+            archive.writestr(info, data)
+    return output.getvalue()
+
+
+class DeliveryTests(unittest.TestCase):
+    def setUp(self):
+        scratch = verify.ROOT / ".artifacts"
+        scratch.mkdir(exist_ok=True)
+        work = tempfile.TemporaryDirectory(dir=scratch)
+        self.addCleanup(work.cleanup)
+        self.root = Path(work.name)
+        self.files = {
+            f"{name}.{artifacts.VERSION}.{ext}": make_zip(fixture(name, ext == "snupkg"))
+            for name in artifacts.PRODUCTS for ext in ("nupkg", "snupkg")
+        }
+        self.data = transfer_zip(self.files)
+        self.pin = delivery.Approval("transfer.example.invalid", delivery.sha256(self.data),
+                                     artifacts.inventory_digest(self.files))
+        self.path = self.root / (self.pin.transfer + ".zip")
+        context = {
+            "GITHUB_ACTIONS": "true", "GITHUB_EVENT_NAME": "workflow_dispatch",
+            "GITHUB_REPOSITORY": delivery.REPOSITORY, "GITHUB_REPOSITORY_ID": "1498942930",
+            "GITHUB_REF": "refs/heads/main", "GITHUB_REF_PROTECTED": "true", "GITHUB_RUN_ATTEMPT": "1",
+            "GITHUB_WORKFLOW_REF": delivery.REPOSITORY + "/.github/workflows/publish-preview.yml@refs/heads/main",
+            "GITHUB_SHA": "a" * 40, "RUNNER_TEMP": str(self.root),
+        }
+        self.patch(mock.patch.dict(os.environ, context, clear=True))
+        self.http = self.patch(mock.patch("http.client.HTTPSConnection"))
+        self.git = self.patch(mock.patch.object(verify, "git", return_value=b"a" * 40))
+        self.patch(mock.patch.object(verify, "managed_tree", return_value=verify.MANAGED_TREE))
+
+    def patch(self, patcher):
+        value = patcher.start()
+        self.addCleanup(patcher.stop)
+        return value
+
+    def invoke(self, mode):
+        arguments = ["--commit", artifacts.COMMIT, "--version", artifacts.VERSION]
+        if mode == "rehearse":
+            arguments = ["--transfer", str(self.path), "--sha256", self.pin.transfer,
+                         "--handoff-sha256", self.pin.handoff]
+        output = io.StringIO()
+        with mock.patch.object(sys, "argv", ["delivery", mode, *arguments]), redirect_stdout(output):
+            delivery.main()
+        return [json.loads(line) for line in output.getvalue().splitlines()]
+
+    def test_default_rejects_every_hosted_path_before_git_network_or_delivery(self):
+        for mode in ("check", "stage", "publish"):
+            with self.assertRaisesRegex(ValueError, "disabled"):
+                self.invoke(mode)
+        self.git.assert_not_called()
+        self.http.assert_not_called()
+        self.path.write_bytes(self.data)
+        report, = self.invoke("rehearse")
+        self.assertFalse(report["publicationAllowed"])
+        self.assertEqual(20, report["archives"])
+        self.http.assert_not_called()
+
+    def test_independent_hashes_and_inventory_are_required_before_simulation(self):
+        for data, digest, handoff in (
+            (self.data, "0" * 64, self.pin.handoff),
+            (self.data, self.pin.transfer, "0" * 64),
+            (self.data, self.pin.transfer, self.pin.handoff.upper()),
+        ):
+            with self.assertRaises(ValueError):
+                delivery.read_transfer(data, digest, handoff)
+        for data in (transfer_zip({**self.files, "manifest.json": b"private"}),
+                     transfer_zip(dict(list(self.files.items())[1:])), self.data + b"extra", b"extra" + self.data):
+            with self.assertRaises(ValueError):
+                delivery.read_transfer(data, delivery.sha256(data), self.pin.handoff)
+        self.http.assert_not_called()
+
+    def test_rejects_forks_tags_reruns_and_other_workflows_even_with_pins(self):
+        self.patch(mock.patch.object(delivery, "APPROVED", self.pin))
+        for key, invalid in (
+            ("GITHUB_REPOSITORY", "fork/project"), ("GITHUB_REPOSITORY_ID", "0"),
+            ("GITHUB_REF", "refs/tags/main"), ("GITHUB_REF_PROTECTED", "false"),
+            ("GITHUB_EVENT_NAME", "pull_request"), ("GITHUB_RUN_ATTEMPT", "2"),
+            ("GITHUB_WORKFLOW_REF", "other"), ("GITHUB_SHA", "b" * 40),
+        ):
+            with self.subTest(key=key), mock.patch.dict(os.environ, {key: invalid}), self.assertRaises(ValueError):
+                self.invoke("check")
+        with self.assertRaisesRegex(ValueError, "disabled"):
+            self.invoke("stage")
+        self.http.assert_not_called()
+
+    def test_mocked_jobs_recheck_the_same_bytes_and_reject_substitution_after_login(self):
+        self.patch(mock.patch.object(delivery, "APPROVED", self.pin))
+        self.patch(mock.patch.object(delivery, "PUBLICATION_ENABLED", True))
+        connection = self.http.return_value
+        response = connection.getresponse.return_value
+        response.status = 302
+        with self.assertRaisesRegex(ValueError, "Redirects"):
+            self.invoke("check")
+        response.status = 200
+        response.read.return_value = self.data
+        self.invoke("check")
+        self.invoke("stage")
+        self.assertEqual(self.data, self.path.read_bytes())
+        connection.request.assert_called_with("GET", f"/{self.pin.transfer}.zip")
+        with self.assertRaises(FileExistsError):
+            self.invoke("stage")
+        self.http.reset_mock()
+        with self.assertRaisesRegex(ValueError, "Missing short-lived"):
+            self.invoke("publish")
+        self.path.write_bytes(self.data + b"changed")
+        with mock.patch.dict(os.environ, {"NUGET_API_KEY": "fixture-reference"}), self.assertRaises(ValueError):
+            self.invoke("publish")
+        self.http.assert_not_called()
+        self.path.write_bytes(self.data)
+        response.status = 201
+        with mock.patch.dict(os.environ, {"NUGET_API_KEY": "fixture-reference"}):
+            reports = self.invoke("publish")
+        self.assertEqual(21, len(reports))
+        self.assertNotIn("fixture-reference", json.dumps(reports))
+        self.assertEqual(20, connection.request.call_count)
+        for index, call in enumerate(connection.request.call_args_list):
+            method, endpoint, body, headers = call.args
+            self.assertEqual("PUT", method)
+            self.assertEqual("/api/v2/symbolpackage" if index % 2 else "/api/v2/package", endpoint)
+            self.assertEqual("fixture-reference", headers["X-NuGet-ApiKey"])
+            name = reports[index]["archive"]
+            self.assertIn(self.files[name], body)
+            self.assertEqual(delivery.sha256(self.files[name]), reports[index]["sha256"])
+        self.assertEqual(set(self.files), {entry["archive"] for entry in reports[:-1]})
+        self.assertEqual([mock.call("www.nuget.org", timeout=45)] * 20, self.http.call_args_list)
+
+    def test_uncertain_or_rejected_symbol_stops_without_retry_or_disclosing_response(self):
+        for result in (TimeoutError("sensitive"), 302, 409, 500, 202):
+            put = mock.Mock(side_effect=[202, result])
+            with self.assertRaisesRegex(ValueError, "Stop and reconcile") as error:
+                delivery.send_pairs(self.files, put)
+            self.assertNotIn("sensitive", str(error.exception))
+            self.assertEqual(2, put.call_count)
+
+    def test_nuspec_dependencies_precede_dependents_and_a_cycle_blocks_every_request(self):
+        consumer, dependency = artifacts.PRODUCTS[:2]
+
+        def reference(product, required):
+            entries = fixture(product, False)
+            spec = product + ".nuspec"
+            relation = f'<dependency id="{required}" version="{artifacts.VERSION}"/>'.encode()
+            entries[spec] = entries[spec].replace(b"</metadata>", relation + b"</metadata>")
+            self.files[f"{product}.{artifacts.VERSION}.nupkg"] = make_zip(entries)
+
+        reference(consumer, dependency)
+        order = delivery.delivery_order(self.files)
+        self.assertLess(order.index(f"{dependency}.{artifacts.VERSION}.snupkg"),
+                        order.index(f"{consumer}.{artifacts.VERSION}.nupkg"))
+        reference(dependency, consumer)
+        request = mock.Mock()
+        with self.assertRaises(ValueError):
+            delivery.send_pairs(self.files, request)
+        request.assert_not_called()
 
 
 if __name__ == "__main__":
