@@ -24,6 +24,14 @@ class GuideTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing guides"):
             check_docs.read_guides(self.files - {"SECURITY.md"})
 
+    def test_transfer_requires_the_offline_command_and_independent_hashes(self):
+        name = "docs/preview-release.md"
+        with self.assertRaisesRegex(ValueError, "Missing guides"):
+            check_docs.read_guides(self.files - {name})
+        for original, replacement in (("rehearse --transfer", "publish --transfer"),
+                                      ("--handoff-sha256 HANDOFF_SHA256", "")):
+            self.reject(name, self.guides[name].replace(original, replacement), "commands or expected output")
+
     def test_missing_readme_link(self):
         self.reject("README.md", self.guides["README.md"].replace("(docs/upgrading.md)", "(LICENSE)"),
                     "missing links")
